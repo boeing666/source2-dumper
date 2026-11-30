@@ -1,7 +1,0 @@
-#pragma once
-
-class CCitadel_Modifier_KothComebackBonuses : public CCitadelModifier /*0x0*/  // sizeof 0x150, align 0xFF [vtable] (server) {MModifierDynamicValuesSuppressCache}
-{
-public:
-    char _pad_0000[0x150]; // offset 0x0
-};
