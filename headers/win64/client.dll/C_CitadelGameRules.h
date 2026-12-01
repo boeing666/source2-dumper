@@ -1,6 +1,6 @@
 #pragma once
 
-class C_CitadelGameRules : public C_TeamplayRules /*0x0*/  // sizeof 0xA100, align 0xFF [vtable] (client)
+class C_CitadelGameRules : public C_TeamplayRules /*0x0*/  // sizeof 0xA0F8, align 0xFF [vtable] (client)
 {
 public:
     char _pad_0000[0x58]; // offset 0x0
@@ -82,16 +82,15 @@ public:
     bool m_bGGMarkAsNotScored; // offset 0xA06C, size 0x1, align 1
     char _pad_A06D[0x3]; // offset 0xA06D
     MatchID_t m_unMatchID; // offset 0xA070, size 0x8, align 255
-    CUtlString m_sGameplayExperiment; // offset 0xA078, size 0x8, align 8
-    uint32 m_ExperimentTokenHashCode; // offset 0xA080, size 0x4, align 4
-    int32 m_nPlayerDeathEventID; // offset 0xA084, size 0x4, align 4
-    int32 m_nReplayChangedEvent; // offset 0xA088, size 0x4, align 4
-    int32 m_nGameOverEvent; // offset 0xA08C, size 0x4, align 4
-    char _pad_A090[0x20]; // offset 0xA090
-    GameTime_t m_flHeroDiedTime; // offset 0xA0B0, size 0x4, align 255
-    char _pad_A0B4[0x4]; // offset 0xA0B4
-    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0xA0B8, size 0x8, align 8
-    char _pad_A0C0[0x8]; // offset 0xA0C0
-    CStreetBrawlController m_tStreetBrawl; // offset 0xA0C8, size 0x28, align 255
-    char _pad_A0F0[0x10]; // offset 0xA0F0
+    uint32 m_ExperimentTokenHashCode; // offset 0xA078, size 0x4, align 4
+    int32 m_nPlayerDeathEventID; // offset 0xA07C, size 0x4, align 4
+    int32 m_nReplayChangedEvent; // offset 0xA080, size 0x4, align 4
+    int32 m_nGameOverEvent; // offset 0xA084, size 0x4, align 4
+    char _pad_A088[0x20]; // offset 0xA088
+    GameTime_t m_flHeroDiedTime; // offset 0xA0A8, size 0x4, align 255
+    char _pad_A0AC[0x4]; // offset 0xA0AC
+    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0xA0B0, size 0x8, align 8
+    char _pad_A0B8[0x8]; // offset 0xA0B8
+    CStreetBrawlController m_tStreetBrawl; // offset 0xA0C0, size 0x28, align 255
+    char _pad_A0E8[0x10]; // offset 0xA0E8
 };
