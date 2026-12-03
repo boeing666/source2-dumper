@@ -69,9 +69,15 @@ constexpr ModuleSystem kModuleSystems[] = {
 	{ .module = "resourcecompiler",    .iface = "ResourceCompilerSystem001" }, // Init fails (tools deps missing) after ConVar_Register
 };
 
-// IRenderDeviceMgr::CreateDevice(int adapter, int flags, int dxLevel): IAppSystem (0-10) + 7 adapter/mode
-// queries. Called by slot because only the main SDK branch declares the interface (dota's lacks it).
+// IRenderDeviceMgr::CreateDevice(int adapter, int flags, int dxLevel): IAppSystem (0-10) + the adapter/mode
+// queries (cs2/deadlock: 7; dota2 since build 7004: 5). Called by slot because only the main SDK branch
+// declares the interface (dota's lacks it). A wrong slot returns garbage instead of the device factory, the
+// device is never created and materialsystem2's Init faults on the null render device.
+#if defined(GAME_DOTA2)
+constexpr int kCreateDeviceSlot = 16;
+#else
 constexpr int kCreateDeviceSlot = 18;
+#endif
 constexpr int kDxLevel = 110; // lower is a fatal "Don't support DXLevel < 110"
 
 constexpr const char* kDeviceInterfaces[] = {
