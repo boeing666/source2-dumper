@@ -25,22 +25,23 @@ public:
     GameTime_t m_flCooldownStart; // offset 0x768, size 0x4, align 255
     GameTime_t m_flCooldownEnd; // offset 0x76C, size 0x4, align 255
     float32 m_flStoppedCooldownRemaining; // offset 0x770, size 0x4, align 4
-    GameTime_t m_flCastCompletedTime; // offset 0x774, size 0x4, align 255
-    GameTime_t m_flChannelStartTime; // offset 0x778, size 0x4, align 255
-    GameTime_t m_flCastDelayStartTime; // offset 0x77C, size 0x4, align 255
-    float32 m_flCastDelaySpeedScale; // offset 0x780, size 0x4, align 4
-    EAbilitySlots_t m_eAbilitySlot; // offset 0x784, size 0x2, align 2
-    char _pad_0786[0x2]; // offset 0x786
-    GameTime_t m_flPostCastDelayEndTime; // offset 0x788, size 0x4, align 255
-    int32 m_iRemainingCharges; // offset 0x78C, size 0x4, align 4
-    GameTime_t m_flChargeRechargeStart; // offset 0x790, size 0x4, align 255
-    GameTime_t m_flChargeRechargeEnd; // offset 0x794, size 0x4, align 255
-    GameTime_t m_flMovementControlActiveTime; // offset 0x798, size 0x4, align 255
-    GameTime_t m_flSelectedChangedTime; // offset 0x79C, size 0x4, align 255
-    GameTime_t m_flAltCastHoldStartTime; // offset 0x7A0, size 0x4, align 255
-    GameTime_t m_flAltCastDoubleTapStartTime; // offset 0x7A4, size 0x4, align 255
-    bool m_bCanBeImbued; // offset 0x7A8, size 0x1, align 1
-    char _pad_07A9[0x7]; // offset 0x7A9
+    GameTime_t m_flDeferredCooldownStart; // offset 0x774, size 0x4, align 255
+    GameTime_t m_flCastCompletedTime; // offset 0x778, size 0x4, align 255
+    GameTime_t m_flChannelStartTime; // offset 0x77C, size 0x4, align 255
+    GameTime_t m_flCastDelayStartTime; // offset 0x780, size 0x4, align 255
+    float32 m_flCastDelaySpeedScale; // offset 0x784, size 0x4, align 4
+    EAbilitySlots_t m_eAbilitySlot; // offset 0x788, size 0x2, align 2
+    char _pad_078A[0x2]; // offset 0x78A
+    GameTime_t m_flPostCastDelayEndTime; // offset 0x78C, size 0x4, align 255
+    int32 m_iRemainingCharges; // offset 0x790, size 0x4, align 4
+    GameTime_t m_flChargeRechargeStart; // offset 0x794, size 0x4, align 255
+    GameTime_t m_flChargeRechargeEnd; // offset 0x798, size 0x4, align 255
+    GameTime_t m_flMovementControlActiveTime; // offset 0x79C, size 0x4, align 255
+    GameTime_t m_flSelectedChangedTime; // offset 0x7A0, size 0x4, align 255
+    GameTime_t m_flAltCastHoldStartTime; // offset 0x7A4, size 0x4, align 255
+    GameTime_t m_flAltCastDoubleTapStartTime; // offset 0x7A8, size 0x4, align 255
+    bool m_bCanBeImbued; // offset 0x7AC, size 0x1, align 1
+    char _pad_07AD[0x3]; // offset 0x7AD
     C_NetworkUtlVectorBase< CUtlStringToken > m_vecImbuedAbilities; // offset 0x7B0, size 0x18, align 8
     bool m_bSelectionModeIsAltMode; // offset 0x7C8, size 0x1, align 1
     bool m_bPredErrorCheckChanneling; // offset 0x7C9, size 0x1, align 1
