@@ -12,10 +12,11 @@ public:
     CUtlVector< ModelReference_t > m_ModelList; // offset 0x230, size 0x18, align 8 | MPropertyFriendlyName MParticleRequireDefaultArrayEntry MPropertyAutoExpandSelf MPropertySortPriority
     ParticleAttributeIndex_t m_nBodyGroupField; // offset 0x248, size 0x4, align 255 | MPropertyFriendlyName MPropertyAttributeChoiceName
     ParticleAttributeIndex_t m_nSubModelField; // offset 0x24C, size 0x4, align 255 | MPropertyFriendlyName MPropertyAttributeChoiceName
-    bool m_bIgnoreNormal; // offset 0x250, size 0x1, align 1 | MPropertyStartGroup MPropertyFriendlyName MPropertySortPriority
-    bool m_bOrientZ; // offset 0x251, size 0x1, align 1 | MPropertyFriendlyName MPropertySortPriority MPropertySuppressExpr
-    bool m_bCenterOffset; // offset 0x252, size 0x1, align 1 | MPropertyFriendlyName MPropertySortPriority
-    char _pad_0253[0x5]; // offset 0x253
+    ParticleAttributeIndex_t m_nNormalField; // offset 0x250, size 0x4, align 255 | MPropertyStartGroup MPropertyFriendlyName MPropertyAttributeChoiceName MPropertySortPriority
+    bool m_bIgnoreNormal; // offset 0x254, size 0x1, align 1 | MPropertyFriendlyName MPropertySortPriority
+    bool m_bOrientZ; // offset 0x255, size 0x1, align 1 | MPropertyFriendlyName MPropertySortPriority MPropertySuppressExpr
+    bool m_bCenterOffset; // offset 0x256, size 0x1, align 1 | MPropertyFriendlyName MPropertySortPriority
+    char _pad_0257[0x1]; // offset 0x257
     CPerParticleVecInput m_vecLocalOffset; // offset 0x258, size 0x6D8, align 8 | MPropertyFriendlyName MPropertySortPriority
     CPerParticleVecInput m_vecLocalRotation; // offset 0x930, size 0x6D8, align 8 | MPropertyFriendlyName MPropertySortPriority
     bool m_bIgnoreRadius; // offset 0x1008, size 0x1, align 1 | MPropertyStartGroup MPropertyFriendlyName MPropertySortPriority

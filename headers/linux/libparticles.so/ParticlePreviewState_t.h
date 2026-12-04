@@ -1,6 +1,6 @@
 #pragma once
 
-struct ParticlePreviewState_t  // sizeof 0x70, align 0x8 (particles) {MGetKV3ClassDefaults}
+struct ParticlePreviewState_t  // sizeof 0x78, align 0x8 (particles) {MGetKV3ClassDefaults}
 {
     CUtlString m_previewModel; // offset 0x0, size 0x8, align 8
     uint32 m_nModSpecificData; // offset 0x8, size 0x4, align 4
@@ -22,4 +22,6 @@ struct ParticlePreviewState_t  // sizeof 0x70, align 0x8 (particles) {MGetKV3Cla
     char _pad_0056[0x2]; // offset 0x56
     Vector m_vecPreviewGravity; // offset 0x58, size 0xC, align 4
     Vector m_vecPreviewWind; // offset 0x64, size 0xC, align 4
+    bool m_bIsGroundplaneWater; // offset 0x70, size 0x1, align 1
+    char _pad_0071[0x7]; // offset 0x71
 };

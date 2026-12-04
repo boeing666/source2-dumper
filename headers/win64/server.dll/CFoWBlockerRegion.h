@@ -10,5 +10,6 @@ public:
     float32 m_flMinY; // offset 0x508, size 0x4, align 4
     float32 m_flMaxY; // offset 0x50C, size 0x4, align 4
     float32 m_flGridSize; // offset 0x510, size 0x4, align 4
-    char _pad_0514[0x4]; // offset 0x514
+    bool m_bBatchingChanges; // offset 0x514, size 0x1, align 1
+    char _pad_0515[0x3]; // offset 0x515
 };

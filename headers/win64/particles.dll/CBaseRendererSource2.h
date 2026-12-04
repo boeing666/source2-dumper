@@ -12,7 +12,7 @@ public:
     CParticleCollectionRendererVecInput m_vecColorScale; // offset 0x698, size 0x6D8, align 8 | MPropertyFriendlyName MPropertySortPriority
     ParticleColorBlendType_t m_nColorBlendType; // offset 0xD70, size 0x4, align 4 | MPropertyFriendlyName MPropertySortPriority
     SpriteCardShaderType_t m_nShaderType; // offset 0xD74, size 0x4, align 4 | MPropertyStartGroup MPropertyFriendlyName MPropertySortPriority
-    CUtlString m_strShaderOverride; // offset 0xD78, size 0x8, align 8 | MPropertyFriendlyName MPropertySuppressExpr MPropertySortPriority
+    CUtlString m_strShaderOverride; // offset 0xD78, size 0x8, align 8 | MPropertyFriendlyName MPropertyAttributeSuggestionName MPropertySuppressExpr MPropertySortPriority
     CParticleCollectionRendererFloatInput m_flCenterXOffset; // offset 0xD80, size 0x178, align 8 | MPropertyFriendlyName MPropertySortPriority
     CParticleCollectionRendererFloatInput m_flCenterYOffset; // offset 0xEF8, size 0x178, align 8 | MPropertyFriendlyName MPropertySortPriority
     float32 m_flBumpStrength; // offset 0x1070, size 0x4, align 4 | MPropertyFriendlyName MPropertySortPriority

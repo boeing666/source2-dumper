@@ -1,6 +1,6 @@
 #pragma once
 
-class CBasePlayerController : public CBaseEntity /*0x0*/  // sizeof 0x7B8, align 0x8 [vtable] (server)
+class CBasePlayerController : public CBaseEntity /*0x0*/  // sizeof 0x7B0, align 0x8 [vtable] (server)
 {
 public:
     char _pad_0000[0x4A0]; // offset 0x0
@@ -38,5 +38,5 @@ public:
     bool m_bNoClipEnabled; // offset 0x700, size 0x1, align 1
     char _pad_0701[0x3]; // offset 0x701
     uint32 m_iDesiredFOV; // offset 0x704, size 0x4, align 4
-    char _pad_0708[0xB0]; // offset 0x708
+    char _pad_0708[0xA8]; // offset 0x708
 };

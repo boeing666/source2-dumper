@@ -1,7 +1,7 @@
 #pragma once
 
-class CDOTA_Dazzle_NothlProjection_PhysicalBodyDebuff : public CDOTA_Modifier_Muerta_PartingShot_PhysicalBodyDebuff /*0x0*/  // sizeof 0x1B00, align 0xFF [vtable] (client)
+class CDOTA_Dazzle_NothlProjection_PhysicalBodyDebuff : public CDOTA_Modifier_Muerta_PartingShot_PhysicalBodyDebuff /*0x0*/  // sizeof 0x1B20, align 0xFF [vtable] (client)
 {
 public:
-    char _pad_0000[0x1B00]; // offset 0x0
+    char _pad_0000[0x1B20]; // offset 0x0
 };

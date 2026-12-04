@@ -10,7 +10,7 @@ public:
     int16 m_startBoneMaskNodeIdx; // offset 0x10, size 0x2, align 2
     char _pad_0012[0x2]; // offset 0x12
     float32 m_flDuration; // offset 0x14, size 0x4, align 4
-    NmPercent_t m_boneMaskBlendInTimePercentage; // offset 0x18, size 0x4, align 4
+    NmPercent_t m_maskHoldTimePercentage; // offset 0x18, size 0x4, align 4
     float32 m_flTimeOffset; // offset 0x1C, size 0x4, align 4
     CNmBitFlags m_transitionOptions; // offset 0x20, size 0x4, align 4
     int16 m_targetSyncIDNodeIdx; // offset 0x24, size 0x2, align 2

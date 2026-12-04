@@ -1,6 +1,6 @@
 #pragma once
 
-class CFuncMover : public CBaseModelEntity /*0x0*/  // sizeof 0xF30, align 0x10 [vtable] (server)
+class CFuncMover : public CBaseModelEntity /*0x0*/  // sizeof 0xF50, align 0x10 [vtable] (server)
 {
 public:
     char _pad_0000[0xBA0]; // offset 0x0
@@ -103,42 +103,44 @@ public:
     CEntityIOOutput m_OnStartReverse; // offset 0xDD8, size 0x18, align 255
     CEntityIOOutput m_OnStop; // offset 0xDF0, size 0x18, align 255
     CEntityIOOutput m_OnStopped; // offset 0xE08, size 0x18, align 255
-    bool m_bNextNodeReturnsCurrent; // offset 0xE20, size 0x1, align 1
-    bool m_bStartedMoving; // offset 0xE21, size 0x1, align 1
-    char _pad_0E22[0x1E]; // offset 0xE22
-    CFuncMover::FollowEntityDirection_t m_eFollowEntityDirection; // offset 0xE40, size 0x4, align 4
-    CHandle< CFuncMover > m_hFollowMover; // offset 0xE44, size 0x4, align 4
-    CUtlSymbolLarge m_iszFollowEntityName; // offset 0xE48, size 0x8, align 8
-    CUtlSymbolLarge m_iszFollowMoverEntityName; // offset 0xE50, size 0x8, align 8
-    float32 m_flFollowMoverDistance; // offset 0xE58, size 0x4, align 4
-    float32 m_flFollowMoverRatio; // offset 0xE5C, size 0x4, align 4
-    float32 m_flFollowMoverCalculatedDistance; // offset 0xE60, size 0x4, align 4
-    float32 m_flFollowMoverSpringStrength; // offset 0xE64, size 0x4, align 4
-    int32 m_nFollowMoverConstraintPriority; // offset 0xE68, size 0x4, align 4
-    Vector2D m_vecFollowMoverCouplerRange; // offset 0xE6C, size 0x8, align 4
-    bool m_bFollowConstraintsInitialized; // offset 0xE74, size 0x1, align 1
-    char _pad_0E75[0x3]; // offset 0xE75
-    CFuncMover::FollowConstraint_t m_eFollowConstraint; // offset 0xE78, size 0x4, align 4
-    float32 m_flFollowMoverSpeed; // offset 0xE7C, size 0x4, align 4
-    float32 m_flFollowMoverVelocity; // offset 0xE80, size 0x4, align 4
-    GameTick_t m_nTickMovementRan; // offset 0xE84, size 0x4, align 255
-    GameTick_t m_nTickDependenciesResolved; // offset 0xE88, size 0x4, align 255
-    FuncMoverMovementSummary_t m_movementSummary; // offset 0xE8C, size 0x20, align 4
-    FuncMoverMovementSummary_t m_movementSummaryAfterTransition; // offset 0xEAC, size 0x20, align 4
-    char _pad_0ECC[0x1C]; // offset 0xECC
-    CUtlVector< FuncMoverTransitionRecord_t > m_vecTransitionHistory; // offset 0xEE8, size 0x18, align 8
-    int32 m_nNextTransitionId; // offset 0xF00, size 0x4, align 4
-    int32 m_nNextFollowMoverTransitionId; // offset 0xF04, size 0x4, align 4
-    int32 m_nReplayingFollowMoverTransitionId; // offset 0xF08, size 0x4, align 4
-    bool m_bStopFromBeginStopTarget; // offset 0xF0C, size 0x1, align 1
-    bool m_bQueueStop; // offset 0xF0D, size 0x1, align 1
-    bool m_bQueueStopMoving; // offset 0xF0E, size 0x1, align 1
-    bool m_bQueueSetupPathMover; // offset 0xF0F, size 0x1, align 1
-    CFuncMover::PathRebuildStrategy_t m_ePathRebuildStrategy; // offset 0xF10, size 0x4, align 4
-    CFuncMover::FindFollowMoverStrategy_t m_eFindFollowMoverStrategy; // offset 0xF14, size 0x4, align 4
-    bool m_bDisableDecelerationToStop; // offset 0xF18, size 0x1, align 1
-    char _pad_0F19[0x3]; // offset 0xF19
-    Vector m_vOffsetFromPath; // offset 0xF1C, size 0xC, align 4
-    char _pad_0F28[0x4]; // offset 0xF28
-    CHandle< CPathMoverEntitySpawner > m_hPathMoverEntitySpawner; // offset 0xF2C, size 0x4, align 4
+    CEntityIOOutput m_OnRemove; // offset 0xE20, size 0x18, align 255
+    bool m_bNextNodeReturnsCurrent; // offset 0xE38, size 0x1, align 1
+    bool m_bStartedMoving; // offset 0xE39, size 0x1, align 1
+    char _pad_0E3A[0x1E]; // offset 0xE3A
+    CFuncMover::FollowEntityDirection_t m_eFollowEntityDirection; // offset 0xE58, size 0x4, align 4
+    CHandle< CFuncMover > m_hFollowMover; // offset 0xE5C, size 0x4, align 4
+    CUtlSymbolLarge m_iszFollowEntityName; // offset 0xE60, size 0x8, align 8
+    CUtlSymbolLarge m_iszFollowMoverEntityName; // offset 0xE68, size 0x8, align 8
+    float32 m_flFollowMoverDistance; // offset 0xE70, size 0x4, align 4
+    float32 m_flFollowMoverRatio; // offset 0xE74, size 0x4, align 4
+    float32 m_flFollowMoverCalculatedDistance; // offset 0xE78, size 0x4, align 4
+    float32 m_flFollowMoverSpringStrength; // offset 0xE7C, size 0x4, align 4
+    int32 m_nFollowMoverConstraintPriority; // offset 0xE80, size 0x4, align 4
+    Vector2D m_vecFollowMoverCouplerRange; // offset 0xE84, size 0x8, align 4
+    bool m_bFollowConstraintsInitialized; // offset 0xE8C, size 0x1, align 1
+    char _pad_0E8D[0x3]; // offset 0xE8D
+    CFuncMover::FollowConstraint_t m_eFollowConstraint; // offset 0xE90, size 0x4, align 4
+    float32 m_flFollowMoverSpeed; // offset 0xE94, size 0x4, align 4
+    float32 m_flFollowMoverVelocity; // offset 0xE98, size 0x4, align 4
+    GameTick_t m_nTickMovementRan; // offset 0xE9C, size 0x4, align 255
+    GameTick_t m_nTickDependenciesResolved; // offset 0xEA0, size 0x4, align 255
+    FuncMoverMovementSummary_t m_movementSummary; // offset 0xEA4, size 0x20, align 4
+    FuncMoverMovementSummary_t m_movementSummaryAfterTransition; // offset 0xEC4, size 0x20, align 4
+    char _pad_0EE4[0x1C]; // offset 0xEE4
+    CUtlVector< FuncMoverTransitionRecord_t > m_vecTransitionHistory; // offset 0xF00, size 0x18, align 8
+    int32 m_nNextTransitionId; // offset 0xF18, size 0x4, align 4
+    int32 m_nNextFollowMoverTransitionId; // offset 0xF1C, size 0x4, align 4
+    int32 m_nReplayingFollowMoverTransitionId; // offset 0xF20, size 0x4, align 4
+    bool m_bStopFromBeginStopTarget; // offset 0xF24, size 0x1, align 1
+    bool m_bQueueStop; // offset 0xF25, size 0x1, align 1
+    bool m_bQueueStopMoving; // offset 0xF26, size 0x1, align 1
+    bool m_bQueueSetupPathMover; // offset 0xF27, size 0x1, align 1
+    CFuncMover::PathRebuildStrategy_t m_ePathRebuildStrategy; // offset 0xF28, size 0x4, align 4
+    CFuncMover::FindFollowMoverStrategy_t m_eFindFollowMoverStrategy; // offset 0xF2C, size 0x4, align 4
+    bool m_bDisableDecelerationToStop; // offset 0xF30, size 0x1, align 1
+    char _pad_0F31[0x3]; // offset 0xF31
+    Vector m_vOffsetFromPath; // offset 0xF34, size 0xC, align 4
+    char _pad_0F40[0x4]; // offset 0xF40
+    CHandle< CPathMoverEntitySpawner > m_hPathMoverEntitySpawner; // offset 0xF44, size 0x4, align 4
+    char _pad_0F48[0x8]; // offset 0xF48
 };

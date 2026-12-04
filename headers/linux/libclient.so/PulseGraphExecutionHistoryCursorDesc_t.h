@@ -13,5 +13,6 @@ struct PulseGraphExecutionHistoryCursorDesc_t  // sizeof 0x50, align 0x8 (pulse_
     float32 flLastReferenced; // offset 0x48, size 0x4, align 4
     bool bWasAnObservableComputation; // offset 0x4C, size 0x1, align 1
     bool bOverflowedInstructionHistoryLimit; // offset 0x4D, size 0x1, align 1
-    char _pad_004E[0x2]; // offset 0x4E
+    bool bCausedHighLoadNode; // offset 0x4E, size 0x1, align 1
+    char _pad_004F[0x1]; // offset 0x4F
 };

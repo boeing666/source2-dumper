@@ -1,6 +1,6 @@
 #pragma once
 
-struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
+struct DOTAAbilityDefinition_t  // sizeof 0x2C0, align 0xFF (client)
 {
     CUtlString m_sAbilityName; // offset 0x0, size 0x8, align 8
     uint8_t m_bDisplayAdditionalHeroes : 1; // offset 0x0
@@ -15,7 +15,7 @@ struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
     uint8_t m_bItemAvailableAtSecretShop : 1; // offset 0x0
     uint8_t m_bItemRecipeConsumesCharges : 1; // offset 0x0
     uint8_t m_bItemIsRecipeGenerated : 1; // offset 0x0
-    uint8_t m_bIsItem : 1; // offset 0x0
+    uint8_t m_bItemIsRecipe : 1; // offset 0x0
     uint8_t m_bEnableChargeDisplayOverride : 1; // offset 0x0
     uint8_t m_bImbueRequiresAOE : 1; // offset 0x0
     uint8_t m_bShowGiveIndicatorOnTargetCast : 1; // offset 0x0
@@ -47,7 +47,7 @@ struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
     uint8_t m_bIsGrantedByScepter : 1; // offset 0x0
     uint8_t m_bOnLearnbar : 1; // offset 0x0
     uint8_t m_bOnCastbar : 1; // offset 0x0
-    uint8_t m_bItemIsRecipe : 1; // offset 0x0
+    uint8_t m_bIsItem : 1; // offset 0x0
     uint8_t m_bItemContributesToNetWorthWhenDropped : 1; // offset 0x0
     CUtlString m_sBaseAbilityName; // offset 0x8, size 0x8, align 8
     CUtlString m_sTextureName; // offset 0x10, size 0x8, align 8
@@ -122,8 +122,9 @@ struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
     CUtlString m_sLinkedShardAbility; // offset 0x288, size 0x8, align 8
     CUtlString m_sLinkedForbiddenTomeAbility; // offset 0x290, size 0x8, align 8
     CUtlString m_sDependentOnAbility; // offset 0x298, size 0x8, align 8
-    int32 m_nKillToastOverride; // offset 0x2A0, size 0x4, align 4
-    int32 m_iLevelsBetweenUpgrades; // offset 0x2A4, size 0x4, align 4
-    int32 m_iRequiredLevel; // offset 0x2A8, size 0x4, align 4
-    char _pad_02AC[0xC]; // offset 0x2AC
+    CUtlString m_sAffixModifierName; // offset 0x2A0, size 0x8, align 8
+    int32 m_nKillToastOverride; // offset 0x2A8, size 0x4, align 4
+    int32 m_iLevelsBetweenUpgrades; // offset 0x2AC, size 0x4, align 4
+    int32 m_iRequiredLevel; // offset 0x2B0, size 0x4, align 4
+    char _pad_02B4[0xC]; // offset 0x2B4
 };

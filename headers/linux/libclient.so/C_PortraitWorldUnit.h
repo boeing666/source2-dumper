@@ -1,6 +1,6 @@
 #pragma once
 
-class C_PortraitWorldUnit : public C_DOTA_BaseNPC /*0x0*/  // sizeof 0x20B0, align 0x10 [vtable] (client) {MEntityAllowsPortraitWorldSpawn}
+class C_PortraitWorldUnit : public C_DOTA_BaseNPC /*0x0*/  // sizeof 0x20D0, align 0x10 [vtable] (client) {MEntityAllowsPortraitWorldSpawn}
 {
 public:
     char _pad_0000[0x1CD0]; // offset 0x0
@@ -30,6 +30,7 @@ public:
     CUtlSymbolLarge m_cameraName; // offset 0x1F18, size 0x8, align 8
     char _pad_1F20[0x50]; // offset 0x1F20
     ParticleIndex_t m_nPortraitParticle; // offset 0x1F70, size 0x4, align 255
-    int32 m_nCourierType; // offset 0x1F74, size 0x4, align 4
-    char _pad_1F78[0x138]; // offset 0x1F78
+    char _pad_1F74[0x1C]; // offset 0x1F74
+    int32 m_nCourierType; // offset 0x1F90, size 0x4, align 4
+    char _pad_1F94[0x13C]; // offset 0x1F94
 };

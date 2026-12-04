@@ -1,6 +1,6 @@
 #pragma once
 
-class CParticleSystem : public CBaseModelEntity /*0x0*/  // sizeof 0x1128, align 0x8 [vtable] (server) {MEntityAllowsPortraitWorldSpawn}
+class CParticleSystem : public CBaseModelEntity /*0x0*/  // sizeof 0x1130, align 0x8 [vtable] (server) {MEntityAllowsPortraitWorldSpawn}
 {
 public:
     char _pad_0000[0xB9C]; // offset 0x0
@@ -32,4 +32,6 @@ public:
     Vector m_vecDataCPValue; // offset 0x1114, size 0xC, align 4
     int32 m_nTintCP; // offset 0x1120, size 0x4, align 4
     Color m_clrTint; // offset 0x1124, size 0x4, align 4
+    bool m_bAggregate; // offset 0x1128, size 0x1, align 1
+    char _pad_1129[0x7]; // offset 0x1129
 };

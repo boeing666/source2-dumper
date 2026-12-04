@@ -1,6 +1,6 @@
 #pragma once
 
-class CLightComponent : public CEntityComponent /*0x0*/  // sizeof 0x1B8, align 0xFF [vtable] (client) {MGetKV3ClassDefaults}
+class CLightComponent : public CEntityComponent /*0x0*/  // sizeof 0x1D8, align 0xFF [vtable] (client) {MGetKV3ClassDefaults}
 {
 public:
     char _pad_0000[0x38]; // offset 0x0
@@ -76,10 +76,9 @@ public:
     float32 m_flSkyIntensity; // offset 0x194, size 0x4, align 4
     Color m_SkyAmbientBounce; // offset 0x198, size 0x4, align 4
     bool m_bUseSecondaryColor; // offset 0x19C, size 0x1, align 1
-    bool m_bMixedShadows; // offset 0x19D, size 0x1, align 1 | MNotSaved
-    char _pad_019E[0x2]; // offset 0x19E
+    char _pad_019D[0x3]; // offset 0x19D
     GameTime_t m_flLightStyleStartTime; // offset 0x1A0, size 0x4, align 255
     float32 m_flCapsuleLength; // offset 0x1A4, size 0x4, align 4
     float32 m_flMinRoughness; // offset 0x1A8, size 0x4, align 4
-    char _pad_01AC[0xC]; // offset 0x1AC
+    char _pad_01AC[0x2C]; // offset 0x1AC
 };

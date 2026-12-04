@@ -1,6 +1,6 @@
 #pragma once
 
-struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
+struct DOTAAbilityDefinition_t  // sizeof 0x2C0, align 0xFF (client)
 {
     uint8_t m_bItemStackable : 1; // offset 0x0
     uint8_t m_bCanSkipBackpackCooldown : 1; // offset 0x0
@@ -122,8 +122,9 @@ struct DOTAAbilityDefinition_t  // sizeof 0x2B8, align 0xFF (client)
     CUtlString m_sLinkedShardAbility; // offset 0x288, size 0x8, align 8
     CUtlString m_sLinkedForbiddenTomeAbility; // offset 0x290, size 0x8, align 8
     CUtlString m_sDependentOnAbility; // offset 0x298, size 0x8, align 8
-    int32 m_nKillToastOverride; // offset 0x2A0, size 0x4, align 4
-    int32 m_iLevelsBetweenUpgrades; // offset 0x2A4, size 0x4, align 4
-    int32 m_iRequiredLevel; // offset 0x2A8, size 0x4, align 4
-    char _pad_02AC[0xC]; // offset 0x2AC
+    CUtlString m_sAffixModifierName; // offset 0x2A0, size 0x8, align 8
+    int32 m_nKillToastOverride; // offset 0x2A8, size 0x4, align 4
+    int32 m_iLevelsBetweenUpgrades; // offset 0x2AC, size 0x4, align 4
+    int32 m_iRequiredLevel; // offset 0x2B0, size 0x4, align 4
+    char _pad_02B4[0xC]; // offset 0x2B4
 };

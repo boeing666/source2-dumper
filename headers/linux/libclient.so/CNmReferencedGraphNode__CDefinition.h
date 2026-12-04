@@ -4,7 +4,7 @@ class CNmReferencedGraphNode::CDefinition : public CNmPoseNode::CDefinition /*0x
 {
 public:
     char _pad_0000[0xA]; // offset 0x0
-    int16 m_nReferencedGraphIdx; // offset 0xA, size 0x2, align 2
-    int16 m_nFallbackNodeIdx; // offset 0xC, size 0x2, align 2
-    char _pad_000E[0x2]; // offset 0xE
+    int16 m_nFallbackNodeIdx; // offset 0xA, size 0x2, align 2
+    bool m_bIsInternalGraphSlot; // offset 0xC, size 0x1, align 1
+    char _pad_000D[0x3]; // offset 0xD
 };

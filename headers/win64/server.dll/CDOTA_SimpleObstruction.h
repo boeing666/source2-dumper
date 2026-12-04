@@ -8,7 +8,8 @@ public:
     bool m_bBlockFoW; // offset 0x4B1, size 0x1, align 1
     bool m_bBlockNav; // offset 0x4B2, size 0x1, align 1
     char _pad_04B3[0x1]; // offset 0x4B3
-    uint32 m_unOccluderID; // offset 0x4B4, size 0x4, align 4
-    bool m_bBlockingGridNav; // offset 0x4B8, size 0x1, align 1
-    char _pad_04B9[0x7]; // offset 0x4B9
+    int32 m_eTeamBlocked; // offset 0x4B4, size 0x4, align 4
+    uint32 m_unOccluderID; // offset 0x4B8, size 0x4, align 4
+    bool m_bBlockingGridNav; // offset 0x4BC, size 0x1, align 1
+    char _pad_04BD[0x3]; // offset 0x4BD
 };

@@ -1,9 +1,9 @@
 #pragma once
 
-class CDOTA_Modifier_DarkWillow_Debuff_Fear : public CDOTA_Modifier_Fear /*0x0*/  // sizeof 0x1B08, align 0xFF [vtable] (server)
+class CDOTA_Modifier_DarkWillow_Debuff_Fear : public CDOTA_Modifier_Fear /*0x0*/  // sizeof 0x1B28, align 0xFF [vtable] (server)
 {
 public:
-    char _pad_0000[0x1B04]; // offset 0x0
-    bool m_bDidGiveOrder; // offset 0x1B04, size 0x1, align 1
-    char _pad_1B05[0x3]; // offset 0x1B05
+    char _pad_0000[0x1B24]; // offset 0x0
+    bool m_bDidGiveOrder; // offset 0x1B24, size 0x1, align 1
+    char _pad_1B25[0x3]; // offset 0x1B25
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-class CVoiceContainerGranulator : public CVoiceContainerAsyncGenerator /*0x0*/  // sizeof 0x178, align 0x8 [vtable] (soundsystem_voicecontainers) {MGetKV3ClassDefaults MPropertyFriendlyName}
+class CVoiceContainerGranulator : public CVoiceContainerAsyncGenerator /*0x0*/  // sizeof 0x1A0, align 0x8 [vtable] (soundsystem_voicecontainers) {MGetKV3ClassDefaults MPropertyFriendlyName}
 {
 public:
     char _pad_0000[0x88]; // offset 0x0
@@ -14,5 +14,5 @@ public:
     bool m_bDoubleBufferSourceAudio; // offset 0xA8, size 0x1, align 1 | MPropertyFriendlyName
     char _pad_00A9[0x3]; // offset 0xA9
     float32 m_flMaxSourceLength; // offset 0xAC, size 0x4, align 4 | MPropertyFriendlyName
-    char _pad_00B0[0xC8]; // offset 0xB0
+    char _pad_00B0[0xF0]; // offset 0xB0
 };

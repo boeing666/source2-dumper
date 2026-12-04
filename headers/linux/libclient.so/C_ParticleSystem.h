@@ -1,6 +1,6 @@
 #pragma once
 
-class C_ParticleSystem : public C_BaseModelEntity /*0x0*/  // sizeof 0x1338, align 0x8 [vtable] (client) {MEntityAllowsPortraitWorldSpawn}
+class C_ParticleSystem : public C_BaseModelEntity /*0x0*/  // sizeof 0x1340, align 0x8 [vtable] (client) {MEntityAllowsPortraitWorldSpawn}
 {
 public:
     char _pad_0000[0xD68]; // offset 0x0
@@ -32,8 +32,9 @@ public:
     Vector m_vecDataCPValue; // offset 0x12DC, size 0xC, align 4
     int32 m_nTintCP; // offset 0x12E8, size 0x4, align 4
     Color m_clrTint; // offset 0x12EC, size 0x4, align 4
-    char _pad_12F0[0x20]; // offset 0x12F0
-    bool m_bOldActive; // offset 0x1310, size 0x1, align 1 | MNotSaved
-    bool m_bOldFrozen; // offset 0x1311, size 0x1, align 1 | MNotSaved
-    char _pad_1312[0x26]; // offset 0x1312
+    bool m_bAggregate; // offset 0x12F0, size 0x1, align 1
+    char _pad_12F1[0x27]; // offset 0x12F1
+    bool m_bOldActive; // offset 0x1318, size 0x1, align 1 | MNotSaved
+    bool m_bOldFrozen; // offset 0x1319, size 0x1, align 1 | MNotSaved
+    char _pad_131A[0x26]; // offset 0x131A
 };

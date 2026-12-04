@@ -1,6 +1,6 @@
 #pragma once
 
-class C_INIT_StatusEffectTf : public CParticleFunctionInitializer /*0x0*/  // sizeof 0x248, align 0x8 [vtable] (particles) {MGetKV3ClassDefaults}
+class C_INIT_StatusEffectTf : public CParticleFunctionInitializer /*0x0*/  // sizeof 0x260, align 0x8 [vtable] (particles) {MGetKV3ClassDefaults}
 {
 public:
     char _pad_0000[0x1E8]; // offset 0x0
@@ -29,5 +29,11 @@ public:
     float32 m_flSFXAnimationTimeOffset; // offset 0x238, size 0x4, align 4 | MPropertyFriendlyName
     float32 m_flSFXSUseModelUVs; // offset 0x23C, size 0x4, align 4 | MPropertyFriendlyName
     float32 m_flSFXEnvMapAmount; // offset 0x240, size 0x4, align 4 | MPropertyFriendlyName
-    char _pad_0244[0x4]; // offset 0x244
+    float32 m_flSFXDetailFresnelAmount; // offset 0x244, size 0x4, align 4 | MPropertyFriendlyName MPropertyAttributeRange MPropertyDescription
+    float32 m_flSFXDetailFresnelExponent; // offset 0x248, size 0x4, align 4 | MPropertyFriendlyName
+    float32 m_flSFXDetailFresnelBias; // offset 0x24C, size 0x4, align 4 | MPropertyFriendlyName
+    float32 m_flSFXDetailFresnelScale; // offset 0x250, size 0x4, align 4 | MPropertyFriendlyName
+    float32 m_flSFXDetailFadeStart; // offset 0x254, size 0x4, align 4 | MPropertyFriendlyName MPropertyDescription
+    float32 m_flSFXDetailFadeDistance; // offset 0x258, size 0x4, align 4 | MPropertyFriendlyName MPropertyDescription
+    char _pad_025C[0x4]; // offset 0x25C
 };

@@ -1,9 +1,9 @@
 #pragma once
 
-class C_DOTASceneEntity : public C_SceneEntity /*0x0*/  // sizeof 0x678, align 0x8 [vtable] (client)
+class C_DOTASceneEntity : public C_SceneEntity /*0x0*/  // sizeof 0x680, align 0x8 [vtable] (client)
 {
 public:
     char _pad_0000[0x660]; // offset 0x0
     int32 m_nCustomStackIndex; // offset 0x660, size 0x4, align 4
-    char _pad_0664[0x14]; // offset 0x664
+    char _pad_0664[0x1C]; // offset 0x664
 };

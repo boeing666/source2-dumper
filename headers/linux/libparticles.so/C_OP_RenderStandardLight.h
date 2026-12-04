@@ -28,7 +28,7 @@ public:
     bool m_bRenderDiffuse; // offset 0x15E8, size 0x1, align 1 | MPropertyFriendlyName MPropertySuppressExpr
     bool m_bRenderSpecular; // offset 0x15E9, size 0x1, align 1 | MPropertyFriendlyName MPropertySuppressExpr
     char _pad_15EA[0x6]; // offset 0x15EA
-    CUtlString m_lightCookie; // offset 0x15F0, size 0x8, align 8 | MPropertyFriendlyName
+    CStrongHandle< InfoForResourceTypeCTextureBase > m_hLightCookie; // offset 0x15F0, size 0x8, align 8 | MPropertyFriendlyName MPropertySuppressExpr
     int32 m_nPriority; // offset 0x15F8, size 0x4, align 4 | MPropertyFriendlyName
     ParticleLightFogLightingMode_t m_nFogLightingMode; // offset 0x15FC, size 0x4, align 4 | MPropertyFriendlyName MPropertySuppressExpr
     CParticleCollectionRendererFloatInput m_flFogContribution; // offset 0x1600, size 0x170, align 8 | MPropertyFriendlyName MPropertySuppressExpr

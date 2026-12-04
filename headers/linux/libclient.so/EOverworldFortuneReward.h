@@ -24,4 +24,7 @@ enum EOverworldFortuneReward : uint32_t  // sizeof 0x4
     k_eOverworldFortuneReward_FireworksCharges = 19,
     k_eOverworldFortuneReward_PieCharges = 20,
     k_eOverworldFortuneReward_LastHeroPlayedTokens = 21,
+    k_eOverworldFortuneReward_CandyworksReroll = 22,
+    k_eOverworldFortuneReward_BlessingsCurrencySmall = 23,
+    k_eOverworldFortuneReward_BlessingsCurrencyLarge = 24,
 };

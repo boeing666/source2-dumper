@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_BaseNPC_Hero : public CDOTA_BaseNPC_Additive /*0x0*/  // sizeof 0x20B0, align 0x8 [vtable] (server)
+class CDOTA_BaseNPC_Hero : public CDOTA_BaseNPC_Additive /*0x0*/  // sizeof 0x2148, align 0x8 [vtable] (server)
 {
 public:
     char _pad_0000[0x1AC0]; // offset 0x0
@@ -60,48 +60,48 @@ public:
     float32 m_flKillStreakStartTime; // offset 0x1C4C, size 0x4, align 4
     bool m_bDisableWearables; // offset 0x1C50, size 0x1, align 1
     char _pad_1C51[0x3]; // offset 0x1C51
-    CHandle< CDOTAWearableItem >[112] m_hTogglableWearable; // offset 0x1C54, size 0x1C0, align 4
-    char _pad_1E14[0x4]; // offset 0x1E14
-    CDOTA_BaseNPC_Hero::KillInfo_t m_KillInfo; // offset 0x1E18, size 0x20, align 255
-    CountdownTimer m_DirectorAbilityActivity; // offset 0x1E38, size 0x18, align 8
-    bool m_bReincarnating; // offset 0x1E50, size 0x1, align 1
-    bool m_bCustomKillEffect; // offset 0x1E51, size 0x1, align 1
-    char _pad_1E52[0x2]; // offset 0x1E52
-    GameTime_t m_flSpawnedAt; // offset 0x1E54, size 0x4, align 255
-    CNetworkUtlVectorBase< CHandle< CBaseEntity > > m_hFacetAbilities; // offset 0x1E58, size 0x18, align 8
-    CNetworkUtlVectorBase< int32 > m_vecHiddenLoadoutSlots; // offset 0x1E70, size 0x18, align 8
-    CountdownTimer m_PurchaseItemTimer; // offset 0x1E88, size 0x18, align 8
-    CountdownTimer m_NeutralItemTimer; // offset 0x1EA0, size 0x18, align 8
-    CountdownTimer m_RetrieveItemsFromStashTimer; // offset 0x1EB8, size 0x18, align 8
-    CountdownTimer m_RequestGoToSecretShopTimer; // offset 0x1ED0, size 0x18, align 8
-    int32 m_iNextItemToPurchase; // offset 0x1EE8, size 0x4, align 4
-    bool m_bDoesNextItemCompleteRecipe; // offset 0x1EEC, size 0x1, align 1
-    char _pad_1EED[0x3]; // offset 0x1EED
-    CUtlVector< sLoadoutItem > m_Loadout; // offset 0x1EF0, size 0x18, align 8
-    CUtlVector< std::pair< AbilityID_t, bool > > m_BuildingOrBuilt; // offset 0x1F08, size 0x18, align 8
-    sLoadoutItem m_TPScroll; // offset 0x1F20, size 0x18, align 255
-    sLoadoutItem m_Smoke; // offset 0x1F38, size 0x18, align 255
-    sLoadoutItem m_Dust; // offset 0x1F50, size 0x18, align 255
-    sLoadoutItem m_Gem; // offset 0x1F68, size 0x18, align 255
-    sLoadoutItem m_SentryWard; // offset 0x1F80, size 0x18, align 255
-    sLoadoutItem m_ObserverWard; // offset 0x1F98, size 0x18, align 255
-    bool m_bAutoPurchaseItems; // offset 0x1FB0, size 0x1, align 1
-    bool m_bBuybackDisabled; // offset 0x1FB1, size 0x1, align 1
-    char _pad_1FB2[0x6]; // offset 0x1FB2
-    CUtlVector< CHandle< CDOTA_BaseNPC_Pet > > m_hPets; // offset 0x1FB8, size 0x18, align 8
-    bool m_bPreventPetSpawn; // offset 0x1FD0, size 0x1, align 1
-    char _pad_1FD1[0x7]; // offset 0x1FD1
-    CDOTAMusicProbabilityEntry m_MusicProbabilityGank; // offset 0x1FD8, size 0x28, align 255
-    char _pad_2000[0x28]; // offset 0x2000
-    CUtlString m_strCustomKillEffect; // offset 0x2028, size 0x8, align 8
-    CUtlString m_strCustomHexModel; // offset 0x2030, size 0x8, align 8
-    ParticleIndex_t m_nKillStreakFX; // offset 0x2038, size 0x4, align 255
-    char _pad_203C[0x4]; // offset 0x203C
-    CUtlVector< sAcquireHistory > m_vecItemPurchaseHistory; // offset 0x2040, size 0x18, align 8
-    CUtlVector< sAcquireHistory > m_vecAbilitySkillHistory; // offset 0x2058, size 0x18, align 8
-    CUtlVector< sAcquireHistory > m_vecNeutralItemEquippedHistory; // offset 0x2070, size 0x18, align 8
-    char _pad_2088[0x8]; // offset 0x2088
-    CUtlVector< CHandle< CDOTA_BaseNPC_Hero > > m_vecExpiredIllusions; // offset 0x2090, size 0x18, align 8
-    char _pad_20A8[0x4]; // offset 0x20A8
-    float32 m_flLastTimeLookedAtByDirector; // offset 0x20AC, size 0x4, align 4
+    CHandle< CDOTAWearableItem >[150] m_hTogglableWearable; // offset 0x1C54, size 0x258, align 4
+    char _pad_1EAC[0x4]; // offset 0x1EAC
+    CDOTA_BaseNPC_Hero::KillInfo_t m_KillInfo; // offset 0x1EB0, size 0x20, align 255
+    CountdownTimer m_DirectorAbilityActivity; // offset 0x1ED0, size 0x18, align 8
+    bool m_bReincarnating; // offset 0x1EE8, size 0x1, align 1
+    bool m_bCustomKillEffect; // offset 0x1EE9, size 0x1, align 1
+    char _pad_1EEA[0x2]; // offset 0x1EEA
+    GameTime_t m_flSpawnedAt; // offset 0x1EEC, size 0x4, align 255
+    CNetworkUtlVectorBase< CHandle< CBaseEntity > > m_hFacetAbilities; // offset 0x1EF0, size 0x18, align 8
+    CNetworkUtlVectorBase< int32 > m_vecHiddenLoadoutSlots; // offset 0x1F08, size 0x18, align 8
+    CountdownTimer m_PurchaseItemTimer; // offset 0x1F20, size 0x18, align 8
+    CountdownTimer m_NeutralItemTimer; // offset 0x1F38, size 0x18, align 8
+    CountdownTimer m_RetrieveItemsFromStashTimer; // offset 0x1F50, size 0x18, align 8
+    CountdownTimer m_RequestGoToSecretShopTimer; // offset 0x1F68, size 0x18, align 8
+    int32 m_iNextItemToPurchase; // offset 0x1F80, size 0x4, align 4
+    bool m_bDoesNextItemCompleteRecipe; // offset 0x1F84, size 0x1, align 1
+    char _pad_1F85[0x3]; // offset 0x1F85
+    CUtlVector< sLoadoutItem > m_Loadout; // offset 0x1F88, size 0x18, align 8
+    CUtlVector< std::pair< AbilityID_t, bool > > m_BuildingOrBuilt; // offset 0x1FA0, size 0x18, align 8
+    sLoadoutItem m_TPScroll; // offset 0x1FB8, size 0x18, align 255
+    sLoadoutItem m_Smoke; // offset 0x1FD0, size 0x18, align 255
+    sLoadoutItem m_Dust; // offset 0x1FE8, size 0x18, align 255
+    sLoadoutItem m_Gem; // offset 0x2000, size 0x18, align 255
+    sLoadoutItem m_SentryWard; // offset 0x2018, size 0x18, align 255
+    sLoadoutItem m_ObserverWard; // offset 0x2030, size 0x18, align 255
+    bool m_bAutoPurchaseItems; // offset 0x2048, size 0x1, align 1
+    bool m_bBuybackDisabled; // offset 0x2049, size 0x1, align 1
+    char _pad_204A[0x6]; // offset 0x204A
+    CUtlVector< CHandle< CDOTA_BaseNPC_Pet > > m_hPets; // offset 0x2050, size 0x18, align 8
+    bool m_bPreventPetSpawn; // offset 0x2068, size 0x1, align 1
+    char _pad_2069[0x7]; // offset 0x2069
+    CDOTAMusicProbabilityEntry m_MusicProbabilityGank; // offset 0x2070, size 0x28, align 255
+    char _pad_2098[0x28]; // offset 0x2098
+    CUtlString m_strCustomKillEffect; // offset 0x20C0, size 0x8, align 8
+    CUtlString m_strCustomHexModel; // offset 0x20C8, size 0x8, align 8
+    ParticleIndex_t m_nKillStreakFX; // offset 0x20D0, size 0x4, align 255
+    char _pad_20D4[0x4]; // offset 0x20D4
+    CUtlVector< sAcquireHistory > m_vecItemPurchaseHistory; // offset 0x20D8, size 0x18, align 8
+    CUtlVector< sAcquireHistory > m_vecAbilitySkillHistory; // offset 0x20F0, size 0x18, align 8
+    CUtlVector< sAcquireHistory > m_vecNeutralItemEquippedHistory; // offset 0x2108, size 0x18, align 8
+    char _pad_2120[0x8]; // offset 0x2120
+    CUtlVector< CHandle< CDOTA_BaseNPC_Hero > > m_vecExpiredIllusions; // offset 0x2128, size 0x18, align 8
+    char _pad_2140[0x4]; // offset 0x2140
+    float32 m_flLastTimeLookedAtByDirector; // offset 0x2144, size 0x4, align 4
 };

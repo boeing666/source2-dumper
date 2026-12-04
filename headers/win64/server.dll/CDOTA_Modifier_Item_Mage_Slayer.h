@@ -1,13 +1,13 @@
 #pragma once
 
-class CDOTA_Modifier_Item_Mage_Slayer : public CDOTA_Buff_Item /*0x0*/  // sizeof 0x1B10, align 0xFF [vtable] (server)
+class CDOTA_Modifier_Item_Mage_Slayer : public CDOTA_Buff_Item /*0x0*/  // sizeof 0x1B30, align 0xFF [vtable] (server)
 {
 public:
-    char _pad_0000[0x1AF8]; // offset 0x0
-    int32 bonus_magical_armor; // offset 0x1AF8, size 0x4, align 4
-    int32 bonus_damage; // offset 0x1AFC, size 0x4, align 4
-    float32 bonus_health_regen; // offset 0x1B00, size 0x4, align 4
-    float32 bonus_mana_regen; // offset 0x1B04, size 0x4, align 4
-    float32 duration; // offset 0x1B08, size 0x4, align 4
-    char _pad_1B0C[0x4]; // offset 0x1B0C
+    char _pad_0000[0x1B18]; // offset 0x0
+    int32 bonus_magical_armor; // offset 0x1B18, size 0x4, align 4
+    int32 bonus_damage; // offset 0x1B1C, size 0x4, align 4
+    float32 bonus_health_regen; // offset 0x1B20, size 0x4, align 4
+    float32 bonus_mana_regen; // offset 0x1B24, size 0x4, align 4
+    float32 duration; // offset 0x1B28, size 0x4, align 4
+    char _pad_1B2C[0x4]; // offset 0x1B2C
 };

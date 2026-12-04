@@ -17,6 +17,5 @@ enum InputBitMask_t : uint64_t  // sizeof 0x8
     IN_RELOAD = 8192,
     IN_SPEED = 65536,
     IN_JOYAUTOSPRINT = 131072,
-    IN_FIRST_MOD_SPECIFIC_BIT = 4294967296,
     IN_QUERY = 4294967296,
 };
