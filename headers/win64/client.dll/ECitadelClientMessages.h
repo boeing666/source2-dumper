@@ -3,7 +3,6 @@
 enum ECitadelClientMessages : uint32_t  // sizeof 0x4
 {
     CITADEL_CM_MapPing = 1002,
-    CITADEL_CM_PerformanceStats = 1003,
     CITADEL_CM_PingWheel = 1004,
     CITADEL_CM_ChatMsg = 1005,
     CITADEL_CM_PerfReport = 1006,
