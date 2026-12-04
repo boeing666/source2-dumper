@@ -129,18 +129,19 @@ public:
     GameTime_t m_flNextTeleportTime; // offset 0x1880, size 0x4, align 255
     char _pad_1884[0x4]; // offset 0x1884
     CUtlVector< CHandle< CDOTA_BaseNPC > > m_vecUnitsToTeleport; // offset 0x1888, size 0x18, align 8
-    CHandle< CDOTA_Unit_CustomGameAnnouncerCogliacci > m_hAnnouncer; // offset 0x18A0, size 0x4, align 4
-    GameTime_t m_flAnnouncerHeroPickStartTime; // offset 0x18A4, size 0x4, align 255
-    int32 m_nAnnouncerEnemyAppearsRound; // offset 0x18A8, size 0x4, align 4
-    uint32 m_nAnnouncerReadyLinesSpoken; // offset 0x18AC, size 0x4, align 4
-    bool m_bAnnouncerSpokePickScreenWaiting; // offset 0x18B0, size 0x1, align 1
-    bool m_bAnnouncerSaferoomLinePending; // offset 0x18B1, size 0x1, align 1
-    char _pad_18B2[0x2]; // offset 0x18B2
-    GameTime_t m_flHeroConversationEndTime; // offset 0x18B4, size 0x4, align 255
-    bool m_bHeroConversationPending; // offset 0x18B8, size 0x1, align 1
-    bool m_bAnnouncerRoundEndLineClaimed; // offset 0x18B9, size 0x1, align 1
-    bool m_bSpeakingHeroGameEvent; // offset 0x18BA, size 0x1, align 1
-    char _pad_18BB[0x2D]; // offset 0x18BB
+    GameTime_t m_flPlayerIntroStartTime; // offset 0x18A0, size 0x4, align 255
+    CHandle< CDOTA_Unit_CustomGameAnnouncerCogliacci > m_hAnnouncer; // offset 0x18A4, size 0x4, align 4
+    GameTime_t m_flAnnouncerHeroPickStartTime; // offset 0x18A8, size 0x4, align 255
+    int32 m_nAnnouncerEnemyAppearsRound; // offset 0x18AC, size 0x4, align 4
+    uint32 m_nAnnouncerReadyLinesSpoken; // offset 0x18B0, size 0x4, align 4
+    bool m_bAnnouncerSpokePickScreenWaiting; // offset 0x18B4, size 0x1, align 1
+    bool m_bAnnouncerSaferoomLinePending; // offset 0x18B5, size 0x1, align 1
+    char _pad_18B6[0x2]; // offset 0x18B6
+    GameTime_t m_flHeroConversationEndTime; // offset 0x18B8, size 0x4, align 255
+    bool m_bHeroConversationPending; // offset 0x18BC, size 0x1, align 1
+    bool m_bAnnouncerRoundEndLineClaimed; // offset 0x18BD, size 0x1, align 1
+    bool m_bSpeakingHeroGameEvent; // offset 0x18BE, size 0x1, align 1
+    char _pad_18BF[0x29]; // offset 0x18BF
     int32 m_nEventID_OnHeroFinishSpawn; // offset 0x18E8, size 0x4, align 4
     int32 m_nEventID_EntityKilled; // offset 0x18EC, size 0x4, align 4
     int32 m_nEventID_EntityHurt; // offset 0x18F0, size 0x4, align 4

@@ -13,7 +13,7 @@ public:
     float32 damage_per_second; // offset 0x1B38, size 0x4, align 4
     float32 str_damage_pct; // offset 0x1B3C, size 0x4, align 4
     float32 heal_per_second; // offset 0x1B40, size 0x4, align 4
-    float32 turn_rate_slow_pct; // offset 0x1B44, size 0x4, align 4
-    float32 tick_interval; // offset 0x1B48, size 0x4, align 4
-    char _pad_1B4C[0x4]; // offset 0x1B4C
+    float32 str_heal_pct; // offset 0x1B44, size 0x4, align 4
+    float32 turn_rate_slow_pct; // offset 0x1B48, size 0x4, align 4
+    float32 tick_interval; // offset 0x1B4C, size 0x4, align 4
 };
