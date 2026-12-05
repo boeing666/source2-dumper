@@ -5,5 +5,5 @@ class CDOTA_Buff_Souvenir : public CDOTA_Buff /*0x0*/  // sizeof 0x1B20, align 0
 public:
     char _pad_0000[0x1B18]; // offset 0x0
     CHandle< CDOTABaseAbility > m_hBonusLevelUltimate; // offset 0x1B18, size 0x4, align 4
-    char _pad_1B1C[0x4]; // offset 0x1B1C
+    CHandle< CDOTABaseAbility > m_hEarlyUltimate; // offset 0x1B1C, size 0x4, align 4
 };
