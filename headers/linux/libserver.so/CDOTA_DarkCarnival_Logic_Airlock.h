@@ -30,5 +30,6 @@ public:
     bool m_bSentButtonTimerWarning; // offset 0x90A, size 0x1, align 1
     char _pad_090B[0x9D]; // offset 0x90B
     bool m_bRoomExitBlockerActive; // offset 0x9A8, size 0x1, align 1
-    char _pad_09A9[0x7]; // offset 0x9A9
+    char _pad_09A9[0x3]; // offset 0x9A9
+    int32 m_nLootCount; // offset 0x9AC, size 0x4, align 4
 };
