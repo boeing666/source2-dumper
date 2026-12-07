@@ -4517,6 +4517,9 @@ sv_logsdir | release | Folder in the game directory where server logs will be st
 sv_long_frame_ms | developmentonly,defensive | If a server frame takes longer than N ms, complain about it.  (Dedicated server only.)  See also engine_frametime_warnings_enable.
 sv_massreport | developmentonly,gamedll,defensive | 
 sv_matchmaking_enabled | gamedll,replicated,release | Register with the GC for matchmaking
+sv_matchperfstats_netmsgsize_sample_rate | gamedll,release | S2NetMsgSize: a fraction of matches that report every message type, regardless of size (to understand if we need to lower size limits on some types)
+sv_matchperfstats_netmsgsize_threshold | gamedll,release | S2NetMsgSize: report a client->server message when its size reaches at least this fraction of its declared limit (to understand which messages are approaching or beyond their configured limit)
+sv_matchperfstats_netmsgsize_unlimited_min_bytes | gamedll,release | S2NetMsgSize: report a client->server message type that has no declared limit when its largest message reaches this many bytes
 sv_matchperfstats_send_to_steam | gamedll,release | Set to false to disable sending match perf stats to steam
 sv_max_queries_sec | release | Maximum queries per second to respond to from a single IP address.
 sv_max_queries_sec_global | release | Maximum queries per second to respond to from anywhere.
@@ -4583,6 +4586,7 @@ sv_play_stats_CitadelServerLobby_enabled | gamedll,release | Enable / Disable Pl
 sv_play_stats_ModifierCacheSummary_enabled | gamedll,release | Enable / Disable Play Stat ModifierCacheSummary.
 sv_play_stats_ModifierCacheValue_enabled | gamedll,release | Enable / Disable Play Stat ModifierCacheValue.
 sv_play_stats_S2MatchPerf_enabled | gamedll,release | Enable / Disable Play Stat S2MatchPerf.
+sv_play_stats_S2NetMsgSize_enabled | gamedll,release | Enable / Disable Play Stat S2NetMsgSize.
 sv_play_stats_StatCacheSummary_enabled | gamedll,release | Enable / Disable Play Stat StatCacheSummary.
 sv_play_stats_StatCacheValue_enabled | gamedll,release | Enable / Disable Play Stat StatCacheValue.
 sv_player_search_range | developmentonly,gamedll,clientdll,replicated,defensive | 
