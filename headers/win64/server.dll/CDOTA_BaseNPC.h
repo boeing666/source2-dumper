@@ -285,7 +285,8 @@ public:
     uint32 m_nScepterUpgradeID; // offset 0x17D4, size 0x4, align 4
     uint32 m_nShardUpgradeID; // offset 0x17D8, size 0x4, align 4
     bool m_bHasConsideredNPCController; // offset 0x17DC, size 0x1, align 1
-    char _pad_17DD[0xB]; // offset 0x17DD
+    bool m_bDeleteNPCControllerAfterUpdate; // offset 0x17DD, size 0x1, align 1
+    char _pad_17DE[0xA]; // offset 0x17DE
     CUtlString m_strLastKillerAbility; // offset 0x17E8, size 0x8, align 8
     int32 m_anglediff; // offset 0x17F0, size 0x4, align 4
     int32 m_NetworkActivity; // offset 0x17F4, size 0x4, align 4
