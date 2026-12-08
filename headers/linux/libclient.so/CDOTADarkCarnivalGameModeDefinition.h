@@ -43,34 +43,34 @@ public:
     CUtlVector< int32 > m_vecScoreThresholds; // offset 0xC8, size 0x18, align 8 | MPropertyDescription
     int32 m_nCarnivalTicketsForFirstForm; // offset 0xE0, size 0x4, align 4 | MPropertyDescription
     int32 m_nCarnivalTicketsForSecondForm; // offset 0xE4, size 0x4, align 4 | MPropertyDescription
-    int32 m_nCarnivalTicketsForAscensionUnlock; // offset 0xE8, size 0x4, align 4 | MPropertyDescription
-    int32 m_nCarnivalTicketsPerStar; // offset 0xEC, size 0x4, align 4 | MPropertyDescription
-    int32 m_nShopMaxItems; // offset 0xF0, size 0x4, align 4 | MPropertyDescription
-    int32 m_nShopMaxUpgradeOffers; // offset 0xF4, size 0x4, align 4 | MPropertyDescription
-    int32 m_nShopMinimumUpgradeCandidates; // offset 0xF8, size 0x4, align 4 | MPropertyDescription
-    int32 m_nShopMaxRelicOffers; // offset 0xFC, size 0x4, align 4 | MPropertyDescription
-    float32 m_flShopUpgradeItemWeightMultiplier; // offset 0x100, size 0x4, align 4 | MPropertyDescription
-    int32 m_nNumDiscountedItems; // offset 0x104, size 0x4, align 4 | MPropertyDescription
-    float32 m_flPriceDiscount; // offset 0x108, size 0x4, align 4 | MPropertyDescription
-    float32 m_flCompletableRecipeWeightMultiplier; // offset 0x10C, size 0x4, align 4 | MPropertyDescription
-    float32 m_flExcludedInCraftablesCompletableRecipeWeightMultiplier; // offset 0x110, size 0x4, align 4 | MPropertyDescription
-    float32 m_flNotAffordableWeightMultiplier; // offset 0x114, size 0x4, align 4 | MPropertyDescription
-    float32 m_flNotAffordableRerollWeightMultiplier; // offset 0x118, size 0x4, align 4 | MPropertyDescription
-    float32 m_flAlreadySeenNotBoughtWeightMultiplier; // offset 0x11C, size 0x4, align 4 | MPropertyDescription
-    float32 m_flSkippedAffordableItemsWeightMultiplier; // offset 0x120, size 0x4, align 4 | MPropertyDescription
-    float32 m_flLowCostUpgradedItemWeightMultiplier; // offset 0x124, size 0x4, align 4 | MPropertyDescription
-    float32 m_flLowCostThresholdPercentage; // offset 0x128, size 0x4, align 4 | MPropertyDescription
-    float32 m_flBaseLegendaryAffixChance; // offset 0x12C, size 0x4, align 4 | MPropertyDescription
-    float32 m_flEscalatingLegendaryAffixChance; // offset 0x130, size 0x4, align 4 | MPropertyDescription
-    float32 m_flRareAffixChance; // offset 0x134, size 0x4, align 4 | MPropertyDescription
-    float32 m_flUncommonAffixChance; // offset 0x138, size 0x4, align 4 | MPropertyDescription
-    float32 m_flAffixEnchantmentScrollPriceMultiplier; // offset 0x13C, size 0x4, align 4 | MPropertyDescription
-    float32 m_flTomeStartingChanceMultiplier; // offset 0x140, size 0x4, align 4 | MPropertyDescription
-    float32 m_flTomeIncrementingChanceMultiplier; // offset 0x144, size 0x4, align 4 | MPropertyDescription
-    float32 m_flAntiqueWeightMultiplier; // offset 0x148, size 0x4, align 4 | MPropertyDescription
-    float32 m_flAntiqueUpgradeItemWeightEffectiveness; // offset 0x14C, size 0x4, align 4 | MPropertyDescription
-    int32 m_nNumEnchantmentScrolls; // offset 0x150, size 0x4, align 4 | MPropertyDescription
-    char _pad_0154[0x4]; // offset 0x154
+    float32 m_flCarnivalTicketsBonusPctPerAscensionLevel; // offset 0xE8, size 0x4, align 4 | MPropertyDescription
+    int32 m_nCarnivalTicketsForAscensionUnlock; // offset 0xEC, size 0x4, align 4 | MPropertyDescription
+    int32 m_nCarnivalTicketsPerStar; // offset 0xF0, size 0x4, align 4 | MPropertyDescription
+    int32 m_nShopMaxItems; // offset 0xF4, size 0x4, align 4 | MPropertyDescription
+    int32 m_nShopMaxUpgradeOffers; // offset 0xF8, size 0x4, align 4 | MPropertyDescription
+    int32 m_nShopMinimumUpgradeCandidates; // offset 0xFC, size 0x4, align 4 | MPropertyDescription
+    int32 m_nShopMaxRelicOffers; // offset 0x100, size 0x4, align 4 | MPropertyDescription
+    float32 m_flShopUpgradeItemWeightMultiplier; // offset 0x104, size 0x4, align 4 | MPropertyDescription
+    int32 m_nNumDiscountedItems; // offset 0x108, size 0x4, align 4 | MPropertyDescription
+    float32 m_flPriceDiscount; // offset 0x10C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flCompletableRecipeWeightMultiplier; // offset 0x110, size 0x4, align 4 | MPropertyDescription
+    float32 m_flExcludedInCraftablesCompletableRecipeWeightMultiplier; // offset 0x114, size 0x4, align 4 | MPropertyDescription
+    float32 m_flNotAffordableWeightMultiplier; // offset 0x118, size 0x4, align 4 | MPropertyDescription
+    float32 m_flNotAffordableRerollWeightMultiplier; // offset 0x11C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flAlreadySeenNotBoughtWeightMultiplier; // offset 0x120, size 0x4, align 4 | MPropertyDescription
+    float32 m_flSkippedAffordableItemsWeightMultiplier; // offset 0x124, size 0x4, align 4 | MPropertyDescription
+    float32 m_flLowCostUpgradedItemWeightMultiplier; // offset 0x128, size 0x4, align 4 | MPropertyDescription
+    float32 m_flLowCostThresholdPercentage; // offset 0x12C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flBaseLegendaryAffixChance; // offset 0x130, size 0x4, align 4 | MPropertyDescription
+    float32 m_flEscalatingLegendaryAffixChance; // offset 0x134, size 0x4, align 4 | MPropertyDescription
+    float32 m_flRareAffixChance; // offset 0x138, size 0x4, align 4 | MPropertyDescription
+    float32 m_flUncommonAffixChance; // offset 0x13C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flAffixEnchantmentScrollPriceMultiplier; // offset 0x140, size 0x4, align 4 | MPropertyDescription
+    float32 m_flTomeStartingChanceMultiplier; // offset 0x144, size 0x4, align 4 | MPropertyDescription
+    float32 m_flTomeIncrementingChanceMultiplier; // offset 0x148, size 0x4, align 4 | MPropertyDescription
+    float32 m_flAntiqueWeightMultiplier; // offset 0x14C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flAntiqueUpgradeItemWeightEffectiveness; // offset 0x150, size 0x4, align 4 | MPropertyDescription
+    int32 m_nNumEnchantmentScrolls; // offset 0x154, size 0x4, align 4 | MPropertyDescription
     CUtlVector< int32 > m_vecEnchantmentScrollLevelWeights; // offset 0x158, size 0x18, align 8 | MPropertyDescription
     CUtlVector< int32 > m_vecDefaultAffixGoldCosts; // offset 0x170, size 0x18, align 8
     int32 m_nNumLimitedTimeOffers; // offset 0x188, size 0x4, align 4 | MPropertyDescription
