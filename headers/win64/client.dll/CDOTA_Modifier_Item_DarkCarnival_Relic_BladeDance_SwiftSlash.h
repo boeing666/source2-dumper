@@ -7,5 +7,5 @@ public:
     float32 swiftslash_attack_speed; // offset 0x1B18, size 0x4, align 4
     float32 swiftslash_radius; // offset 0x1B1C, size 0x4, align 4
     float32 swiftslash_attack_rate_multiplier; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    float32 post_swiftslash_invulnerability_duration; // offset 0x1B24, size 0x4, align 4
 };

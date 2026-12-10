@@ -12,5 +12,6 @@ struct DarkCarnivalScheduledAirlockEventNPC_t  // sizeof 0x58, align 0x8 (client
     int32 m_nReturnVisitRoundDelay; // offset 0x34, size 0x4, align 4 | MPropertyDescription
     CUtlVector< int32 > m_vecSecondReturnVisitRounds; // offset 0x38, size 0x18, align 8 | MPropertyDescription
     int32 m_nMinAscensionLevel; // offset 0x50, size 0x4, align 4 | MPropertyDescription
-    char _pad_0054[0x4]; // offset 0x54
+    bool m_bRequiresHiddenRound; // offset 0x54, size 0x1, align 1 | MPropertyDescription
+    char _pad_0055[0x3]; // offset 0x55
 };

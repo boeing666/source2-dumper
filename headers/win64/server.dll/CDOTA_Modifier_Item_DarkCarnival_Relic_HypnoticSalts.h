@@ -1,9 +1,11 @@
 #pragma once
 
-class CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts : public CDOTA_Buff_Souvenir /*0x0*/  // sizeof 0x1B28, align 0xFF [vtable] (server)
+class CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts : public CDOTA_Buff_Souvenir /*0x0*/  // sizeof 0x1B38, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0x1B20]; // offset 0x0
     float32 duration_per_kill; // offset 0x1B20, size 0x4, align 4
     float32 duration_per_captain_kill; // offset 0x1B24, size 0x4, align 4
+    float32 max_bonus_duration_pct; // offset 0x1B28, size 0x4, align 4
+    char _pad_1B2C[0xC]; // offset 0x1B2C
 };

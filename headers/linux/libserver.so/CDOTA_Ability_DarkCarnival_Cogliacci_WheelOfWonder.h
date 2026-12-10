@@ -18,13 +18,15 @@ public:
     float32 wheel_wave_interval; // offset 0x888, size 0x4, align 4
     float32 rear_wheel_distance; // offset 0x88C, size 0x4, align 4
     float32 m_flWheelLineLength; // offset 0x890, size 0x4, align 4
-    float32 m_flWheelCountPct; // offset 0x894, size 0x4, align 4
-    float32 m_flEscalationPct; // offset 0x898, size 0x4, align 4
-    float32 m_flCastEscalationPct; // offset 0x89C, size 0x4, align 4
-    int32 m_nWavesLeft; // offset 0x8A0, size 0x4, align 4
-    GameTime_t m_NextWave; // offset 0x8A4, size 0x4, align 255
-    GameTime_t m_NextWheelCreate; // offset 0x8A8, size 0x4, align 255
-    char _pad_08AC[0x34]; // offset 0x8AC
+    bool m_bTransformedWaves; // offset 0x894, size 0x1, align 1
+    char _pad_0895[0x3]; // offset 0x895
+    float32 m_flWheelCountPct; // offset 0x898, size 0x4, align 4
+    float32 m_flEscalationPct; // offset 0x89C, size 0x4, align 4
+    float32 m_flCastEscalationPct; // offset 0x8A0, size 0x4, align 4
+    int32 m_nWavesLeft; // offset 0x8A4, size 0x4, align 4
+    GameTime_t m_NextWave; // offset 0x8A8, size 0x4, align 255
+    GameTime_t m_NextWheelCreate; // offset 0x8AC, size 0x4, align 255
+    char _pad_08B0[0x30]; // offset 0x8B0
     int32 m_nLastWaveSource; // offset 0x8E0, size 0x4, align 4
     char _pad_08E4[0x4]; // offset 0x8E4
 };

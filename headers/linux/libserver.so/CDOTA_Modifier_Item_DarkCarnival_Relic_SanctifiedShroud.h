@@ -4,6 +4,6 @@ class CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud : public CDOTA_Buf
 {
 public:
     char _pad_0000[0x1B20]; // offset 0x0
-    float32 evasion_pct; // offset 0x1B20, size 0x4, align 4
-    float32 duration_pct; // offset 0x1B24, size 0x4, align 4
+    float32 duration_pct; // offset 0x1B20, size 0x4, align 4
+    float32 barrier_pct; // offset 0x1B24, size 0x4, align 4
 };

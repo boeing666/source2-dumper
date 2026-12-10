@@ -7,5 +7,5 @@ public:
     float32 hero_duration; // offset 0x1B18, size 0x4, align 4
     float32 creep_duration; // offset 0x1B1C, size 0x4, align 4
     int32 hero_movespeed_percent; // offset 0x1B20, size 0x4, align 4
-    int32 creep_movespeed_percent; // offset 0x1B24, size 0x4, align 4
+    float32 creep_movespeed_percent; // offset 0x1B24, size 0x4, align 4
 };

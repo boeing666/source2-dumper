@@ -7,5 +7,5 @@ public:
     int32 arena_kill_buff_damage_pct; // offset 0x1B18, size 0x4, align 4
     int32 arena_kill_buff_heal_pct; // offset 0x1B1C, size 0x4, align 4
     int32 allied_reduction_pct; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    float32 arena_kill_buff_duration; // offset 0x1B24, size 0x4, align 4
 };

@@ -11,5 +11,6 @@ public:
     float32 animation_rate; // offset 0x1B38, size 0x4, align 4
     bool m_bInterrupted; // offset 0x1B3C, size 0x1, align 1
     bool m_bHasBeenDestroyed; // offset 0x1B3D, size 0x1, align 1
-    char _pad_1B3E[0x2]; // offset 0x1B3E
+    bool m_bApplyingMotionControllers; // offset 0x1B3E, size 0x1, align 1
+    char _pad_1B3F[0x1]; // offset 0x1B3F
 };

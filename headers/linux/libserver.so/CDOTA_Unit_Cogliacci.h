@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_Unit_Cogliacci : public CDOTA_BaseNPC_CreatureDCBoss /*0x0*/  // sizeof 0x2078, align 0x8 [vtable] (server)
+class CDOTA_Unit_Cogliacci : public CDOTA_BaseNPC_CreatureDCBoss /*0x0*/  // sizeof 0x2098, align 0x8 [vtable] (server)
 {
 public:
     char _pad_0000[0x1FC8]; // offset 0x0
@@ -30,6 +30,19 @@ public:
     char _pad_203B[0x1]; // offset 0x203B
     float32 m_flEndingCameraYaw; // offset 0x203C, size 0x4, align 4
     char _pad_2040[0x30]; // offset 0x2040
-    GameTime_t m_BoxBreakWaitEndTime; // offset 0x2070, size 0x4, align 255
-    char _pad_2074[0x4]; // offset 0x2074
+    bool m_bEndingSceneStarted; // offset 0x2070, size 0x1, align 1
+    bool m_bHowlingMassRanOver; // offset 0x2071, size 0x1, align 1
+    bool m_bAwaitingTransformedIntro; // offset 0x2072, size 0x1, align 1
+    bool m_bTransformedIntroStarted; // offset 0x2073, size 0x1, align 1
+    bool m_bTransformationHealComplete; // offset 0x2074, size 0x1, align 1
+    char _pad_2075[0x3]; // offset 0x2075
+    GameTime_t m_flTransformationReactionEndTime; // offset 0x2078, size 0x4, align 255
+    GameTime_t m_flTransformedIntroStartTime; // offset 0x207C, size 0x4, align 255
+    GameTime_t m_flTransformedIntroEndTime; // offset 0x2080, size 0x4, align 255
+    GameTime_t m_BoxBreakWaitEndTime; // offset 0x2084, size 0x4, align 255
+    ParticleIndex_t m_nRunOverMadnessFX; // offset 0x2088, size 0x4, align 255
+    bool m_bTransformed; // offset 0x208C, size 0x1, align 1
+    char _pad_208D[0x3]; // offset 0x208D
+    GameTime_t m_flFrustrationGestureStartTime; // offset 0x2090, size 0x4, align 255
+    char _pad_2094[0x4]; // offset 0x2094
 };

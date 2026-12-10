@@ -7,5 +7,5 @@ public:
     float32 remnant_duration; // offset 0x1B18, size 0x4, align 4
     int32 max_remnants; // offset 0x1B1C, size 0x4, align 4
     float32 teleport_distance; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    float32 immolation_radius; // offset 0x1B24, size 0x4, align 4
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_Modifier_CrystalMaiden_FreezingField_DC : public CDOTA_Buff /*0x0*/  // sizeof 0x1BB0, align 0xFF [vtable] (server)
+class CDOTA_Modifier_CrystalMaiden_FreezingField_DC : public CDOTA_Buff /*0x0*/  // sizeof 0x1BC0, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0x1B18]; // offset 0x0
@@ -28,8 +28,9 @@ public:
     float32 m_flCastRange; // offset 0x1B68, size 0x4, align 4
     float32 m_flCenterMoveSpeed; // offset 0x1B6C, size 0x4, align 4
     VectorWS m_vCenterGoal; // offset 0x1B70, size 0xC, align 4
-    CHandle< CBaseEntity > m_hCenter; // offset 0x1B7C, size 0x4, align 4
-    ParticleIndex_t m_nFXIndex; // offset 0x1B80, size 0x4, align 255
-    char _pad_1B84[0x14]; // offset 0x1B84
-    CUtlVector< CHandle< CBaseEntity > > m_hHitEntities; // offset 0x1B98, size 0x18, align 8
+    VectorWS m_vCenterTarget; // offset 0x1B7C, size 0xC, align 4
+    CHandle< CBaseEntity > m_hCenter; // offset 0x1B88, size 0x4, align 4
+    ParticleIndex_t m_nFXIndex; // offset 0x1B8C, size 0x4, align 255
+    char _pad_1B90[0x18]; // offset 0x1B90
+    CUtlVector< CHandle< CBaseEntity > > m_hHitEntities; // offset 0x1BA8, size 0x18, align 8
 };

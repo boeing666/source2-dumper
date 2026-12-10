@@ -5,5 +5,5 @@ class CDOTA_Modifier_Ogre_Magi_Item_Multicast : public CDOTA_Buff /*0x0*/  // si
 public:
     char _pad_0000[0x1B18]; // offset 0x0
     float32 strength_for_one_pct; // offset 0x1B18, size 0x4, align 4
-    char _pad_1B1C[0x4]; // offset 0x1B1C
+    float32 multicast_radius; // offset 0x1B1C, size 0x4, align 4
 };

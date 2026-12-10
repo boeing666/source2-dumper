@@ -4,7 +4,7 @@ class CDOTA_Ability_DarkCarnival_UndyingClown_Decay : public CDOTABaseAbility /*
 {
 public:
     char _pad_0000[0x85C]; // offset 0x0
-    int32 decay_damage; // offset 0x85C, size 0x4, align 4
+    float32 attack_damage_pct; // offset 0x85C, size 0x4, align 4
     float32 decay_duration; // offset 0x860, size 0x4, align 4
     float32 radius; // offset 0x864, size 0x4, align 4
     float32 delay; // offset 0x868, size 0x4, align 4

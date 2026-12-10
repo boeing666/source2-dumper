@@ -3,7 +3,7 @@
 class CDOTA_Ability_SkeletonKing_Reincarnation : public CDOTABaseAbility /*0x0*/  // sizeof 0x860, align 0x8 [vtable] (server)
 {
 public:
-    char _pad_0000[0x85B]; // offset 0x0
-    bool m_bShouldUseResources; // offset 0x85B, size 0x1, align 1
-    char _pad_085C[0x4]; // offset 0x85C
+    char _pad_0000[0x85C]; // offset 0x0
+    bool m_bShouldUseResources; // offset 0x85C, size 0x1, align 1
+    char _pad_085D[0x3]; // offset 0x85D
 };

@@ -24,5 +24,5 @@ public:
     int32 m_nShopMaxItemCost; // offset 0x70, size 0x4, align 4 | MPropertyDescription
     float32 m_flAffixRollsFactor; // offset 0x74, size 0x4, align 4 | MPropertyDescription
     int32 m_nMaxAffixLevelRoll; // offset 0x78, size 0x4, align 4 | MPropertyDescription
-    char _pad_007C[0x4]; // offset 0x7C
+    int32 m_nRerollBaseCost; // offset 0x7C, size 0x4, align 4 | MPropertyDescription
 };

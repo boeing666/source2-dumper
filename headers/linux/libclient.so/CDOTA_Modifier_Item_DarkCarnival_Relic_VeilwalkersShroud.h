@@ -7,5 +7,5 @@ public:
     float32 bonus_movespeed_pct; // offset 0x1B18, size 0x4, align 4
     float32 captain_kill_extension; // offset 0x1B1C, size 0x4, align 4
     float32 kill_extension; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    float32 max_bonus_duration_pct; // offset 0x1B24, size 0x4, align 4
 };

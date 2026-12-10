@@ -5,5 +5,5 @@ class CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Burn : public CD
 public:
     char _pad_0000[0x1B18]; // offset 0x0
     float32 burn_dps; // offset 0x1B18, size 0x4, align 4
-    char _pad_1B1C[0x4]; // offset 0x1B1C
+    int32 damage_type; // offset 0x1B1C, size 0x4, align 4
 };

@@ -5,5 +5,5 @@ class CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle : public CDOTA_Buff
 public:
     char _pad_0000[0x1B18]; // offset 0x0
     float32 solar_bind_duration; // offset 0x1B18, size 0x4, align 4
-    char _pad_1B1C[0x4]; // offset 0x1B1C
+    float32 move_speed_duration; // offset 0x1B1C, size 0x4, align 4
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_Unit_Morphling_Automaton : public CDOTA_BaseNPC_CreatureDC /*0x0*/  // sizeof 0x1C48, align 0x8 [vtable] (server)
+class CDOTA_Unit_Morphling_Automaton : public CDOTA_BaseNPC_CreatureDC /*0x0*/  // sizeof 0x1C50, align 0x8 [vtable] (server)
 {
 public:
     char _pad_0000[0x1BE8]; // offset 0x0
@@ -18,10 +18,12 @@ public:
     int32 m_nMorphsThisCycle; // offset 0x1C14, size 0x4, align 4
     char _pad_1C18[0x4]; // offset 0x1C18
     int32 m_nNextMorphIndex; // offset 0x1C1C, size 0x4, align 4
-    char _pad_1C20[0x18]; // offset 0x1C20
-    int32 m_nStrRingIndex; // offset 0x1C38, size 0x4, align 4
-    bool m_bStrRingPending; // offset 0x1C3C, size 0x1, align 1
-    char _pad_1C3D[0x3]; // offset 0x1C3D
-    GameTime_t m_StrRingImpactTime; // offset 0x1C40, size 0x4, align 255
-    char _pad_1C44[0x4]; // offset 0x1C44
+    int32 m_nMorphsCompleted; // offset 0x1C20, size 0x4, align 4
+    bool m_bTidalWavePending; // offset 0x1C24, size 0x1, align 1
+    char _pad_1C25[0x1B]; // offset 0x1C25
+    int32 m_nStrRingIndex; // offset 0x1C40, size 0x4, align 4
+    bool m_bStrRingPending; // offset 0x1C44, size 0x1, align 1
+    char _pad_1C45[0x3]; // offset 0x1C45
+    GameTime_t m_StrRingImpactTime; // offset 0x1C48, size 0x4, align 255
+    char _pad_1C4C[0x4]; // offset 0x1C4C
 };

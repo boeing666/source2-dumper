@@ -9,10 +9,10 @@ public:
     float32 forward_angle; // offset 0x1B20, size 0x4, align 4
     float32 side_angle; // offset 0x1B24, size 0x4, align 4
     float32 redirect_speed_penatly; // offset 0x1B28, size 0x4, align 4
-    float32 redirect_close_range; // offset 0x1B2C, size 0x4, align 4
-    int32 attack_redirection_grace_distance; // offset 0x1B30, size 0x4, align 4
-    bool forced_movement_immunity; // offset 0x1B34, size 0x1, align 1
-    char _pad_1B35[0x3]; // offset 0x1B35
-    Vector m_vFacing; // offset 0x1B38, size 0xC, align 4
-    char _pad_1B44[0x4]; // offset 0x1B44
+    float32 bonus_armor; // offset 0x1B2C, size 0x4, align 4
+    float32 redirect_close_range; // offset 0x1B30, size 0x4, align 4
+    int32 attack_redirection_grace_distance; // offset 0x1B34, size 0x4, align 4
+    bool forced_movement_immunity; // offset 0x1B38, size 0x1, align 1
+    char _pad_1B39[0x3]; // offset 0x1B39
+    Vector m_vFacing; // offset 0x1B3C, size 0xC, align 4
 };

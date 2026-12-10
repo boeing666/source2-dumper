@@ -1,7 +1,7 @@
 #pragma once
 
-class CDOTA_Ability_Venomancer_NoxiousPlague : public CDOTABaseAbility /*0x0*/  // sizeof 0x878, align 0x8 [vtable] (server)
+class CDOTA_Ability_Venomancer_NoxiousPlague : public CDOTABaseAbility /*0x0*/  // sizeof 0x890, align 0x8 [vtable] (server)
 {
 public:
-    char _pad_0000[0x878]; // offset 0x0
+    char _pad_0000[0x890]; // offset 0x0
 };

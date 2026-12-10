@@ -21,12 +21,11 @@ struct DarkCarnivalGameModeModifier_t  // sizeof 0x198, align 0x8 (client) {MGet
     CUtlString m_sTitleLocToken; // offset 0xC0, size 0x8, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
     CUtlString m_sExtraModifierName; // offset 0xC8, size 0x8, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
     DarkCarnivalExtraModifierParams_t m_ExtraModifierParams; // offset 0xD0, size 0x18, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
-    bool m_bAllowedOnBosses; // offset 0xE8, size 0x1, align 1 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
-    bool m_bAllowedOnTrash; // offset 0xE9, size 0x1, align 1 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
-    char _pad_00EA[0x2]; // offset 0xEA
-    EDarkCarnivalEldritchSource m_eEldritchSource; // offset 0xEC, size 0x4, align 4 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
-    int32 m_nRequiredAscension; // offset 0xF0, size 0x4, align 4 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
-    char _pad_00F4[0x4]; // offset 0xF4
+    bool m_bAllowedOnTrash; // offset 0xE8, size 0x1, align 1 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
+    char _pad_00E9[0x3]; // offset 0xE9
+    int32 m_nEliteRequiredAscension; // offset 0xEC, size 0x4, align 4 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
+    EDarkCarnivalEldritchSource m_eEldritchSource; // offset 0xF0, size 0x4, align 4 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
+    int32 m_nRequiredAscension; // offset 0xF4, size 0x4, align 4 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
     CUtlOrderedMap< modifierfunction, float32 > m_mapModifierFunctionsPerAscension; // offset 0xF8, size 0x28, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
     CUtlOrderedMap< EDarkCarnivalGameModeAttribute, float32 > m_mapGameModeAttributesPerAscension; // offset 0x120, size 0x28, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription
     CUtlOrderedMap< modifierfunction, float32 > m_mapModifierFunctionsPerRarity; // offset 0x148, size 0x28, align 8 | MPropertyGroupName MPropertySuppressExpr MPropertyDescription

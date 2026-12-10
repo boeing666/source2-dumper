@@ -3,10 +3,10 @@
 class CDOTA_Ability_Kez_Echo_Slash : public CDOTA_Ability_Kez_BaseAbility /*0x0*/  // sizeof 0x8E0, align 0x10 [vtable] (server)
 {
 public:
-    char _pad_0000[0x85C]; // offset 0x0
-    Vector m_vInitialDirection; // offset 0x85C, size 0xC, align 4
-    VectorWS m_vStartPos; // offset 0x868, size 0xC, align 4
-    char _pad_0874[0xC]; // offset 0x874
+    char _pad_0000[0x860]; // offset 0x0
+    Vector m_vInitialDirection; // offset 0x860, size 0xC, align 4
+    VectorWS m_vStartPos; // offset 0x86C, size 0xC, align 4
+    char _pad_0878[0x8]; // offset 0x878
     CTransformWS m_InitialTransform; // offset 0x880, size 0x20, align 16
     float32 katana_radius; // offset 0x8A0, size 0x4, align 4
     float32 katana_distance; // offset 0x8A4, size 0x4, align 4

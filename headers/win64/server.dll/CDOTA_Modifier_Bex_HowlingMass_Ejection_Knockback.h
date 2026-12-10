@@ -1,0 +1,7 @@
+#pragma once
+
+class CDOTA_Modifier_Bex_HowlingMass_Ejection_Knockback : public CDOTA_Modifier_Knockback /*0x0*/  // sizeof 0x1B50, align 0xFF [vtable] (server)
+{
+public:
+    char _pad_0000[0x1B50]; // offset 0x0
+};

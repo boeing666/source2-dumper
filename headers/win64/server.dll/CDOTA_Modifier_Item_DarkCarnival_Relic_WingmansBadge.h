@@ -1,9 +1,11 @@
 #pragma once
 
-class CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge : public CDOTA_Buff_Souvenir /*0x0*/  // sizeof 0x1B28, align 0xFF [vtable] (server)
+class CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge : public CDOTA_Buff_Souvenir /*0x0*/  // sizeof 0x1B30, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0x1B20]; // offset 0x0
     int32 wingman_count; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    int32 max_spawned_wingmen; // offset 0x1B24, size 0x4, align 4
+    int32 max_rocket_fx_per_tick; // offset 0x1B28, size 0x4, align 4
+    char _pad_1B2C[0x4]; // offset 0x1B2C
 };

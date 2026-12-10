@@ -8,6 +8,6 @@ public:
     float32 long_travel_time; // offset 0x1B1C, size 0x4, align 4
     float32 path_radius; // offset 0x1B20, size 0x4, align 4
     float32 burst_radius; // offset 0x1B24, size 0x4, align 4
-    float32 damage; // offset 0x1B28, size 0x4, align 4
+    float32 remnant_primary_pct; // offset 0x1B28, size 0x4, align 4
     char _pad_1B2C[0x4]; // offset 0x1B2C
 };
