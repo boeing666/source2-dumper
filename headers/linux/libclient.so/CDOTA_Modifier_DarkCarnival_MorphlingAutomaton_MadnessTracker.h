@@ -9,6 +9,5 @@ public:
     float32 max_madness; // offset 0x1B20, size 0x4, align 4
     float32 madness_recovery_delay; // offset 0x1B24, size 0x4, align 4
     float32 madness_recovery_rate; // offset 0x1B28, size 0x4, align 4
-    float32 madness_warning_threshold; // offset 0x1B2C, size 0x4, align 4
-    char _pad_1B30[0x8]; // offset 0x1B30
+    char _pad_1B2C[0xC]; // offset 0x1B2C
 };

@@ -12,5 +12,5 @@ public:
     char _pad_1B29[0x3]; // offset 0x1B29
     float32 m_flHealthLost; // offset 0x1B2C, size 0x4, align 4
     GameTime_t m_flNextDecayTime; // offset 0x1B30, size 0x4, align 255
-    char _pad_1B34[0x4]; // offset 0x1B34
+    GameTime_t m_flDoubleMaxStacksEndTime; // offset 0x1B34, size 0x4, align 255
 };

@@ -1643,7 +1643,6 @@ dota_hero_bex_gib_color_default | gamedll,clientdll,replicated,cheat | Pudge arc
 dota_hero_bex_gib_color_howling_mass | gamedll,clientdll,replicated,cheat | Pudge arcana: color of gibs during ultimate.
 dota_hero_blob_ball_radius | gamedll,clientdll,replicated,cheat | Size of ball ultimate. Use for rolling math. Should match the approximate radius in the source art.
 dota_hero_blob_ball_vertical_offset | gamedll,clientdll,replicated,cheat | Vertical offset for ball ultimate. Used to tweak the ball's vertical position. Some interpenetration is desired.
-dota_hero_blob_madness_audio_warning_threshold | gamedll,clientdll,replicated,cheat | Play an audio warning when this madness threshold is crossed.
 dota_hero_blob_madness_on_attack_override | gamedll,clientdll,replicated,cheat | Override how much madness should be applied with right clicks. Useful for setting up Madness scenarios in testing.
 dota_hero_blob_radial_shriek_debug | gamedll,clientdll,replicated,cheat | Debug visualization for radial shrieking during ultimate.
 dota_hero_blob_tentacle_attach_point_debug | gamedll,clientdll,replicated,cheat | Debug visualization for tentacle attach points on client.

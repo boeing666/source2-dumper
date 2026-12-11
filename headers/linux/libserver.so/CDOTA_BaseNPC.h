@@ -285,7 +285,7 @@ public:
     uint32 m_nScepterUpgradeID; // offset 0x1ABC, size 0x4, align 4
     uint32 m_nShardUpgradeID; // offset 0x1AC0, size 0x4, align 4
     bool m_bIsCurrentlyThinking; // offset 0x1AC4, size 0x1, align 1
-    bool m_bForceKillWhenThinkEnds; // offset 0x1AC5, size 0x1, align 1
+    bool m_bRemoveWhenThinkEnds; // offset 0x1AC5, size 0x1, align 1
     bool m_bHasConsideredNPCController; // offset 0x1AC6, size 0x1, align 1
     char _pad_1AC7[0x9]; // offset 0x1AC7
     CUtlString m_strLastKillerAbility; // offset 0x1AD0, size 0x8, align 8
