@@ -14,7 +14,8 @@ public:
     EHideoutButtonAction m_eHideoutAction; // offset 0xE44, size 0x4, align 4
     float32 m_flInteractDistance; // offset 0xE48, size 0x4, align 4
     char _pad_0E4C[0x4]; // offset 0xE4C
-    CUtlString m_strWorldPanelEntity; // offset 0xE50, size 0x8, align 8
-    CUtlString m_strOpacityCurveString; // offset 0xE58, size 0x8, align 8
-    char _pad_0E60[0x50]; // offset 0xE60
+    CUtlString m_strInteractParticle; // offset 0xE50, size 0x8, align 8
+    CUtlString m_strWorldPanelEntity; // offset 0xE58, size 0x8, align 8
+    CUtlString m_strOpacityCurveString; // offset 0xE60, size 0x8, align 8
+    char _pad_0E68[0x48]; // offset 0xE68
 };

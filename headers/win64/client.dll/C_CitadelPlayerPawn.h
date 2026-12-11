@@ -1,6 +1,6 @@
 #pragma once
 
-class C_CitadelPlayerPawn : public CCitadelPlayerPawnBase /*0x0*/  // sizeof 0x1940, align 0x8 [vtable] (client)
+class C_CitadelPlayerPawn : public CCitadelPlayerPawnBase /*0x0*/  // sizeof 0x1948, align 0x8 [vtable] (client)
 {
 public:
     char _pad_0000[0x10F0]; // offset 0x0
@@ -70,34 +70,37 @@ public:
     CCitadelAbilityComponent m_CCitadelAbilityComponent; // offset 0x1440, size 0x1E0, align 255
     CCitadelHeroComponent m_CCitadelHeroComponent; // offset 0x1620, size 0x40, align 255
     char _pad_1660[0x58]; // offset 0x1660
-    Vector m_vLastVelocity; // offset 0x16B8, size 0xC, align 4
-    char _pad_16C4[0x38]; // offset 0x16C4
-    float32 m_flRichPresenceUpdateInterval; // offset 0x16FC, size 0x4, align 4
-    char _pad_1700[0xE0]; // offset 0x1700
-    InputBitMask_t m_nQueuedAbility; // offset 0x17E0, size 0x8, align 8
-    GameTime_t m_QueuedAbilityEndTime; // offset 0x17E8, size 0x4, align 255
-    char _pad_17EC[0x4]; // offset 0x17EC
-    GameTime_t m_flPredTimeSlowedStart; // offset 0x17F0, size 0x4, align 255
-    GameTime_t m_flPredTimeSlowedEnd; // offset 0x17F4, size 0x4, align 255
-    float32 m_flPredSlowSpeed; // offset 0x17F8, size 0x4, align 4
-    GameTime_t[4] m_flTimeSlowedStart; // offset 0x17FC, size 0x10, align 4
-    GameTime_t[4] m_flTimeSlowedEnd; // offset 0x180C, size 0x10, align 4
-    float32[4] m_flSlowSpeed; // offset 0x181C, size 0x10, align 4
-    GameTime_t m_flForceInCombatAnimsUntilTime; // offset 0x182C, size 0x4, align 255
-    int32 m_iCurSlowSlot; // offset 0x1830, size 0x4, align 4
-    bool m_bLocoLeanTriggeredForDirection; // offset 0x1834, size 0x1, align 1
-    bool m_bLocoRunToStopCanTrigger; // offset 0x1835, size 0x1, align 1
-    char _pad_1836[0x2]; // offset 0x1836
-    float32 m_flCrouchFraction; // offset 0x1838, size 0x4, align 4
-    float32 m_flCrouchSpeed; // offset 0x183C, size 0x4, align 4
-    GameTime_t m_fidgetTime; // offset 0x1840, size 0x4, align 255
-    Vector m_vShootTestOffsetStanding; // offset 0x1844, size 0xC, align 4
-    Vector m_vShootTestOffsetCrouching; // offset 0x1850, size 0xC, align 4
-    GameTime_t m_leanStartTime; // offset 0x185C, size 0x4, align 255
-    char _pad_1860[0x8C]; // offset 0x1860
-    float32 m_fAudioEnclosure; // offset 0x18EC, size 0x4, align 4
-    bool m_bAudioHasSkyExposure; // offset 0x18F0, size 0x1, align 1
-    char _pad_18F1[0x2F]; // offset 0x18F1
-    C_NetworkUtlVectorBase< itemid_t > m_vecEquippedItemIDs; // offset 0x1920, size 0x18, align 8
-    char _pad_1938[0x8]; // offset 0x1938
+    Vector2D m_vLowFrictionAnimVelocity; // offset 0x16B8, size 0x8, align 4
+    bool m_bAnimLocoRunning; // offset 0x16C0, size 0x1, align 1
+    char _pad_16C1[0x3]; // offset 0x16C1
+    Vector m_vLastVelocity; // offset 0x16C4, size 0xC, align 4
+    char _pad_16D0[0x38]; // offset 0x16D0
+    float32 m_flRichPresenceUpdateInterval; // offset 0x1708, size 0x4, align 4
+    char _pad_170C[0xDC]; // offset 0x170C
+    InputBitMask_t m_nQueuedAbility; // offset 0x17E8, size 0x8, align 8
+    GameTime_t m_QueuedAbilityEndTime; // offset 0x17F0, size 0x4, align 255
+    char _pad_17F4[0x4]; // offset 0x17F4
+    GameTime_t m_flPredTimeSlowedStart; // offset 0x17F8, size 0x4, align 255
+    GameTime_t m_flPredTimeSlowedEnd; // offset 0x17FC, size 0x4, align 255
+    float32 m_flPredSlowSpeed; // offset 0x1800, size 0x4, align 4
+    GameTime_t[4] m_flTimeSlowedStart; // offset 0x1804, size 0x10, align 4
+    GameTime_t[4] m_flTimeSlowedEnd; // offset 0x1814, size 0x10, align 4
+    float32[4] m_flSlowSpeed; // offset 0x1824, size 0x10, align 4
+    GameTime_t m_flForceInCombatAnimsUntilTime; // offset 0x1834, size 0x4, align 255
+    int32 m_iCurSlowSlot; // offset 0x1838, size 0x4, align 4
+    bool m_bLocoLeanTriggeredForDirection; // offset 0x183C, size 0x1, align 1
+    bool m_bLocoRunToStopCanTrigger; // offset 0x183D, size 0x1, align 1
+    char _pad_183E[0x2]; // offset 0x183E
+    float32 m_flCrouchFraction; // offset 0x1840, size 0x4, align 4
+    float32 m_flCrouchSpeed; // offset 0x1844, size 0x4, align 4
+    GameTime_t m_fidgetTime; // offset 0x1848, size 0x4, align 255
+    Vector m_vShootTestOffsetStanding; // offset 0x184C, size 0xC, align 4
+    Vector m_vShootTestOffsetCrouching; // offset 0x1858, size 0xC, align 4
+    GameTime_t m_leanStartTime; // offset 0x1864, size 0x4, align 255
+    char _pad_1868[0x8C]; // offset 0x1868
+    float32 m_fAudioEnclosure; // offset 0x18F4, size 0x4, align 4
+    bool m_bAudioHasSkyExposure; // offset 0x18F8, size 0x1, align 1
+    char _pad_18F9[0x2F]; // offset 0x18F9
+    C_NetworkUtlVectorBase< itemid_t > m_vecEquippedItemIDs; // offset 0x1928, size 0x18, align 8
+    char _pad_1940[0x8]; // offset 0x1940
 };

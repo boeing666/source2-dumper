@@ -2,6 +2,7 @@
 +camdistance | developmentonly,clientdll,defensive | 
 +cammousemove | developmentonly,clientdll,defensive | 
 +chatwheel | clientdll,release | Opens the comms wheel instantly while held
++citadel_menu_back | clientdll,release | 
 +citadel_swtich_player_cam | clientdll,release | Player Cam switching button pressed
 +in_ability_instant_ping | clientdll,release | Ping without radial
 +in_ability_ping | clientdll,release | Ping button pressed. Long hold opens comms wheel.
@@ -109,6 +110,7 @@ citadel_ability_activeness_reset_stats | developmentonly,gamedll,defensive | Cle
 citadel_ability_damage_vdata_tweak | developmentonly,clientdll | Command to tweak base damage from abilities.  ** Usage - arg1 - Scale Value 1.0 being no change. - arg2 - 2: Affect Abilities and Upgrades, 1: Affects Upgrades Only, 0: Do no Affect Upgrades]
 citadel_ability_maintain | developmentonly,clientdll | Command to tweak level boons.  Pass in scale factor
 citadel_ability_property_usage | developmentonly,clientdll | Command to tweak level boons.  Pass in scale factor
+citadel_account_stat_modify | developmentonly,clientdll | <stat id> <amount> Add to an account level ECitadelAccountStat on the GC (clamps at 0)
 citadel_activate_cps_for_team | gamedll,cheat | Makes the CPs for a team available to capture
 citadel_ag2_remove_param | developmentonly,clientdll | Remove a param from AG2 graphs
 citadel_ag2_rename_param | developmentonly,clientdll | Rename a param in AG2 graphs
@@ -207,6 +209,7 @@ citadel_hero_release_vote_fake_received | developmentonly,clientdll | [count] [d
 citadel_hero_unlock | developmentonly,clientdll | <Hero ID> Unlocks the specified hero
 citadel_hero_unlock_all | developmentonly,clientdll | Unlocks all heroes for this account
 citadel_hideout_accept_request | clientdll,release | Accept an incoming request in the hideout
+citadel_hideout_ball_explode | gamedll,cheat | Explode the nearest hideout ball as if you'd dropped a run of <juggles>, without shattering it. Usage: citadel_hideout_ball_explode <juggles> [nodamage]
 citadel_hideout_cancel_matchmaking | clientdll,release | Remove yourself or your party from the matchmaking queue
 citadel_hideout_news | clientdll,release | Show hideout news
 citadel_hideout_reject_request | clientdll,release | Reject an incoming request in the hideout
@@ -494,6 +497,7 @@ cl_script_trace_enable_key | clientdll,cheat | Turn on a particular trace output
 cl_showents | clientdll,cheat | Dump entity list to console.
 cl_soundscape_flush | clientdll,cheat,server_can_execute | Flushes the client side soundscapes
 cl_soundscape_printdebuginfo | developmentonly,clientdll,defensive | print soundscapes
+cl_spawngroup_stats | developmentonly | Print client spawn group and manifest counts. Pass 'loading' to list groups still loading.
 cl_spewserializers | cheat | Spew serializers
 cl_spewworldgroups | developmentonly | Spew world groups (client)
 cl_ss_origin | developmentonly,clientdll,defensive | print origin in script format
@@ -1310,6 +1314,7 @@ sv_setsteamaccount | release | token Set game server account token to use for lo
 sv_showtags | developmentonly,defensive | Describe current gametags.
 sv_shutdown | release | Sets the server to shutdown when all games have completed
 sv_soundscape_printdebuginfo | gamedll,cheat | print soundscapes
+sv_spawngroup_stats | developmentonly | Print server spawn group and manifest counts. Pass 'loading' to list groups still loading.
 sv_spewmeta | cheat | Spew serializer meta
 sv_spewworldgroups | developmentonly | Spew world groups (server)
 sys_info | release | Print system information to the console

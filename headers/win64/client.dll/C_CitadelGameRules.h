@@ -38,7 +38,8 @@ public:
     char _pad_00C4[0x4]; // offset 0xC4
     C_NetworkUtlVectorBase< HeroID_t > m_vecBannedHeroes; // offset 0xC8, size 0x18, align 8
     uint32 m_nCorruptedPenaltySeed; // offset 0xE0, size 0x4, align 4
-    int32 m_nNumCorruptedItemsLimit; // offset 0xE4, size 0x4, align 4
+    bool m_bChristmasBrokerDisabledByLobby; // offset 0xE4, size 0x1, align 1
+    char _pad_00E5[0x3]; // offset 0xE5
     C_UtlVectorEmbeddedNetworkVar< TeamKothState_t > m_vecTeamKothStates; // offset 0xE8, size 0x108, align 8
     int32 m_nKothScoringTeam; // offset 0x1F0, size 0x4, align 4
     GameTime_t m_timeKothScoring; // offset 0x1F4, size 0x4, align 255

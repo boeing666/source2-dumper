@@ -54,7 +54,7 @@ public:
     CUtlOrderedMap< CGlobalSymbol, CEmbeddedSubclassGeneric< 0 > > m_mapProjectileInfos; // offset 0x1A8, size 0x28, align 8 | MPropertyFriendlyName MPropertyDescription
     DeploymentInfo_t m_deploymentInfo; // offset 0x1D0, size 0x200, align 8 | MPropertyFriendlyName
     CUtlDict< CitadelAbilityProperty_t > m_mapAbilityProperties; // offset 0x3D0, size 0x28, align 8 | MPropertyStartGroup
-    CUtlOrderedMap< CSubclassName< 4 >, AbilityDependencyDescription_t > m_mapDependentAbilities; // offset 0x3F8, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
+    CUtlOrderedMap< CSubclassName< 5 >, AbilityDependencyDescription_t > m_mapDependentAbilities; // offset 0x3F8, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
     CUtlVector< AbilityUpgrade_t > m_vecAbilityUpgrades; // offset 0x420, size 0x18, align 8
     bool m_bSuppressOutOfCombatOnCast; // offset 0x438, size 0x1, align 1 | MPropertyStartGroup MPropertyDescription
     bool m_bSuppressOutOfCombatWhileChanneling; // offset 0x439, size 0x1, align 1 | MPropertyDescription

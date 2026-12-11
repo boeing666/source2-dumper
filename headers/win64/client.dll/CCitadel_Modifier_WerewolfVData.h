@@ -4,7 +4,7 @@ class CCitadel_Modifier_WerewolfVData : public CCitadelModifierVData /*0x0*/  //
 {
 public:
     char _pad_0000[0x798]; // offset 0x0
-    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 4 > > m_mapWerewolfAbilities; // offset 0x798, size 0x28, align 8 | MPropertyStartGroup
+    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 5 > > m_mapWerewolfAbilities; // offset 0x798, size 0x28, align 8 | MPropertyStartGroup
     CEmbeddedSubclass< CCitadelModifier > m_StackingBuffModifier; // offset 0x7C0, size 0x10, align 8 | MPropertyStartGroup
     CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_BuffEndingParticle; // offset 0x7D0, size 0xE0, align 8 | MPropertyStartGroup
     ModelChange_t m_WerewolfModel; // offset 0x8B0, size 0xE8, align 8

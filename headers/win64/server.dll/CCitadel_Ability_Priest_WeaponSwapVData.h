@@ -6,7 +6,7 @@ public:
     char _pad_0000[0x1080]; // offset 0x0
     CEmbeddedSubclass< CCitadelModifier > m_SelfModifier; // offset 0x1080, size 0x10, align 8 | MPropertyStartGroup
     CEmbeddedSubclass< CCitadelModifier > m_SlowModifier; // offset 0x1090, size 0x10, align 8
-    CSubclassName< 4 > m_NewWeaponAbility; // offset 0x10A0, size 0x10, align 8 | MPropertyStartGroup
+    CSubclassName< 5 > m_NewWeaponAbility; // offset 0x10A0, size 0x10, align 8 | MPropertyStartGroup
     float32 m_flMinTimeBeforeSwappingBack; // offset 0x10B0, size 0x4, align 4
     char _pad_10B4[0x4]; // offset 0x10B4
     CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_CrossbowEntImpactParticle; // offset 0x10B8, size 0xE0, align 8 | MPropertyStartGroup

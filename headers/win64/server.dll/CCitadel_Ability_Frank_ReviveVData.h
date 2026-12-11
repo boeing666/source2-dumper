@@ -1,6 +1,6 @@
 #pragma once
 
-class CCitadel_Ability_Frank_ReviveVData : public CitadelAbilityVData /*0x0*/  // sizeof 0x1610, align 0x8 [vtable] (server) {MGetKV3ClassDefaults}
+class CCitadel_Ability_Frank_ReviveVData : public CitadelAbilityVData /*0x0*/  // sizeof 0x1620, align 0x8 [vtable] (server) {MGetKV3ClassDefaults}
 {
 public:
     char _pad_0000[0x1080]; // offset 0x0
@@ -15,4 +15,5 @@ public:
     CEmbeddedSubclass< CCitadelModifier > m_RevivingModifier; // offset 0x15E0, size 0x10, align 8 | MPropertyStartGroup
     CEmbeddedSubclass< CCitadelModifier > m_SlowModifier; // offset 0x15F0, size 0x10, align 8
     CEmbeddedSubclass< CCitadelModifier > m_DashSlowModifier; // offset 0x1600, size 0x10, align 8
+    CEmbeddedSubclass< CCitadelModifier > m_ReviveCooldownBuffModifier; // offset 0x1610, size 0x10, align 8
 };

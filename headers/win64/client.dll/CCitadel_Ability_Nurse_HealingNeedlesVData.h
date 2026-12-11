@@ -8,7 +8,7 @@ public:
     CEmbeddedSubclass< CCitadelModifier > m_BuffModifier; // offset 0x1090, size 0x10, align 8
     CEmbeddedSubclass< CCitadel_Modifier_Base_Buildup > m_BuildUpModifier; // offset 0x10A0, size 0x10, align 8
     CEmbeddedSubclass< CCitadelModifier > m_ProcModifier; // offset 0x10B0, size 0x10, align 8
-    CSubclassName< 4 > m_NewWeaponAbility; // offset 0x10C0, size 0x10, align 8 | MPropertyStartGroup
+    CSubclassName< 5 > m_NewWeaponAbility; // offset 0x10C0, size 0x10, align 8 | MPropertyStartGroup
     float32 m_flMinTimeBeforeSwappingBack; // offset 0x10D0, size 0x4, align 4
     char _pad_10D4[0x4]; // offset 0x10D4
     CGlobalSymbol m_strAG2PutAwayCastingAction; // offset 0x10D8, size 0x8, align 8 | MPropertyStartGroup MPropertyDescription

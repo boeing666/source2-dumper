@@ -23,9 +23,10 @@ public:
     CUtlString m_strOverrideDisplayNameLocToken; // offset 0x10D8, size 0x8, align 8
     bool m_bDisabledForBots; // offset 0x10E0, size 0x1, align 1 | MPropertyFriendlyName
     bool m_bAllowItemStacking; // offset 0x10E1, size 0x1, align 1 | MPropertyFriendlyName
-    char _pad_10E2[0x6]; // offset 0x10E2
+    bool m_bNotPurchasable; // offset 0x10E2, size 0x1, align 1
+    char _pad_10E3[0x5]; // offset 0x10E3
     CorruptedItemInfo_t m_CorruptedItemInfo; // offset 0x10E8, size 0x60, align 8 | MPropertyFriendlyName
     char _pad_1148[0x18]; // offset 0x1148
-    CUtlVector< CSubclassName< 4 > > m_vecComponentItems; // offset 0x1160, size 0x18, align 8
+    CUtlVector< CSubclassName< 5 > > m_vecComponentItems; // offset 0x1160, size 0x18, align 8
     CUtlVector< CUtlString > m_vecDisabledOnHeroes; // offset 0x1178, size 0x18, align 8 | MPropertyCustomFGDType
 };

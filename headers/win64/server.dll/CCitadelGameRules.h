@@ -1,6 +1,6 @@
 #pragma once
 
-class CCitadelGameRules : public CTeamplayRules /*0x0*/  // sizeof 0x2A08, align 0xFF [vtable] (server)
+class CCitadelGameRules : public CTeamplayRules /*0x0*/  // sizeof 0x29F8, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0xF8]; // offset 0x0
@@ -38,7 +38,8 @@ public:
     char _pad_0164[0x4]; // offset 0x164
     CNetworkUtlVectorBase< HeroID_t > m_vecBannedHeroes; // offset 0x168, size 0x18, align 8
     uint32 m_nCorruptedPenaltySeed; // offset 0x180, size 0x4, align 4
-    int32 m_nNumCorruptedItemsLimit; // offset 0x184, size 0x4, align 4
+    bool m_bChristmasBrokerDisabledByLobby; // offset 0x184, size 0x1, align 1
+    char _pad_0185[0x3]; // offset 0x185
     CUtlVectorEmbeddedNetworkVar< TeamKothState_t > m_vecTeamKothStates; // offset 0x188, size 0x128, align 8
     int32 m_nKothScoringTeam; // offset 0x2B0, size 0x4, align 4
     GameTime_t m_timeKothScoring; // offset 0x2B4, size 0x4, align 255
@@ -67,64 +68,62 @@ public:
     bool m_bNotifiedClientsOfNextCrateSpawn; // offset 0x374, size 0x1, align 1
     bool m_bEarlyCratesSpawned; // offset 0x375, size 0x1, align 1
     bool m_bIsEarlyCrateGamestate; // offset 0x376, size 0x1, align 1
-    char _pad_0377[0x1]; // offset 0x377
-    int32 m_nNumCorruptedItemShopSpawns; // offset 0x378, size 0x4, align 4
-    char _pad_037C[0x2C]; // offset 0x37C
-    GameTime_t m_flGameTimeAllPlayersDisconnected; // offset 0x3A8, size 0x4, align 255
-    int32 m_nNextHeroDraftPosition; // offset 0x3AC, size 0x4, align 4
-    char _pad_03B0[0x1250]; // offset 0x3B0
-    CountdownTimer m_CheckIdleTimer; // offset 0x1600, size 0x18, align 8
-    CountdownTimer m_CheckCheatersTimer; // offset 0x1618, size 0x18, align 8
-    char _pad_1630[0x160]; // offset 0x1630
-    GameTime_t m_flTimeScaleStart; // offset 0x1790, size 0x4, align 255
-    GameTime_t m_flTimeScaleEndTime; // offset 0x1794, size 0x4, align 255
-    GameTime_t m_flTimeScaleRampInEndTime; // offset 0x1798, size 0x4, align 255
-    GameTime_t m_flTimeScaleRampOutStartTime; // offset 0x179C, size 0x4, align 255
-    float32 m_flTimeScaleRampInTime; // offset 0x17A0, size 0x4, align 4
-    float32 m_flTimeScaleDuration; // offset 0x17A4, size 0x4, align 4
-    float32 m_flTimeScaleRampOutTime; // offset 0x17A8, size 0x4, align 4
-    float32 m_flTimeScale; // offset 0x17AC, size 0x4, align 4
-    float32 m_flOriginalTimeScale; // offset 0x17B0, size 0x4, align 4
-    bool m_bTimeScaleActive; // offset 0x17B4, size 0x1, align 1
-    char _pad_17B5[0x3]; // offset 0x17B5
-    int32 m_iMidbossKillCount; // offset 0x17B8, size 0x4, align 4
-    int32 m_iAmberRejuvCount; // offset 0x17BC, size 0x4, align 4
-    int32 m_iSapphireRejuvCount; // offset 0x17C0, size 0x4, align 4
-    GameTime_t m_tAmberRejuvExpireTime; // offset 0x17C4, size 0x4, align 255
-    GameTime_t m_tSapphireRejuvExpireTime; // offset 0x17C8, size 0x4, align 255
-    float32 m_tNextMidBossSpawnTime; // offset 0x17CC, size 0x4, align 4
-    CNetworkUtlVectorBase< VectorWS > m_vecNeutralCampTimerOrigins; // offset 0x17D0, size 0x18, align 8
-    CNetworkUtlVectorBase< float32 > m_vecNeutralCampNextSpawnTimes; // offset 0x17E8, size 0x18, align 8
-    CNetworkUtlVectorBase< bool > m_vecNeutralCampTimerIsMidBoss; // offset 0x1800, size 0x18, align 8
-    char _pad_1818[0xFC0]; // offset 0x1818
-    bool m_bServerPaused; // offset 0x27D8, size 0x1, align 1
-    char _pad_27D9[0x3]; // offset 0x27D9
-    int32 m_iPauseTeam; // offset 0x27DC, size 0x4, align 4
-    int32 m_nMatchClockUpdateTick; // offset 0x27E0, size 0x4, align 4
-    float32 m_flMatchClockAtLastUpdate; // offset 0x27E4, size 0x4, align 4
-    float64 m_flPauseTime; // offset 0x27E8, size 0x8, align 8
-    CPlayerSlot m_pausingPlayerId; // offset 0x27F0, size 0x4, align 4
-    CPlayerSlot m_unpausingPlayerId; // offset 0x27F4, size 0x4, align 4
-    float32 m_fPauseRawTime; // offset 0x27F8, size 0x4, align 4
-    float32 m_fPauseCurTime; // offset 0x27FC, size 0x4, align 4
-    float32 m_fUnpauseRawTime; // offset 0x2800, size 0x4, align 4
-    float32 m_fUnpauseCurTime; // offset 0x2804, size 0x4, align 4
-    char _pad_2808[0x50]; // offset 0x2808
-    int32 m_nLastPreGameCount; // offset 0x2858, size 0x4, align 4
-    int32 m_eGGTeam; // offset 0x285C, size 0x4, align 4
-    GameTime_t m_flGGEndsAtTime; // offset 0x2860, size 0x4, align 255
-    bool m_bGGMarkAsNotScored; // offset 0x2864, size 0x1, align 1
-    char _pad_2865[0x3]; // offset 0x2865
-    MatchID_t m_unMatchID; // offset 0x2868, size 0x8, align 255
-    uint32 m_ExperimentTokenHashCode; // offset 0x2870, size 0x4, align 4
-    int32 m_nPlayerDeathEventID; // offset 0x2874, size 0x4, align 4
-    int32 m_nReplayChangedEvent; // offset 0x2878, size 0x4, align 4
-    int32 m_nGameOverEvent; // offset 0x287C, size 0x4, align 4
-    char _pad_2880[0x20]; // offset 0x2880
-    GameTime_t m_flHeroDiedTime; // offset 0x28A0, size 0x4, align 255
-    char _pad_28A4[0x4]; // offset 0x28A4
-    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0x28A8, size 0x8, align 8
-    char _pad_28B0[0x8]; // offset 0x28B0
-    CStreetBrawlController m_tStreetBrawl; // offset 0x28B8, size 0x130, align 255
-    char _pad_29E8[0x20]; // offset 0x29E8
+    char _pad_0377[0x21]; // offset 0x377
+    GameTime_t m_flGameTimeAllPlayersDisconnected; // offset 0x398, size 0x4, align 255
+    int32 m_nNextHeroDraftPosition; // offset 0x39C, size 0x4, align 4
+    char _pad_03A0[0x1250]; // offset 0x3A0
+    CountdownTimer m_CheckIdleTimer; // offset 0x15F0, size 0x18, align 8
+    CountdownTimer m_CheckCheatersTimer; // offset 0x1608, size 0x18, align 8
+    char _pad_1620[0x160]; // offset 0x1620
+    GameTime_t m_flTimeScaleStart; // offset 0x1780, size 0x4, align 255
+    GameTime_t m_flTimeScaleEndTime; // offset 0x1784, size 0x4, align 255
+    GameTime_t m_flTimeScaleRampInEndTime; // offset 0x1788, size 0x4, align 255
+    GameTime_t m_flTimeScaleRampOutStartTime; // offset 0x178C, size 0x4, align 255
+    float32 m_flTimeScaleRampInTime; // offset 0x1790, size 0x4, align 4
+    float32 m_flTimeScaleDuration; // offset 0x1794, size 0x4, align 4
+    float32 m_flTimeScaleRampOutTime; // offset 0x1798, size 0x4, align 4
+    float32 m_flTimeScale; // offset 0x179C, size 0x4, align 4
+    float32 m_flOriginalTimeScale; // offset 0x17A0, size 0x4, align 4
+    bool m_bTimeScaleActive; // offset 0x17A4, size 0x1, align 1
+    char _pad_17A5[0x3]; // offset 0x17A5
+    int32 m_iMidbossKillCount; // offset 0x17A8, size 0x4, align 4
+    int32 m_iAmberRejuvCount; // offset 0x17AC, size 0x4, align 4
+    int32 m_iSapphireRejuvCount; // offset 0x17B0, size 0x4, align 4
+    GameTime_t m_tAmberRejuvExpireTime; // offset 0x17B4, size 0x4, align 255
+    GameTime_t m_tSapphireRejuvExpireTime; // offset 0x17B8, size 0x4, align 255
+    float32 m_tNextMidBossSpawnTime; // offset 0x17BC, size 0x4, align 4
+    CNetworkUtlVectorBase< VectorWS > m_vecNeutralCampTimerOrigins; // offset 0x17C0, size 0x18, align 8
+    CNetworkUtlVectorBase< float32 > m_vecNeutralCampNextSpawnTimes; // offset 0x17D8, size 0x18, align 8
+    CNetworkUtlVectorBase< bool > m_vecNeutralCampTimerIsMidBoss; // offset 0x17F0, size 0x18, align 8
+    char _pad_1808[0xFC0]; // offset 0x1808
+    bool m_bServerPaused; // offset 0x27C8, size 0x1, align 1
+    char _pad_27C9[0x3]; // offset 0x27C9
+    int32 m_iPauseTeam; // offset 0x27CC, size 0x4, align 4
+    int32 m_nMatchClockUpdateTick; // offset 0x27D0, size 0x4, align 4
+    float32 m_flMatchClockAtLastUpdate; // offset 0x27D4, size 0x4, align 4
+    float64 m_flPauseTime; // offset 0x27D8, size 0x8, align 8
+    CPlayerSlot m_pausingPlayerId; // offset 0x27E0, size 0x4, align 4
+    CPlayerSlot m_unpausingPlayerId; // offset 0x27E4, size 0x4, align 4
+    float32 m_fPauseRawTime; // offset 0x27E8, size 0x4, align 4
+    float32 m_fPauseCurTime; // offset 0x27EC, size 0x4, align 4
+    float32 m_fUnpauseRawTime; // offset 0x27F0, size 0x4, align 4
+    float32 m_fUnpauseCurTime; // offset 0x27F4, size 0x4, align 4
+    char _pad_27F8[0x50]; // offset 0x27F8
+    int32 m_nLastPreGameCount; // offset 0x2848, size 0x4, align 4
+    int32 m_eGGTeam; // offset 0x284C, size 0x4, align 4
+    GameTime_t m_flGGEndsAtTime; // offset 0x2850, size 0x4, align 255
+    bool m_bGGMarkAsNotScored; // offset 0x2854, size 0x1, align 1
+    char _pad_2855[0x3]; // offset 0x2855
+    MatchID_t m_unMatchID; // offset 0x2858, size 0x8, align 255
+    uint32 m_ExperimentTokenHashCode; // offset 0x2860, size 0x4, align 4
+    int32 m_nPlayerDeathEventID; // offset 0x2864, size 0x4, align 4
+    int32 m_nReplayChangedEvent; // offset 0x2868, size 0x4, align 4
+    int32 m_nGameOverEvent; // offset 0x286C, size 0x4, align 4
+    char _pad_2870[0x20]; // offset 0x2870
+    GameTime_t m_flHeroDiedTime; // offset 0x2890, size 0x4, align 255
+    char _pad_2894[0x4]; // offset 0x2894
+    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0x2898, size 0x8, align 8
+    char _pad_28A0[0x8]; // offset 0x28A0
+    CStreetBrawlController m_tStreetBrawl; // offset 0x28A8, size 0x130, align 255
+    char _pad_29D8[0x20]; // offset 0x29D8
 };

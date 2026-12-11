@@ -1,6 +1,6 @@
 #pragma once
 
-class CCitadelHideoutInteractableProp : public C_DynamicProp /*0x0*/, public IHideoutInteractable /*0x10B0*/  // sizeof 0x11A0, align 0x10 [vtable] (client)
+class CCitadelHideoutInteractableProp : public C_DynamicProp /*0x0*/, public IHideoutInteractable /*0x10B0*/  // sizeof 0x11B0, align 0x10 [vtable] (client)
 {
 public:
     char _pad_0000[0x10B8]; // offset 0x0
@@ -14,7 +14,8 @@ public:
     EHideoutButtonAction m_eHideoutAction; // offset 0x113C, size 0x4, align 4
     float32 m_flInteractDistance; // offset 0x1140, size 0x4, align 4
     char _pad_1144[0x4]; // offset 0x1144
-    CUtlString m_strWorldPanelEntity; // offset 0x1148, size 0x8, align 8
-    CUtlString m_strOpacityCurveString; // offset 0x1150, size 0x8, align 8
-    char _pad_1158[0x48]; // offset 0x1158
+    CUtlString m_strInteractParticle; // offset 0x1148, size 0x8, align 8
+    CUtlString m_strWorldPanelEntity; // offset 0x1150, size 0x8, align 8
+    CUtlString m_strOpacityCurveString; // offset 0x1158, size 0x8, align 8
+    char _pad_1160[0x50]; // offset 0x1160
 };

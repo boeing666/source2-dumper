@@ -4,7 +4,7 @@ class CCitadel_Ability_Chessmaster_MoveChessPieceVData : public CitadelAbilityVD
 {
 public:
     char _pad_0000[0x1080]; // offset 0x0
-    CUtlOrderedMap< EChessPieceType, CSubclassName< 4 > > m_mapChessAbilities; // offset 0x1080, size 0x28, align 8 | MPropertyStartGroup
+    CUtlOrderedMap< EChessPieceType, CSubclassName< 5 > > m_mapChessAbilities; // offset 0x1080, size 0x28, align 8 | MPropertyStartGroup
     CEmbeddedSubclass< CCitadelModifier > m_MoveBishopModifier; // offset 0x10A8, size 0x10, align 8 | MPropertyStartGroup
     CEmbeddedSubclass< CCitadelModifier > m_MoveAllyModifier; // offset 0x10B8, size 0x10, align 8
     CEmbeddedSubclass< CCitadelModifier > m_MoveKingModifier; // offset 0x10C8, size 0x10, align 8

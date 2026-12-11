@@ -1,6 +1,6 @@
 #pragma once
 
-struct EventActionDefinition_t  // sizeof 0x90, align 0x8 [vtable] (client) {MGetKV3ClassDefaults}
+struct EventActionDefinition_t  // sizeof 0xA0, align 0x8 [vtable] (client) {MGetKV3ClassDefaults}
 {
     uint8_t bClaimableIfPrerequisitesSatisfied : 1; // offset 0x0
     uint8_t bClaimableUpToEventLevel : 1; // offset 0x0
@@ -23,7 +23,8 @@ struct EventActionDefinition_t  // sizeof 0x90, align 0x8 [vtable] (client) {MGe
     char _pad_0034[0x4]; // offset 0x34
     CUtlString strFriendsLeaderboard; // offset 0x38, size 0x8, align 8
     CUtlVector< item_definition_index_t > m_vecAnyOfRequiredItemDefs; // offset 0x40, size 0x18, align 8
-    CUtlVector< EventActionScoreDefinition_t > vecScoreRewards; // offset 0x58, size 0x18, align 8
-    CUtlVector< EventActionPrerequisite_t > vecPrerequisiteActions; // offset 0x70, size 0x18, align 8
-    char _pad_0088[0x8]; // offset 0x88
+    EventStartTimestamp_t rtClaimableStartTime; // offset 0x58, size 0x10, align 255
+    CUtlVector< EventActionScoreDefinition_t > vecScoreRewards; // offset 0x68, size 0x18, align 8
+    CUtlVector< EventActionPrerequisite_t > vecPrerequisiteActions; // offset 0x80, size 0x18, align 8
+    char _pad_0098[0x8]; // offset 0x98
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-struct CitadelHeroData_t  // sizeof 0x1090, align 0x8 [vtable] (client) {MGetKV3ClassDefaults MVDataRoot MVDataAssociatedFile MVDataOverlayType MVDataOutlinerLeafNameFn}
+struct CitadelHeroData_t  // sizeof 0x1098, align 0x8 [vtable] (client) {MGetKV3ClassDefaults MVDataRoot MVDataAssociatedFile MVDataOverlayType MVDataOutlinerLeafNameFn}
 {
     char _pad_0000[0x8]; // offset 0x0
     CUtlVector< HeroAnimGraphDefaultValueOverride_t > m_vecAnimGraphDefaultValueOverrides; // offset 0x8, size 0x18, align 8
@@ -87,27 +87,30 @@ struct CitadelHeroData_t  // sizeof 0x1090, align 0x8 [vtable] (client) {MGetKV3
     bool m_bNAGunFalloffRange; // offset 0xD8C, size 0x1, align 1 | MPropertyDescription
     bool m_bAllowedInTunnels; // offset 0xD8D, size 0x1, align 1 | MPropertyDescription
     char _pad_0D8E[0x2]; // offset 0xD8E
-    CUtlOrderedMap< EStatsType, float32 > m_mapStartingStats; // offset 0xD90, size 0x28, align 8 | MPropertyStartGroup
-    CUtlOrderedMap< EStatsType, HeroScalingStat_t > m_mapScalingStats; // offset 0xDB8, size 0x28, align 8
-    CPiecewiseCurve m_groundDashPositionCurve; // offset 0xDE0, size 0x40, align 8
-    CUtlOrderedMap< EItemSlotTypes_t, CUtlVector< ModCostBonuses_t > > m_mapModCostBonuses; // offset 0xE20, size 0x28, align 8
-    CUtlOrderedMap< EItemSlotTypes_t, ItemSlotInfo_t > m_mapItemSlotInfo; // offset 0xE48, size 0x28, align 8
-    char _pad_0E70[0x50]; // offset 0xE70
-    EAbilityResourceType m_eAbilityResourceType; // offset 0xEC0, size 0x4, align 4
-    char _pad_0EC4[0x4]; // offset 0xEC4
-    CUtlString m_strGunTag; // offset 0xEC8, size 0x8, align 8
-    CUtlVector< CUtlString > m_vecHeroTags; // offset 0xED0, size 0x18, align 8
-    EHeroType m_eHeroType; // offset 0xEE8, size 0x4, align 4
-    char _pad_0EEC[0x4]; // offset 0xEEC
-    CUtlString m_strRosterBackgroundLayout; // offset 0xEF0, size 0x8, align 8
-    CUtlString m_strHideoutRichPresence; // offset 0xEF8, size 0x8, align 8 | MPropertyDescription
-    CUtlDict< float32 > m_mapItemDraftCounterWeights; // offset 0xF00, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
-    char _pad_0F28[0x18]; // offset 0xF28
-    CUtlOrderedMap< EModifierValue, float32 > m_mapStandardLevelUpUpgrades; // offset 0xF40, size 0x28, align 8
-    ItemPopularity_t m_PopularItems; // offset 0xF68, size 0x58, align 8
-    CUtlOrderedMap< int32, HeroLevel_t > m_mapLevelInfo; // offset 0xFC0, size 0x28, align 8
-    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 4 > > m_mapBoundAbilities; // offset 0xFE8, size 0x28, align 8
-    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 4 > > m_mapWIPAbilities; // offset 0x1010, size 0x28, align 8
-    CUtlOrderedMap< CUtlString, ItemDraftWeight_t > m_mapItemDraftBucketing; // offset 0x1038, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
-    char _pad_1060[0x30]; // offset 0x1060
+    float32 m_flSlipperyAccelResistance; // offset 0xD90, size 0x4, align 4 | MPropertyDescription MPropertyAttributeRange
+    bool m_bAnimateLowFrictionFromVelocity; // offset 0xD94, size 0x1, align 1 | MPropertyDescription
+    char _pad_0D95[0x3]; // offset 0xD95
+    CUtlOrderedMap< EStatsType, float32 > m_mapStartingStats; // offset 0xD98, size 0x28, align 8 | MPropertyStartGroup
+    CUtlOrderedMap< EStatsType, HeroScalingStat_t > m_mapScalingStats; // offset 0xDC0, size 0x28, align 8
+    CPiecewiseCurve m_groundDashPositionCurve; // offset 0xDE8, size 0x40, align 8
+    CUtlOrderedMap< EItemSlotTypes_t, CUtlVector< ModCostBonuses_t > > m_mapModCostBonuses; // offset 0xE28, size 0x28, align 8
+    CUtlOrderedMap< EItemSlotTypes_t, ItemSlotInfo_t > m_mapItemSlotInfo; // offset 0xE50, size 0x28, align 8
+    char _pad_0E78[0x50]; // offset 0xE78
+    EAbilityResourceType m_eAbilityResourceType; // offset 0xEC8, size 0x4, align 4
+    char _pad_0ECC[0x4]; // offset 0xECC
+    CUtlString m_strGunTag; // offset 0xED0, size 0x8, align 8
+    CUtlVector< CUtlString > m_vecHeroTags; // offset 0xED8, size 0x18, align 8
+    EHeroType m_eHeroType; // offset 0xEF0, size 0x4, align 4
+    char _pad_0EF4[0x4]; // offset 0xEF4
+    CUtlString m_strRosterBackgroundLayout; // offset 0xEF8, size 0x8, align 8
+    CUtlString m_strHideoutRichPresence; // offset 0xF00, size 0x8, align 8 | MPropertyDescription
+    CUtlDict< float32 > m_mapItemDraftCounterWeights; // offset 0xF08, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
+    char _pad_0F30[0x18]; // offset 0xF30
+    CUtlOrderedMap< EModifierValue, float32 > m_mapStandardLevelUpUpgrades; // offset 0xF48, size 0x28, align 8
+    ItemPopularity_t m_PopularItems; // offset 0xF70, size 0x58, align 8
+    CUtlOrderedMap< int32, HeroLevel_t > m_mapLevelInfo; // offset 0xFC8, size 0x28, align 8
+    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 5 > > m_mapBoundAbilities; // offset 0xFF0, size 0x28, align 8
+    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 5 > > m_mapWIPAbilities; // offset 0x1018, size 0x28, align 8
+    CUtlOrderedMap< CUtlString, ItemDraftWeight_t > m_mapItemDraftBucketing; // offset 0x1040, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
+    char _pad_1068[0x30]; // offset 0x1068
 };

@@ -547,7 +547,6 @@ citadel_camera_fade_other_near_opacity | clientdll,release | While spectating or
 citadel_camera_fade_viewed_far_dist | clientdll,release | While spectating or watching a replay, at this distance viewed character's opacity will be at 1
 citadel_camera_fade_viewed_near_dist | clientdll,release | While spectating or watching a replay, at this distance viewed character's opacity will be at citadel_camera_fade_near_opacity
 citadel_camera_fade_viewed_near_opacity | clientdll,release | While spectating or watching a replay, the opacity of viewed character when they are at citadel_camera_fade_near_dist
-citadel_camera_force_tunnel_alpha | developmentonly,clientdll,cheat | 
 citadel_camera_fov | developmentonly,gamedll,clientdll,replicated | The field of view angle of the camera.
 citadel_camera_free_roam | developmentonly,gamedll,clientdll,replicated | Set to 1 to disconnect the camera from the player.  Set to 2 to allow moving the camera around with WASD
 citadel_camera_hard_trace_radius | developmentonly,gamedll,clientdll,replicated | The radius of the cylinder to trace for hard camera occlusion.
@@ -625,6 +624,7 @@ citadel_chat_fade_time | developmentonly,clientdll,defensive |
 citadel_chat_fade_time_extension | developmentonly,clientdll,defensive | 
 citadel_chat_typing_indicator_fade_time | developmentonly,clientdll,defensive | 
 citadel_check_walk_on_skyclip | gamedll,clientdll,replicated,cheat | 
+citadel_christmas_broker_enabled | gamedll,clientdll,replicated,cheat | Is the Christmas broker enabled?
 citadel_cinematic_intro_duration_npc | gamedll,cheat | How long is the cinematic intro applied to npcs (shrine/patron)
 citadel_cinematic_intro_duration_player | gamedll,cheat | How long is the cinematic intro applied to the player
 citadel_cinematic_intro_enabled | gamedll,cheat | -1 = force disabled, 0 = default, 1 = force enabled
@@ -665,11 +665,6 @@ citadel_core_regen_pause_on_damage | developmentonly,gamedll,defensive |
 citadel_corner_boost_strength | developmentonly,gamedll,clientdll,replicated,defensive | 0.0: turn off corner boosts. 1.0: raw corner boost.
 citadel_corrupted_item_bonus_variance_better | gamedll,clientdll,replicated,cheat | Max percent a corrupted item's stat bonuses can roll above their authored values each match.
 citadel_corrupted_item_bonus_variance_worse | gamedll,clientdll,replicated,cheat | Max percent a corrupted item's stat bonuses can roll below their authored values each match.
-citadel_corrupted_item_shop_enabled | gamedll,clientdll,replicated,cheat | 
-citadel_corrupted_item_shop_num_items | gamedll,clientdll,replicated,cheat | 
-citadel_corrupted_item_shop_restock_interval | gamedll,clientdll,replicated,cheat | Seconds between each additional corrupted item allowance after the shop opens. 0 disables restocking.
-citadel_corrupted_item_shop_spawn_time_base | gamedll,clientdll,replicated,cheat | 
-citadel_corrupted_item_shop_spawn_time_variance | gamedll,clientdll,replicated,cheat | Each corrupted shop opening and restock lands a random number of seconds within +/- this of its scheduled time.
 citadel_corrupted_items_force_variance | gamedll,clientdll,replicated,cheat | Apply the per-match corrupted item bonus and penalty variance in the sandbox and hideout too, where it is normally disabled.
 citadel_corrupted_penalty_seed | gamedll,clientdll,replicated,cheat | Seed used to roll the corrupted item penalties at match start.  0 rolls a random seed.
 citadel_corrupted_penalty_variance | gamedll,clientdll,replicated,cheat | Percent each corrupted penalty magnitude can roll above or below its authored value each match. Results round away from zero to whole numbers.
@@ -978,10 +973,9 @@ citadel_hide_modifier_bars_on_left_hud | developmentonly,clientdll |
 citadel_hide_replay_hud | clientdll,release | 
 citadel_hide_tutorial_after_brawl_wins | developmentonly,clientdll | 
 citadel_hide_tutorial_after_normal_games | developmentonly,clientdll | 
-citadel_hideout_ball_combat | developmentonly,gamedll,defensive | WIP Allow ball to transfer melee attacks.
+citadel_hideout_ball_combat | developmentonly,gamedll | WIP Allow ball to transfer melee attacks.
 citadel_hideout_ball_debug | gamedll,cheat | Show custom collision, ball kick impulses etc.
-citadel_hideout_ball_show_juggle_count | developmentonly,gamedll,defensive | WIP Show juggle count on ball.
-citadel_hideout_ball_show_juggle_fx | developmentonly,gamedll,defensive | WIP Show fx when hitting apex/landing on floor.
+citadel_hideout_ball_juggle_minigame | developmentonly,gamedll | Juggle minigame: counts, popups, telegraph spin, shatter and VO.
 citadel_hideout_button_interact_distance | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_hideout_camera_level_enter | developmentonly,gamedll,clientdll,replicated | The  dolly step we enter when rolling the mouse wheel.
 citadel_hideout_camera_level_max | developmentonly,gamedll,clientdll,replicated | Number of individual dolly steps the mouse wheel zoom has while in the hideout.
@@ -1045,6 +1039,7 @@ citadel_idol_duration_until_decay | gamedll,clientdll,replicated,cheat |
 citadel_idol_orbs_to_spawn | gamedll,cheat | 
 citadel_idol_think_bias_interval | gamedll,cheat | 
 citadel_in_world_item_panel_dpi | developmentonly,clientdll,defensive | In-world texture resolution scale
+citadel_in_world_item_panel_window_scale | developmentonly,clientdll,defensive | In-world item panel layout and texture scale
 citadel_inactive_time_grace_period | developmentonly,gamedll,defensive | How long a player needs to be inactive (i.e. not taking any meaningful actions) before we start putting that time towards their stored inactive time.
 citadel_initial_wall_jump_stamina_cost | developmentonly,gamedll,clientdll,replicated,defensive | How much stamina is required, and costs, to perform your first wall jump.
 citadel_instant_ping_cancel_time | developmentonly,clientdll | Holding the instant ping key longer than this cancels the ping.
@@ -1451,7 +1446,7 @@ citadel_priority_token_fake_progress | developmentonly,clientdll | Override the 
 citadel_private_lobby_allow_no_players | developmentonly,clientdll | Allow for a private lobby to not have players to help test with spectating
 citadel_private_lobby_bot_difficulty | clientdll,release | 
 citadel_private_lobby_cheats_enabled | clientdll,release | 
-citadel_private_lobby_corrupted_item_shop_spawn_minutes | clientdll,release | 
+citadel_private_lobby_christmas_broker_enabled | clientdll,release | 
 citadel_private_lobby_duplicate_heroes_enabled | clientdll,release | 
 citadel_private_lobby_is_publicly_visible | clientdll,release | 
 citadel_private_lobby_randomize_lanes | clientdll,release | 
@@ -1524,6 +1519,7 @@ citadel_sat_volume_desat_color | developmentonly,gamedll,clientdll,replicated |
 citadel_sat_volume_outline_color | developmentonly,gamedll,clientdll,replicated | 
 citadel_sat_volume_sat_color | developmentonly,gamedll,clientdll,replicated | 
 citadel_scenepanel_use_intermediate_texture | developmentonly,clientdll | 
+citadel_seasonal_snow | gamedll,clientdll,replicated,release | If enabled, seasonal snow covers the map and falls. See also r_citadel_snow
 citadel_seasonal_thanksgiving | gamedll,clientdll,replicated,release | If enabled, the Thanksgiving parade floats spawn when the match starts
 citadel_seasonal_thanksgiving_float_box_respawn_time | developmentonly,gamedll,replicated | Seconds after a parade float's box is broken before a new one appears on the float. Negative never respawns it.
 citadel_seasonal_thanksgiving_float_first_box_match_time | developmentonly,gamedll,replicated | Seconds of match time before a parade float gets its first box. Until then it has none, and rides at its raised height. 0 gives it one as soon as it spawns.
@@ -1591,7 +1587,6 @@ citadel_show_falloff_in_world | developmentonly,clientdll |
 citadel_show_global_leaderboard | clientdll,release | Show Global Leaderboards
 citadel_show_hidden_public_builds | developmentonly,clientdll | 
 citadel_show_localization_errors | developmentonly,clientdll | 
-citadel_show_minimap_reveal_indicators | developmentonly,clientdll | 
 citadel_show_modifier_history | developmentonly,clientdll | Turns on/off debug display of modifiers
 citadel_show_movespeed_on_hud | clientdll,cheat | Turns on/off Movespeed indicator on the HUD
 citadel_show_movespeed_units | clientdll,cheat | 0 : nothing, 1 : meters, 2 : HammerUnits
@@ -1613,6 +1608,7 @@ citadel_slide_debug | developmentonly,gamedll,clientdll,replicated |
 citadel_slide_delay | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_slide_one_button_falling_max_lookahead_distance | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_slow_air_drag_penalty_scale | gamedll,clientdll,replicated,cheat | Fraction of an active movement slow that is also applied as additional air drag
+citadel_snow_footstep_material_enable | gamedll,clientdll,replicated,cheat | Override material string/surface property when seasonal snow is on for footsteps on open-sky ground.
 citadel_snowball_level_override | gamedll,cheat,release,client_can_execute | Change the snowball level
 citadel_solo_bot_match | gamedll,clientdll,replicated,release | 
 citadel_soul_bag_extra_spawn_min_value_multiplier | developmentonly,gamedll,defensive | 
@@ -1926,6 +1922,9 @@ citadel_weapon_normalize_recoil_with_firerate | gamedll,clientdll,replicated,che
 citadel_weapon_spread_debug | developmentonly,clientdll,defensive | 
 citadel_wheel_bind_hold_time | clientdll,release | How long a single mouse wheel tick counts as holding down the key for binds that requires a held key
 citadel_world_bullet_impacts_for_npcs | developmentonly,gamedll,clientdll,replicated,defensive | Turns on bullet impacts and decals on world from troopers and neutrals shooting
+citadel_xmas_2026_debug_heroes | developmentonly,clientdll | TEMP: Spews how the xmas 2026 page guesses the hero behind each event_progress from match history.
+citadel_xmas_2026_progress_seen | clientdll,release | The xmas 2026 event_progress last revealed on the xmas 2026 page
+citadel_xmas_2026_progress_toasted | clientdll,release | The xmas 2026 event_progress last shown in the hideout progress toast
 citadel_zipline_allow_direction_choice | developmentonly,gamedll,clientdll,replicated,defensive | 0: Chose direction based solely on camera angle. 1: Chose direction at the moment of attachment, using the player's movement direction.
 citadel_zipline_animgraph_cuvature_max | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_zipline_attachment_debug | developmentonly,gamedll,clientdll,replicated,defensive | 
@@ -1955,6 +1954,7 @@ citadel_zipline_ping_targeting_angle | developmentonly,gamedll,clientdll,replica
 citadel_zipline_render_mode | developmentonly,clientdll | 0=Model, 1=Particle, 2=Model+Particle
 citadel_zipline_show_enemy_boosting | gamedll,clientdll,replicated,cheat | 0 = no, 1 = yes, 2 = preview effect
 citadel_zipline_show_lane_colors_for_spectators | developmentonly,clientdll | 
+citadel_zipline_start_spacing | developmentonly,gamedll,clientdll,replicated,defensive | Separation distance between teammates that are warped to the same zipline (ex: round start).
 citadel_zipline_targeting_dot | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_zipline_velocity_debug | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_zoomed_in_minimap | developmentonly,clientdll | Test zoomed in minimap
@@ -2494,6 +2494,8 @@ func_mover_get_speed_override | developmentonly,gamedll,defensive |
 func_mover_imgui_log_count | developmentonly,gamedll,defensive | 
 func_mover_run_parallel | developmentonly,gamedll,defensive | 
 func_rotator_debug | developmentonly,gamedll,defensive | 
+func_rotator_imgui_graph_seconds | developmentonly,gamedll,defensive | 
+func_rotator_imgui_log_count | developmentonly,gamedll,defensive | 
 func_rotator_run_parallel | developmentonly,gamedll,defensive | 
 fx_drawmetalspark | developmentonly,clientdll | Draw metal spark effects.
 g_debug_angularsensor | gamedll,cheat | 
@@ -2755,6 +2757,7 @@ lb_enable_lights | developmentonly,cheat,menubar_item | SceneSystem/LightBinner/
 lb_enable_shadow_casting | developmentonly,defensive | Allow stationary/dynamic lights to cast shadows.
 lb_enable_stationary_lights | developmentonly,cheat | Allows rendering stationary/mixed lights
 lb_enable_sunlight | developmentonly,cheat,menubar_item | SceneSystem/LightBinner/Enable Sunlight
+lb_envmap_baked_texture_array | developmentonly | Bind the baked environment map array. Turn off for games whose shaders don't use it.
 lb_low_quality_shader_fade_region_rescale | developmentonly | For envmaps in low quality shader mode, how much of the fade region to scale the envmap box by.
 lb_max_visible_barn_lights_override | developmentonly,cheat | Override maximum visible barn lights
 lb_max_visible_envmaps_override | developmentonly,cheat | Override maximum visible envmaps
@@ -3390,7 +3393,7 @@ party_fake_invite_in_mm | developmentonly,clientdll | When set, this will make a
 party_invite_show_popup | developmentonly,clientdll,defensive | When enabled, a popup will be shown indicating that you have received an invite
 password | dontrecord,server_cannot_query | Current server access password
 path_closest_point_debug | developmentonly,gamedll,clientdll,replicated | 
-path_mover_enable_high_resolution_debug_rendering | developmentonly,gamedll,defensive | 
+path_enable_high_resolution_debug_rendering | developmentonly,gamedll,defensive | 
 path_mover_entity_spawner_debug | developmentonly,gamedll,defensive | 
 path_node_evaluation_debug | developmentonly,gamedll,clientdll,replicated | 
 pawn_mimic_all | developmentonly,gamedll,clientdll,replicated | 
@@ -3508,7 +3511,6 @@ r_aoproxy_default_light_position_2 | developmentonly,defensive |
 r_aoproxy_default_light_position_3 | developmentonly,defensive | 
 r_aoproxy_min_dist | developmentonly,defensive | 
 r_aoproxy_min_dist_box | developmentonly,defensive | 
-r_arealights | developmentonly,clientdll,defensive | 
 r_aspectratio | developmentonly,defensive | 
 r_async_shader_compile_notify_frequency | developmentonly | 
 r_bloom_tent_filter_radius | developmentonly,clientdll,cheat | bloom mip up-sample filtering radius (using 3x3 tent filter, radius in mip level texels), 0.0 radius => box (2x2) filter with (fixed) 1.0 radius
@@ -3584,9 +3586,11 @@ r_citadel_selection_outline2_alpha | clientdll,cheat | Selection Outline Alpha
 r_citadel_selection_outline2_fade_pow | clientdll,cheat | Selection Outline Fade Pow
 r_citadel_selection_outline2_offset | clientdll,cheat | Selection Outline Offset: -1 for interior, 0 for centered, 1 for exterior.
 r_citadel_selection_outline2_width | clientdll,cheat | Selection Outline Width
+r_citadel_shader_quality | developmentonly,clientdll,defensive | Shader quality: 0 = low, 1 = medium, 2 = high (area lights, cubemaps on rough surfaces)
 r_citadel_shadow_caching | developmentonly,clientdll,defensive | 
 r_citadel_shadow_quality | developmentonly,clientdll,defensive | Shadow Quality
 r_citadel_shadowdb | developmentonly,clientdll,defensive | 
+r_citadel_snow | developmentonly,clientdll,cheat | Seasonal snow ( WIP ). -1: as the server says ( citadel_seasonal_snow ), 0: force off, 1: force on
 r_citadel_ssao_quality | developmentonly,clientdll,defensive | 
 r_citadel_sun_shadow_slope_scale_depth_bias | developmentonly,clientdll,defensive | 
 r_citadel_upscaling | developmentonly,clientdll,defensive | 
@@ -4043,6 +4047,7 @@ sc_visualize_batches | developmentonly,defensive | color per batch
 sc_visualize_sceneobjects | developmentonly,menubar_item,defensive | SceneSystem/Visualize SceneObject Mode
 sc_visualize_sceneobjects_meshlets | developmentonly,menubar_item | SceneSystem/Visualize Base SceneObject Meshlets
 scene_clientflex | developmentonly,gamedll,clientdll,replicated,defensive | Do client side flex animation.
+scene_panel_passive_rotate_resume_delay | developmentonly,clientdll,defensive | 
 scene_panel_rotate_drag | developmentonly,clientdll,defensive | 
 scene_panel_rotate_frametime_multiplier | developmentonly,clientdll,defensive | 
 scene_panel_rotate_grab_scale | developmentonly,clientdll,defensive | 
@@ -4575,7 +4580,6 @@ sv_phys_sound_disable_impact_sounds_under_hard_threshold | gamedll,cheat | if tr
 sv_phys_stop_at_collision | gamedll,cheat | 
 sv_phys_visualize_awake | developmentonly,gamedll,defensive | 
 sv_play_stats_AbilityActivenessValue_enabled | gamedll,release | Enable / Disable Play Stat AbilityActivenessValue.
-sv_play_stats_CitadelHitMismatch_enabled | gamedll,release | Enable / Disable Play Stat CitadelHitMismatch.
 sv_play_stats_CitadelLaneMatchup_enabled | gamedll,release | Enable / Disable Play Stat CitadelLaneMatchup.
 sv_play_stats_CitadelLaneSwap_enabled | gamedll,release | Enable / Disable Play Stat CitadelLaneSwap.
 sv_play_stats_CitadelLaneTrooperOrbs_enabled | gamedll,release | Enable / Disable Play Stat CitadelLaneTrooperOrbs.

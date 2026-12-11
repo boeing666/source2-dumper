@@ -4,7 +4,7 @@ class CAI_CitadelNPCVData : public CAI_BaseNPCVData /*0x0*/  // sizeof 0xC50, al
 {
 public:
     char _pad_0000[0x2F8]; // offset 0x0
-    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 4 > > m_mapBoundAbilities; // offset 0x2F8, size 0x28, align 8
+    CUtlOrderedMap< EAbilitySlots_t, CSubclassName< 5 > > m_mapBoundAbilities; // offset 0x2F8, size 0x28, align 8
     bool m_bSpawnOnGround; // offset 0x320, size 0x1, align 1
     char _pad_0321[0x3]; // offset 0x321
     float32 m_flSightRangePlayers; // offset 0x324, size 0x4, align 4 | MPropertyStartGroup

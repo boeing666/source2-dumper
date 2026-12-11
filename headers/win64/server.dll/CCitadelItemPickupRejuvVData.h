@@ -4,7 +4,7 @@ class CCitadelItemPickupRejuvVData : public CCitadelItemPickupVData /*0x0*/  // 
 {
 public:
     char _pad_0000[0x120]; // offset 0x0
-    CSubclassName< 4 > m_AbilityProjectile; // offset 0x120, size 0x10, align 8
+    CSubclassName< 5 > m_AbilityProjectile; // offset 0x120, size 0x10, align 8
     float32 m_flMaxDistForHeal; // offset 0x130, size 0x4, align 4
     char _pad_0134[0x4]; // offset 0x134
     CEmbeddedSubclass< CCitadelModifier > m_RebirthModifier; // offset 0x138, size 0x10, align 8 | MPropertyStartGroup

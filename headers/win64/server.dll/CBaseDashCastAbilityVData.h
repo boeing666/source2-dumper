@@ -4,7 +4,7 @@ class CBaseDashCastAbilityVData : public CitadelAbilityVData /*0x0*/  // sizeof 
 {
 public:
     char _pad_0000[0x1080]; // offset 0x0
-    CSubclassName< 4 > m_AbilityToTrigger; // offset 0x1080, size 0x10, align 8
+    CSubclassName< 5 > m_AbilityToTrigger; // offset 0x1080, size 0x10, align 8
     float32 m_flDashCastTriggerRadius; // offset 0x1090, size 0x4, align 4 | MPropertyDescription
     float32 m_flDashSpeed; // offset 0x1094, size 0x4, align 4 | MPropertyDescription
     bool m_bSnapToZeroSpeedOnEnd; // offset 0x1098, size 0x1, align 1 | MPropertyDescription

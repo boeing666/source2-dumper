@@ -15,5 +15,6 @@ public:
     float32 m_flTrackingSpeed; // offset 0xC98, size 0x4, align 4
     float32 m_flDeployTime; // offset 0xC9C, size 0x4, align 4
     float32 m_flAttackDelay; // offset 0xCA0, size 0x4, align 4
-    char _pad_0CA4[0x4C]; // offset 0xCA4
+    CHandle< CCitadelBaseAbility > m_hDeployingAbility; // offset 0xCA4, size 0x4, align 4
+    char _pad_0CA8[0x48]; // offset 0xCA8
 };

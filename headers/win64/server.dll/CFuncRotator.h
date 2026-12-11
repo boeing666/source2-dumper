@@ -1,6 +1,6 @@
 #pragma once
 
-class CFuncRotator : public CBaseModelEntity /*0x0*/  // sizeof 0xA00, align 0x10 [vtable] (server)
+class CFuncRotator : public CBaseModelEntity /*0x0*/  // sizeof 0xA40, align 0x10 [vtable] (server)
 {
 public:
     char _pad_0000[0x878]; // offset 0x0
@@ -21,15 +21,16 @@ public:
     CEntityIOOutput m_OnOscillateEndArrive; // offset 0x910, size 0x18, align 255
     CEntityIOOutput m_OnOscillateEndDepart; // offset 0x928, size 0x18, align 255
     GameTick_t m_nTickRotateRan; // offset 0x940, size 0x4, align 255
-    bool m_bStartedRotating; // offset 0x944, size 0x1, align 1
-    char _pad_0945[0x3]; // offset 0x945
-    FuncRotatorRotationSummary_t m_rotationSummary; // offset 0x948, size 0x8, align 4
-    float32 m_flTimeToReachMaxSpeed; // offset 0x950, size 0x4, align 4
-    float32 m_flTimeToReachZeroSpeed; // offset 0x954, size 0x4, align 4
-    GameTime_t m_flTimeRotationStart; // offset 0x958, size 0x4, align 255
-    GameTime_t m_flTimeRotationStop; // offset 0x95C, size 0x4, align 255
-    float32 m_flStartSpeed; // offset 0x960, size 0x4, align 4
-    char _pad_0964[0xC]; // offset 0x964
+    GameTick_t m_nTickDependenciesResolved; // offset 0x944, size 0x4, align 255
+    bool m_bStartedRotating; // offset 0x948, size 0x1, align 1
+    char _pad_0949[0x3]; // offset 0x949
+    FuncRotatorRotationSummary_t m_rotationSummary; // offset 0x94C, size 0x8, align 4
+    float32 m_flTimeToReachMaxSpeed; // offset 0x954, size 0x4, align 4
+    float32 m_flTimeToReachZeroSpeed; // offset 0x958, size 0x4, align 4
+    GameTime_t m_flTimeRotationStart; // offset 0x95C, size 0x4, align 255
+    GameTime_t m_flTimeRotationStop; // offset 0x960, size 0x4, align 255
+    float32 m_flStartSpeed; // offset 0x964, size 0x4, align 4
+    char _pad_0968[0x8]; // offset 0x968
     Quaternion m_qLocalOrientation; // offset 0x970, size 0x10, align 16
     QAngle m_angLastWrittenLocal; // offset 0x980, size 0xC, align 4
     char _pad_098C[0x4]; // offset 0x98C
@@ -48,6 +49,9 @@ public:
     float32 m_flCurrentAngle; // offset 0x9E4, size 0x4, align 4
     CFuncRotator::RotationAxis_t m_eRotationAxis; // offset 0x9E8, size 0x4, align 4
     float32 m_flSpeedDriftFromOverRotate; // offset 0x9EC, size 0x4, align 4
-    bool m_bQueueStop; // offset 0x9F0, size 0x1, align 1
-    char _pad_09F1[0xF]; // offset 0x9F1
+    char _pad_09F0[0x4]; // offset 0x9F0
+    bool m_bQueueStop; // offset 0x9F4, size 0x1, align 1
+    bool m_bIsImGuiLogging; // offset 0x9F5, size 0x1, align 1
+    bool m_bIsImGuiEntTextLogging; // offset 0x9F6, size 0x1, align 1
+    char _pad_09F7[0x49]; // offset 0x9F7
 };
