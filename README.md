@@ -1,5 +1,5 @@
 Source2 schema dump — deadlock
 
-PatchVersion: 6909
-Build: 27303976
+PatchVersion: 6913
+Build: 27334807
 One .h per class, grouped by platform/module (+ convars.txt / concommands.txt). Diff commits to see schema changes.
