@@ -2734,6 +2734,7 @@ dota_suggest_learn_spew_items | developmentonly,gamedll,defensive |
 dota_suggest_learn_spew_lanes | developmentonly,gamedll,defensive | 
 dota_suggest_learn_spew_pregame_items | developmentonly,gamedll,defensive | 
 dota_suggest_learn_spew_rank_prediction | developmentonly,gamedll,defensive | 
+dota_suggest_learn_spew_talents | developmentonly,gamedll,defensive | 
 dota_suggest_learn_spew_win_probability | developmentonly,gamedll,defensive | 
 dota_suggest_learn_toobusy_backoff_s | developmentonly,gamedll,defensive | 
 dota_suggest_learn_wards_disable | developmentonly,gamedll | 

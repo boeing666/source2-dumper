@@ -1,6 +1,6 @@
 #pragma once
 
-struct DataTeamPlayer_t  // sizeof 0x1380, align 0xFF [vtable] (server)
+struct DataTeamPlayer_t  // sizeof 0x13C0, align 0xFF [vtable] (server)
 {
     char _pad_0000[0x30]; // offset 0x0
     int32 m_iReliableGold; // offset 0x30, size 0x4, align 4
@@ -66,44 +66,46 @@ struct DataTeamPlayer_t  // sizeof 0x1380, align 0xFF [vtable] (server)
     int32[24] m_nKillsPerOpposingTeamMember; // offset 0x218, size 0x60, align 4
     AbilityID_t[5] m_iSuggestedAbilities; // offset 0x278, size 0x14, align 4
     float32[5] m_fSuggestedAbilityWeights; // offset 0x28C, size 0x14, align 4
-    AbilityID_t[15] m_iSuggestedPregameItems; // offset 0x2A0, size 0x3C, align 4
-    AbilityID_t[50] m_iSuggestedItemSequence; // offset 0x2DC, size 0xC8, align 4
-    AbilityID_t[150] m_iSuggestedItemSequenceVariants; // offset 0x3A4, size 0x258, align 4
-    WeightedAbilitySuggestion_t[250] m_iSuggestedItemOptions; // offset 0x5FC, size 0x7D0, align 4
-    WeightedAbilitySuggestion_t[30] m_iSuggestedGeneralItems; // offset 0xDCC, size 0xF0, align 4
-    WeightedAbilitySuggestion_t[5] m_iSuggestedNeutralTrinkets; // offset 0xEBC, size 0x28, align 4
-    WeightedAbilitySuggestion_t[5] m_iSuggestedNeutralEnhancements; // offset 0xEE4, size 0x28, align 4
-    HeroID_t[10] m_iSuggestedHeroes; // offset 0xF0C, size 0x28, align 4
-    float32[10] m_flSuggestedHeroesWeights; // offset 0xF34, size 0x28, align 4
-    int32 m_iWisdomShrinesTaken; // offset 0xF5C, size 0x4, align 4
-    float32[3] m_flDamageByTypeReceivedPreReduction; // offset 0xF60, size 0xC, align 4
-    float32[3] m_flDamageByTypeReceivedPostReduction; // offset 0xF6C, size 0xC, align 4
-    float32[3] m_flOutgoingDamageByTypePreReduction; // offset 0xF78, size 0xC, align 4
-    float32[3] m_flOutgoingDamageByTypePostReduction; // offset 0xF84, size 0xC, align 4
-    OverworldID_t m_uSelectedOverworldID; // offset 0xF90, size 0x1, align 255
-    OverworldTokenID_t[3] m_uSelectedOverworldTokenRewards; // offset 0xF91, size 0x3, align 1
-    OverworldTarotCardID_t[3] m_uOverworldFortune; // offset 0xF94, size 0x3, align 1
-    char _pad_0F97[0x1]; // offset 0xF97
-    int32 m_iCommandsIssued; // offset 0xF98, size 0x4, align 4
-    int32 m_iGoldSpentOnConsumables; // offset 0xF9C, size 0x4, align 4
-    int32 m_iGoldSpentOnItems; // offset 0xFA0, size 0x4, align 4
-    int32 m_iGoldSpentOnBuybacks; // offset 0xFA4, size 0x4, align 4
-    int32 m_iGoldLostToDeath; // offset 0xFA8, size 0x4, align 4
-    bool m_bIsNewPlayer; // offset 0xFAC, size 0x1, align 1
-    bool m_bIsGuidePlayer; // offset 0xFAD, size 0x1, align 1
-    char _pad_0FAE[0x2]; // offset 0xFAE
-    uint64 m_iPlayerSteamID; // offset 0xFB0, size 0x8, align 8
-    int32 m_iSmokesUsed; // offset 0xFB8, size 0x4, align 4
-    int32 m_iNeutralTokensFound; // offset 0xFBC, size 0x4, align 4
-    int32 m_iWatchersTaken; // offset 0xFC0, size 0x4, align 4
-    int32 m_iLotusesTaken; // offset 0xFC4, size 0x4, align 4
-    int32 m_iTormentorKills; // offset 0xFC8, size 0x4, align 4
-    int32 m_iCourierKills; // offset 0xFCC, size 0x4, align 4
-    int32 m_nAcquiredMadstone; // offset 0xFD0, size 0x4, align 4
-    int32 m_nCurrentMadstone; // offset 0xFD4, size 0x4, align 4
-    PlayerNeutralChoices_t m_NeutralChoices; // offset 0xFD8, size 0x158, align 255
-    CDOTACourierController m_CourierController; // offset 0x1130, size 0xC0, align 255
-    CQuickBuyController m_quickBuyController; // offset 0x11F0, size 0x188, align 255
-    AbilityID_t m_nSelectedBlessing; // offset 0x1378, size 0x4, align 255
-    char _pad_137C[0x4]; // offset 0x137C
+    AbilityID_t[8] m_iSuggestedTalents; // offset 0x2A0, size 0x20, align 4
+    float32[8] m_fSuggestedTalentWeights; // offset 0x2C0, size 0x20, align 4
+    AbilityID_t[15] m_iSuggestedPregameItems; // offset 0x2E0, size 0x3C, align 4
+    AbilityID_t[50] m_iSuggestedItemSequence; // offset 0x31C, size 0xC8, align 4
+    AbilityID_t[150] m_iSuggestedItemSequenceVariants; // offset 0x3E4, size 0x258, align 4
+    WeightedAbilitySuggestion_t[250] m_iSuggestedItemOptions; // offset 0x63C, size 0x7D0, align 4
+    WeightedAbilitySuggestion_t[30] m_iSuggestedGeneralItems; // offset 0xE0C, size 0xF0, align 4
+    WeightedAbilitySuggestion_t[5] m_iSuggestedNeutralTrinkets; // offset 0xEFC, size 0x28, align 4
+    WeightedAbilitySuggestion_t[5] m_iSuggestedNeutralEnhancements; // offset 0xF24, size 0x28, align 4
+    HeroID_t[10] m_iSuggestedHeroes; // offset 0xF4C, size 0x28, align 4
+    float32[10] m_flSuggestedHeroesWeights; // offset 0xF74, size 0x28, align 4
+    int32 m_iWisdomShrinesTaken; // offset 0xF9C, size 0x4, align 4
+    float32[3] m_flDamageByTypeReceivedPreReduction; // offset 0xFA0, size 0xC, align 4
+    float32[3] m_flDamageByTypeReceivedPostReduction; // offset 0xFAC, size 0xC, align 4
+    float32[3] m_flOutgoingDamageByTypePreReduction; // offset 0xFB8, size 0xC, align 4
+    float32[3] m_flOutgoingDamageByTypePostReduction; // offset 0xFC4, size 0xC, align 4
+    OverworldID_t m_uSelectedOverworldID; // offset 0xFD0, size 0x1, align 255
+    OverworldTokenID_t[3] m_uSelectedOverworldTokenRewards; // offset 0xFD1, size 0x3, align 1
+    OverworldTarotCardID_t[3] m_uOverworldFortune; // offset 0xFD4, size 0x3, align 1
+    char _pad_0FD7[0x1]; // offset 0xFD7
+    int32 m_iCommandsIssued; // offset 0xFD8, size 0x4, align 4
+    int32 m_iGoldSpentOnConsumables; // offset 0xFDC, size 0x4, align 4
+    int32 m_iGoldSpentOnItems; // offset 0xFE0, size 0x4, align 4
+    int32 m_iGoldSpentOnBuybacks; // offset 0xFE4, size 0x4, align 4
+    int32 m_iGoldLostToDeath; // offset 0xFE8, size 0x4, align 4
+    bool m_bIsNewPlayer; // offset 0xFEC, size 0x1, align 1
+    bool m_bIsGuidePlayer; // offset 0xFED, size 0x1, align 1
+    char _pad_0FEE[0x2]; // offset 0xFEE
+    uint64 m_iPlayerSteamID; // offset 0xFF0, size 0x8, align 8
+    int32 m_iSmokesUsed; // offset 0xFF8, size 0x4, align 4
+    int32 m_iNeutralTokensFound; // offset 0xFFC, size 0x4, align 4
+    int32 m_iWatchersTaken; // offset 0x1000, size 0x4, align 4
+    int32 m_iLotusesTaken; // offset 0x1004, size 0x4, align 4
+    int32 m_iTormentorKills; // offset 0x1008, size 0x4, align 4
+    int32 m_iCourierKills; // offset 0x100C, size 0x4, align 4
+    int32 m_nAcquiredMadstone; // offset 0x1010, size 0x4, align 4
+    int32 m_nCurrentMadstone; // offset 0x1014, size 0x4, align 4
+    PlayerNeutralChoices_t m_NeutralChoices; // offset 0x1018, size 0x158, align 255
+    CDOTACourierController m_CourierController; // offset 0x1170, size 0xC0, align 255
+    CQuickBuyController m_quickBuyController; // offset 0x1230, size 0x188, align 255
+    AbilityID_t m_nSelectedBlessing; // offset 0x13B8, size 0x4, align 255
+    char _pad_13BC[0x4]; // offset 0x13BC
 };

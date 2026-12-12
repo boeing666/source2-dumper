@@ -112,13 +112,13 @@ public:
     int32 m_nPendingOptionalObjectiveVIPIndex; // offset 0x1AD8, size 0x4, align 4
     int32 m_nNextEventNPCGoldReward; // offset 0x1ADC, size 0x4, align 4
     int32 m_nSouvenirDealerVisits; // offset 0x1AE0, size 0x4, align 4
-    char _pad_1AE4[0x20]; // offset 0x1AE4
-    bool m_bBossIntroActive; // offset 0x1B04, size 0x1, align 1
-    bool m_bBossCinematicIsIntro; // offset 0x1B05, size 0x1, align 1
-    bool m_bRoomEntranceDoorOpenForCinematic; // offset 0x1B06, size 0x1, align 1
-    char _pad_1B07[0x1]; // offset 0x1B07
-    GameTime_t m_flBossIntroEndTime; // offset 0x1B08, size 0x4, align 255
-    char _pad_1B0C[0x34]; // offset 0x1B0C
+    char _pad_1AE4[0x24]; // offset 0x1AE4
+    bool m_bBossIntroActive; // offset 0x1B08, size 0x1, align 1
+    bool m_bBossCinematicIsIntro; // offset 0x1B09, size 0x1, align 1
+    bool m_bRoomEntranceDoorOpenForCinematic; // offset 0x1B0A, size 0x1, align 1
+    char _pad_1B0B[0x1]; // offset 0x1B0B
+    GameTime_t m_flBossIntroEndTime; // offset 0x1B0C, size 0x4, align 255
+    char _pad_1B10[0x30]; // offset 0x1B10
     float32 m_flPreviousAirlockZapTimer; // offset 0x1B40, size 0x4, align 4
     bool m_bPreviousAirlockSealed; // offset 0x1B44, size 0x1, align 1
     char _pad_1B45[0x3]; // offset 0x1B45
