@@ -477,6 +477,7 @@ dota_dark_carnival_give_arcana_card | developmentonly,gamedll,client_can_execute
 dota_dark_carnival_go_to_hidden_round | developmentonly,gamedll,client_can_execute | 
 dota_dark_carnival_make_elite | developmentonly,gamedll,client_can_execute | Turns the enemy under the mouse cursor into an elite. <elite type: index or name, e.g. 4 or freezing; omit for random>
 dota_dark_carnival_open_event_npc | developmentonly,gamedll,client_can_execute | Spawns an event NPC next to your hero and opens its options UI. <npc name, e.g. door_prize or rubick>
+dota_dark_carnival_open_instant_augment_smith | developmentonly,gamedll,client_can_execute | Spawns the Augment Smith next to your hero. Filling an item returns it immediately with every empty socket augmented.
 dota_dark_carnival_player_warning | developmentonly,gamedll,client_can_execute | Show a player warning for the calling player. <loc token>, or no args to clear.
 dota_dark_carnival_refresh_hero_unlocks | gamedll,hidden,client_can_execute | 
 dota_dark_carnival_show_auto_revive_notice | developmentonly,clientdll | Shows the auto revive notice. <gold charged, default 1000>. Pass 0 to hide.
