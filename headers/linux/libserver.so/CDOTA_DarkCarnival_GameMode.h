@@ -85,11 +85,12 @@ public:
     bool m_bAdvanceGameState; // offset 0x19A1, size 0x1, align 1
     char _pad_19A2[0x2]; // offset 0x19A2
     GameTime_t m_flGameStateStartTime; // offset 0x19A4, size 0x4, align 255
-    float32 m_flAirlockButtonTimerProgress; // offset 0x19A8, size 0x4, align 4
-    GameTime_t m_flAirlockButtonTimerLastUpdateTime; // offset 0x19AC, size 0x4, align 255
-    bool m_bEventRoundSetupForced; // offset 0x19B0, size 0x1, align 1
-    bool m_bBossAggroPending; // offset 0x19B1, size 0x1, align 1
-    char _pad_19B2[0x6]; // offset 0x19B2
+    GameTime_t m_flWaitingForPlayerStartTime; // offset 0x19A8, size 0x4, align 255
+    float32 m_flAirlockButtonTimerProgress; // offset 0x19AC, size 0x4, align 4
+    GameTime_t m_flAirlockButtonTimerLastUpdateTime; // offset 0x19B0, size 0x4, align 255
+    bool m_bEventRoundSetupForced; // offset 0x19B4, size 0x1, align 1
+    bool m_bBossAggroPending; // offset 0x19B5, size 0x1, align 1
+    char _pad_19B6[0x2]; // offset 0x19B6
     CUtlOrderedMap< int32, DarkCarnivalEncounterID_t > m_mapSelectedEncounterIDs; // offset 0x19B8, size 0x28, align 8
     CUtlOrderedMap< int32, DarkCarnivalMapID_t > m_mapRoundMapIDs; // offset 0x19E0, size 0x28, align 8
     char _pad_1A08[0x4]; // offset 0x1A08
@@ -136,15 +137,15 @@ public:
     CHandle< CDOTA_Unit_CustomGameAnnouncerCogliacci > m_hAnnouncer; // offset 0x1BA4, size 0x4, align 4
     GameTime_t m_flAnnouncerHeroPickStartTime; // offset 0x1BA8, size 0x4, align 255
     int32 m_nAnnouncerEnemyAppearsRound; // offset 0x1BAC, size 0x4, align 4
-    uint32 m_nAnnouncerReadyLinesSpoken; // offset 0x1BB0, size 0x4, align 4
-    bool m_bAnnouncerSpokePickScreenWaiting; // offset 0x1BB4, size 0x1, align 1
-    bool m_bAnnouncerSaferoomLinePending; // offset 0x1BB5, size 0x1, align 1
-    char _pad_1BB6[0x2]; // offset 0x1BB6
-    GameTime_t m_flHeroConversationEndTime; // offset 0x1BB8, size 0x4, align 255
-    bool m_bHeroConversationPending; // offset 0x1BBC, size 0x1, align 1
-    bool m_bAnnouncerRoundEndLineClaimed; // offset 0x1BBD, size 0x1, align 1
-    bool m_bSpeakingHeroGameEvent; // offset 0x1BBE, size 0x1, align 1
-    char _pad_1BBF[0x29]; // offset 0x1BBF
+    bool m_bAnnouncerSpokeWaitingLine; // offset 0x1BB0, size 0x1, align 1
+    bool m_bAnnouncerSpokePickScreenWaiting; // offset 0x1BB1, size 0x1, align 1
+    bool m_bAnnouncerSaferoomLinePending; // offset 0x1BB2, size 0x1, align 1
+    char _pad_1BB3[0x1]; // offset 0x1BB3
+    GameTime_t m_flHeroConversationEndTime; // offset 0x1BB4, size 0x4, align 255
+    bool m_bHeroConversationPending; // offset 0x1BB8, size 0x1, align 1
+    bool m_bAnnouncerRoundEndLineClaimed; // offset 0x1BB9, size 0x1, align 1
+    bool m_bSpeakingHeroGameEvent; // offset 0x1BBA, size 0x1, align 1
+    char _pad_1BBB[0x2D]; // offset 0x1BBB
     int32 m_nEventID_OnHeroFinishSpawn; // offset 0x1BE8, size 0x4, align 4
     int32 m_nEventID_EntityKilled; // offset 0x1BEC, size 0x4, align 4
     int32 m_nEventID_EntityHurt; // offset 0x1BF0, size 0x4, align 4

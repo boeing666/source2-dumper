@@ -19,18 +19,18 @@ public:
     float32 m_flIntellectGain; // offset 0x1DD4, size 0x4, align 4
     float32 m_flLastExtraHealth; // offset 0x1DD8, size 0x4, align 4
     float32 m_flLastMaxHealth; // offset 0x1DDC, size 0x4, align 4
-    float32 m_flLastSuggestionTime; // offset 0x1DE0, size 0x4, align 4
-    bool m_bItemsAddedToLoadout; // offset 0x1DE4, size 0x1, align 1
-    bool m_bPregameItemsAddedToLoadout; // offset 0x1DE5, size 0x1, align 1
-    char _pad_1DE6[0x2]; // offset 0x1DE6
-    CHandle< CBaseEntity > m_hNewARDMHero; // offset 0x1DE8, size 0x4, align 4
-    GameTime_t m_fBuybackCooldown; // offset 0x1DEC, size 0x4, align 255
-    GameTime_t m_fBuybackGoldLimit; // offset 0x1DF0, size 0x4, align 255
-    int32 m_nLastHealedAmount; // offset 0x1DF4, size 0x4, align 4
-    float32 m_flLastHealedTime; // offset 0x1DF8, size 0x4, align 4
-    CHandle< CBaseEntity > m_hLastHealEntity; // offset 0x1DFC, size 0x4, align 4
-    VectorWS m_vRespawnPosition; // offset 0x1E00, size 0xC, align 4
-    char _pad_1E0C[0x4]; // offset 0x1E0C
+    float32 m_flMaxHealthBeforeExtraHealthPercentage; // offset 0x1DE0, size 0x4, align 4
+    float32 m_flLastSuggestionTime; // offset 0x1DE4, size 0x4, align 4
+    bool m_bItemsAddedToLoadout; // offset 0x1DE8, size 0x1, align 1
+    bool m_bPregameItemsAddedToLoadout; // offset 0x1DE9, size 0x1, align 1
+    char _pad_1DEA[0x2]; // offset 0x1DEA
+    CHandle< CBaseEntity > m_hNewARDMHero; // offset 0x1DEC, size 0x4, align 4
+    GameTime_t m_fBuybackCooldown; // offset 0x1DF0, size 0x4, align 255
+    GameTime_t m_fBuybackGoldLimit; // offset 0x1DF4, size 0x4, align 255
+    int32 m_nLastHealedAmount; // offset 0x1DF8, size 0x4, align 4
+    float32 m_flLastHealedTime; // offset 0x1DFC, size 0x4, align 4
+    CHandle< CBaseEntity > m_hLastHealEntity; // offset 0x1E00, size 0x4, align 4
+    VectorWS m_vRespawnPosition; // offset 0x1E04, size 0xC, align 4
     CUtlVector< CDOTA_BaseNPC_Hero::sHeroDamageInfo > m_HeroDamageInfoArray; // offset 0x1E10, size 0x18, align 8
     CUtlVector< CDOTA_BaseNPC_Hero::sHeroRecentModifierInfo > m_vecRecentModifiers; // offset 0x1E28, size 0x18, align 8
     GameTime_t m_fMostRecentDamageTime; // offset 0x1E40, size 0x4, align 255
