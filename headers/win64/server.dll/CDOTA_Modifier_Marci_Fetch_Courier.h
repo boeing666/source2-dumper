@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_Modifier_Marci_Fetch_Courier : public CDOTA_Buff /*0x0*/  // sizeof 0x1B88, align 0xFF [vtable] (server)
+class CDOTA_Modifier_Marci_Fetch_Courier : public CDOTA_Buff /*0x0*/  // sizeof 0x1B98, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0x1B18]; // offset 0x0
@@ -19,5 +19,7 @@ public:
     bool m_bReturning; // offset 0x1B49, size 0x1, align 1
     char _pad_1B4A[0x2]; // offset 0x1B4A
     VectorWS m_vDestination; // offset 0x1B4C, size 0xC, align 4
-    char _pad_1B58[0x30]; // offset 0x1B58
+    VectorWS m_vLastStart; // offset 0x1B58, size 0xC, align 4
+    float32 m_flStuckTime; // offset 0x1B64, size 0x4, align 4
+    char _pad_1B68[0x30]; // offset 0x1B68
 };
