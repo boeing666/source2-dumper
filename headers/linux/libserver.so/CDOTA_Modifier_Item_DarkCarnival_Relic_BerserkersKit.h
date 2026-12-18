@@ -5,5 +5,6 @@ class CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit : public CDOTA_Buff_S
 public:
     char _pad_0000[0x1B20]; // offset 0x0
     float32 rage_effect_pct; // offset 0x1B20, size 0x4, align 4
-    char _pad_1B24[0x4]; // offset 0x1B24
+    bool m_bCreatingKitAttack; // offset 0x1B24, size 0x1, align 1
+    char _pad_1B25[0x3]; // offset 0x1B25
 };

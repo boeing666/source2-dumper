@@ -5,5 +5,6 @@ class CDOTA_Ability_CrystalMaiden_Frostbite_DC : public C_DOTABaseAbility /*0x0*
 public:
     char _pad_0000[0x828]; // offset 0x0
     CHandle< C_BaseEntity > m_hProjectileTarget; // offset 0x828, size 0x4, align 4
-    char _pad_082C[0x4]; // offset 0x82C
+    bool m_bProjectileTargetIsEnemy; // offset 0x82C, size 0x1, align 1
+    char _pad_082D[0x3]; // offset 0x82D
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTA_Modifier_DarkCarnival_UnicycleRace_Drop : public CDOTA_Buff /*0x0*/  // sizeof 0x1B40, align 0xFF [vtable] (server)
+class CDOTA_Modifier_DarkCarnival_UnicycleRace_Drop : public CDOTA_Buff /*0x0*/  // sizeof 0x1B48, align 0xFF [vtable] (server)
 {
 public:
     char _pad_0000[0x1B18]; // offset 0x0
@@ -11,5 +11,6 @@ public:
     VectorWS m_vSinkStart; // offset 0x1B28, size 0xC, align 4
     GameTime_t m_SinkStartTime; // offset 0x1B34, size 0x4, align 255
     float32 m_flSinkDuration; // offset 0x1B38, size 0x4, align 4
-    char _pad_1B3C[0x4]; // offset 0x1B3C
+    bool m_bCollected; // offset 0x1B3C, size 0x1, align 1
+    char _pad_1B3D[0xB]; // offset 0x1B3D
 };

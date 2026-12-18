@@ -10,5 +10,6 @@ public:
     int32 m_nTempViewer; // offset 0x1B38, size 0x4, align 4
     int32 m_nModelScale; // offset 0x1B3C, size 0x4, align 4
     bool m_bRespawnCage; // offset 0x1B40, size 0x1, align 1
-    char _pad_1B41[0x7]; // offset 0x1B41
+    bool m_bContainsElite; // offset 0x1B41, size 0x1, align 1
+    char _pad_1B42[0x6]; // offset 0x1B42
 };

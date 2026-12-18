@@ -1,6 +1,6 @@
 #pragma once
 
-class CDOTADarkCarnivalGameModeDefinition  // sizeof 0x768, align 0x8 (client) {MGetKV3ClassDefaults MVDataRoot}
+class CDOTADarkCarnivalGameModeDefinition  // sizeof 0x770, align 0x8 (client) {MGetKV3ClassDefaults MVDataRoot}
 {
 public:
     DarkCarnivalGameModeID_t m_unGameModeID; // offset 0x0, size 0x4, align 255
@@ -198,5 +198,7 @@ public:
     int32 m_nRerollQuadraticCost; // offset 0x744, size 0x4, align 4 | MPropertyDescription
     int32 m_nShardPrice; // offset 0x748, size 0x4, align 4 | MPropertyDescription
     int32 m_nScepterPrice; // offset 0x74C, size 0x4, align 4 | MPropertyDescription
-    CUtlVector< CDOTADarkCarnivalRoundDefinition > m_vecRounds; // offset 0x750, size 0x18, align 8
+    int32 m_nHiddenRoundMinAscension; // offset 0x750, size 0x4, align 4 | MPropertyDescription
+    float32 m_flHiddenRoundChance; // offset 0x754, size 0x4, align 4 | MPropertyDescription
+    CUtlVector< CDOTADarkCarnivalRoundDefinition > m_vecRounds; // offset 0x758, size 0x18, align 8
 };
