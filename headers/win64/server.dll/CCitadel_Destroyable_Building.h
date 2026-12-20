@@ -1,6 +1,6 @@
 #pragma once
 
-class CCitadel_Destroyable_Building : public CCitadelAnimatingModelEntity /*0x0*/  // sizeof 0x10B0, align 0x10 [vtable] (server)
+class CCitadel_Destroyable_Building : public CCitadelAnimatingModelEntity /*0x0*/  // sizeof 0x10C0, align 0x10 [vtable] (server)
 {
 public:
     char _pad_0000[0xC50]; // offset 0x0
@@ -20,15 +20,15 @@ public:
     GameTime_t m_flDestroyedTime; // offset 0xD64, size 0x4, align 255 | MNotSaved
     GameTime_t m_flLastDamagedTime; // offset 0xD68, size 0x4, align 255 | MNotSaved
     QAngle m_angOriginal; // offset 0xD6C, size 0xC, align 4 | MNotSaved
-    char _pad_0D78[0x20]; // offset 0xD78
-    CUtlSymbolLarge m_backdoorProtectionTrigger; // offset 0xD98, size 0x8, align 8
-    char _pad_0DA0[0x8]; // offset 0xDA0
-    CUtlSymbolLarge m_strTrooperApproach; // offset 0xDA8, size 0x8, align 8
-    char _pad_0DB0[0x20]; // offset 0xDB0
-    CCitadelAbilityComponent m_CCitadelAbilityComponent; // offset 0xDD0, size 0x270, align 255
-    CUtlVectorEmbeddedNetworkVar< WeakPoint_t > m_vecWeakPoints; // offset 0x1040, size 0x68, align 8 | MNotSaved
-    bool m_bDestroyed; // offset 0x10A8, size 0x1, align 1 | MNotSaved
-    bool m_bActive; // offset 0x10A9, size 0x1, align 1 | MNotSaved
-    bool m_bFinal; // offset 0x10AA, size 0x1, align 1
-    char _pad_10AB[0x5]; // offset 0x10AB
+    char _pad_0D78[0x28]; // offset 0xD78
+    CUtlSymbolLarge m_backdoorProtectionTrigger; // offset 0xDA0, size 0x8, align 8
+    char _pad_0DA8[0x8]; // offset 0xDA8
+    CUtlSymbolLarge m_strTrooperApproach; // offset 0xDB0, size 0x8, align 8
+    char _pad_0DB8[0x20]; // offset 0xDB8
+    CCitadelAbilityComponent m_CCitadelAbilityComponent; // offset 0xDD8, size 0x270, align 255
+    CUtlVectorEmbeddedNetworkVar< WeakPoint_t > m_vecWeakPoints; // offset 0x1048, size 0x68, align 8 | MNotSaved
+    bool m_bDestroyed; // offset 0x10B0, size 0x1, align 1 | MNotSaved
+    bool m_bActive; // offset 0x10B1, size 0x1, align 1 | MNotSaved
+    bool m_bFinal; // offset 0x10B2, size 0x1, align 1
+    char _pad_10B3[0xD]; // offset 0x10B3
 };
