@@ -1,5 +1,5 @@
 Source2 schema dump — dota2
 
-PatchVersion: 7045
-Build: 27523821
+PatchVersion: 7046
+Build: 27585762
 One .h per class, grouped by platform/module (+ convars.txt / concommands.txt). Diff commits to see schema changes.
