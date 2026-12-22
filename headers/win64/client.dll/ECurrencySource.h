@@ -46,5 +46,9 @@ enum ECurrencySource : uint32_t  // sizeof 0x4
     EItemDraftRerollUsed = 40,
     EItemEnhacementUsed = 41,
     EStreetBrawlRoundReset = 42,
-    ECurrencySourceCount = 43,
+    EItemScroogesLedger = 43,
+    EItemCharityKettle = 44,
+    EItemSixGeeseALaying = 45,
+    EItemNaughtyList = 46,
+    ECurrencySourceCount = 47,
 };

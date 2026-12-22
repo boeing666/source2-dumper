@@ -2,6 +2,7 @@
 +camdistance | developmentonly,clientdll,defensive | 
 +cammousemove | developmentonly,clientdll,defensive | 
 +chatwheel | clientdll,release | Opens the comms wheel instantly while held
++citadel_interact | clientdll,release | Interact with the targeted interactable
 +citadel_menu_back | clientdll,release | 
 +citadel_swtich_player_cam | clientdll,release | Player Cam switching button pressed
 +in_ability_instant_ping | clientdll,release | Ping without radial
@@ -10,6 +11,7 @@
 -camdistance | developmentonly,clientdll,defensive | 
 -cammousemove | developmentonly,clientdll,defensive | 
 -chatwheel | clientdll,release | Sends the hovered comms wheel option
+-citadel_interact | clientdll,release | Release interact
 -citadel_swtich_player_cam | clientdll,release | Player Cam switching button released
 -in_ability_instant_ping | clientdll,release | Ping without radial
 -in_ability_ping | clientdll,release | Ping button released. Long hold opens comms wheel.
@@ -145,6 +147,9 @@ citadel_buttons_tweak | developmentonly,clientdll | Command to tweak level boons
 citadel_cancel_hero_draft | developmentonly,gamedll,defensive | Ends hero draft mode and goes straight to playing the game
 citadel_catapult_draw_preview_paths | developmentonly,clientdll | Debug draw every catapult's predicted launch path for x seconds (default 5)
 citadel_catapult_respawn_pickup_trails | gamedll,cheat,release | Re-lays the pickup trail on every catapult that has one, clearing the old pickups first
+citadel_christmas_broker_offer | gamedll,cheat,release | [tier] Roll a Christmas Broker offer for your hero and open the broker menu. Tier is 1-4, random stocked tier if omitted.
+citadel_christmas_broker_test_announce | gamedll,cheat,release | <1-4> Play one of the four Christmas Broker arrival announcements without changing his stock. 1 = he opens shop with Tier 1, 2-4 = new supply of Tier 2-4.
+citadel_christmas_broker_test_shopping | gamedll,cheat,release | Test shopping mode.
 citadel_clear_all_post_process_effects | developmentonly,clientdll,defensive | Clear all post process effects that are active, and spew their state
 citadel_clear_killstreak | developmentonly,gamedll,defensive | citadel_clear_killstreak [player_slot]
 citadel_combatlog_scan | developmentonly,clientdll,defensive | Scans for fights
@@ -211,11 +216,11 @@ citadel_hero_unlock_all | developmentonly,clientdll | Unlocks all heroes for thi
 citadel_hideout_accept_request | clientdll,release | Accept an incoming request in the hideout
 citadel_hideout_ball_explode | gamedll,cheat | Explode the nearest hideout ball as if you'd dropped a run of <juggles>, without shattering it. Usage: citadel_hideout_ball_explode <juggles> [nodamage]
 citadel_hideout_cancel_matchmaking | clientdll,release | Remove yourself or your party from the matchmaking queue
+citadel_hideout_inspect_model | developmentonly,clientdll | <vmdl> Shows the hideout Inspect Prop popup for a model.
 citadel_hideout_news | clientdll,release | Show hideout news
 citadel_hideout_reject_request | clientdll,release | Reject an incoming request in the hideout
 citadel_hideout_survey_option | clientdll,release | <option number> Submit a response to the current survey question
 citadel_hideout_survey_skip | clientdll,release | Skip the current survey question
-citadel_hideout_use | clientdll,release | Interact with a targeted hideout button
 citadel_hint_activate | developmentonly,clientdll | Forces a hint to be ready to show in the HUD
 citadel_increase_replay_speed | clientdll,release | Increase the Replay speed while watching a replay
 citadel_increment_killstreak | developmentonly,gamedll,defensive | citadel_increment_killstreak [player_slot] [first_blood]

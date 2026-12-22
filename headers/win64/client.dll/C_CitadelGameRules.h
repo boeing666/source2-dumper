@@ -1,6 +1,6 @@
 #pragma once
 
-class C_CitadelGameRules : public C_TeamplayRules /*0x0*/  // sizeof 0xA0F8, align 0xFF [vtable] (client)
+class C_CitadelGameRules : public C_TeamplayRules /*0x0*/  // sizeof 0xA100, align 0xFF [vtable] (client)
 {
 public:
     char _pad_0000[0x58]; // offset 0x0
@@ -38,60 +38,61 @@ public:
     char _pad_00C4[0x4]; // offset 0xC4
     C_NetworkUtlVectorBase< HeroID_t > m_vecBannedHeroes; // offset 0xC8, size 0x18, align 8
     uint32 m_nCorruptedPenaltySeed; // offset 0xE0, size 0x4, align 4
-    bool m_bChristmasBrokerDisabledByLobby; // offset 0xE4, size 0x1, align 1
-    char _pad_00E5[0x3]; // offset 0xE5
-    C_UtlVectorEmbeddedNetworkVar< TeamKothState_t > m_vecTeamKothStates; // offset 0xE8, size 0x108, align 8
-    int32 m_nKothScoringTeam; // offset 0x1F0, size 0x4, align 4
-    GameTime_t m_timeKothScoring; // offset 0x1F4, size 0x4, align 255
-    GameTime_t m_timeKothCashInStarted; // offset 0x1F8, size 0x4, align 255
-    GameTime_t m_timeKothGiveUp; // offset 0x1FC, size 0x4, align 255
-    int32 m_nAmberGold; // offset 0x200, size 0x4, align 4
-    int32 m_nSapphireGold; // offset 0x204, size 0x4, align 4
-    int32 m_nKothTrailingTeam; // offset 0x208, size 0x4, align 4
-    int32 m_nKothTrailingBonusGold; // offset 0x20C, size 0x4, align 4
-    VectorWS m_vKothCashInCurrentLocation; // offset 0x210, size 0xC, align 4
-    CHandle< C_BaseEntity > m_hCurrentHeroDrafterRebels; // offset 0x21C, size 0x4, align 4
-    CHandle< C_BaseEntity > m_hCurrentHeroDrafterCombine; // offset 0x220, size 0x4, align 4
-    bool m_bDontUploadStats; // offset 0x224, size 0x1, align 1
-    char _pad_0225[0x3]; // offset 0x225
-    int32 m_iMidbossKillCount; // offset 0x228, size 0x4, align 4
-    int32 m_iAmberRejuvCount; // offset 0x22C, size 0x4, align 4
-    int32 m_iSapphireRejuvCount; // offset 0x230, size 0x4, align 4
-    GameTime_t m_tAmberRejuvExpireTime; // offset 0x234, size 0x4, align 255
-    GameTime_t m_tSapphireRejuvExpireTime; // offset 0x238, size 0x4, align 255
-    float32 m_tNextMidBossSpawnTime; // offset 0x23C, size 0x4, align 4
-    C_NetworkUtlVectorBase< VectorWS > m_vecNeutralCampTimerOrigins; // offset 0x240, size 0x18, align 8
-    C_NetworkUtlVectorBase< float32 > m_vecNeutralCampNextSpawnTimes; // offset 0x258, size 0x18, align 8
-    C_NetworkUtlVectorBase< bool > m_vecNeutralCampTimerIsMidBoss; // offset 0x270, size 0x18, align 8
-    char _pad_0288[0x9D58]; // offset 0x288
-    bool m_bServerPaused; // offset 0x9FE0, size 0x1, align 1
-    char _pad_9FE1[0x3]; // offset 0x9FE1
-    int32 m_iPauseTeam; // offset 0x9FE4, size 0x4, align 4
-    int32 m_nMatchClockUpdateTick; // offset 0x9FE8, size 0x4, align 4
-    float32 m_flMatchClockAtLastUpdate; // offset 0x9FEC, size 0x4, align 4
-    float64 m_flPauseTime; // offset 0x9FF0, size 0x8, align 8
-    CPlayerSlot m_pausingPlayerId; // offset 0x9FF8, size 0x4, align 4
-    CPlayerSlot m_unpausingPlayerId; // offset 0x9FFC, size 0x4, align 4
-    float32 m_fPauseRawTime; // offset 0xA000, size 0x4, align 4
-    float32 m_fPauseCurTime; // offset 0xA004, size 0x4, align 4
-    float32 m_fUnpauseRawTime; // offset 0xA008, size 0x4, align 4
-    float32 m_fUnpauseCurTime; // offset 0xA00C, size 0x4, align 4
-    char _pad_A010[0x50]; // offset 0xA010
-    int32 m_nLastPreGameCount; // offset 0xA060, size 0x4, align 4
-    int32 m_eGGTeam; // offset 0xA064, size 0x4, align 4
-    GameTime_t m_flGGEndsAtTime; // offset 0xA068, size 0x4, align 255
-    bool m_bGGMarkAsNotScored; // offset 0xA06C, size 0x1, align 1
-    char _pad_A06D[0x3]; // offset 0xA06D
-    MatchID_t m_unMatchID; // offset 0xA070, size 0x8, align 255
-    uint32 m_ExperimentTokenHashCode; // offset 0xA078, size 0x4, align 4
-    int32 m_nPlayerDeathEventID; // offset 0xA07C, size 0x4, align 4
-    int32 m_nReplayChangedEvent; // offset 0xA080, size 0x4, align 4
-    int32 m_nGameOverEvent; // offset 0xA084, size 0x4, align 4
-    char _pad_A088[0x20]; // offset 0xA088
-    GameTime_t m_flHeroDiedTime; // offset 0xA0A8, size 0x4, align 255
-    char _pad_A0AC[0x4]; // offset 0xA0AC
-    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0xA0B0, size 0x8, align 8
-    char _pad_A0B8[0x8]; // offset 0xA0B8
-    CStreetBrawlController m_tStreetBrawl; // offset 0xA0C0, size 0x28, align 255
-    char _pad_A0E8[0x10]; // offset 0xA0E8
+    int32 m_nChristmasBrokerStockTier; // offset 0xE4, size 0x4, align 4
+    bool m_bChristmasBrokerDisabledByLobby; // offset 0xE8, size 0x1, align 1
+    char _pad_00E9[0x7]; // offset 0xE9
+    C_UtlVectorEmbeddedNetworkVar< TeamKothState_t > m_vecTeamKothStates; // offset 0xF0, size 0x108, align 8
+    int32 m_nKothScoringTeam; // offset 0x1F8, size 0x4, align 4
+    GameTime_t m_timeKothScoring; // offset 0x1FC, size 0x4, align 255
+    GameTime_t m_timeKothCashInStarted; // offset 0x200, size 0x4, align 255
+    GameTime_t m_timeKothGiveUp; // offset 0x204, size 0x4, align 255
+    int32 m_nAmberGold; // offset 0x208, size 0x4, align 4
+    int32 m_nSapphireGold; // offset 0x20C, size 0x4, align 4
+    int32 m_nKothTrailingTeam; // offset 0x210, size 0x4, align 4
+    int32 m_nKothTrailingBonusGold; // offset 0x214, size 0x4, align 4
+    VectorWS m_vKothCashInCurrentLocation; // offset 0x218, size 0xC, align 4
+    CHandle< C_BaseEntity > m_hCurrentHeroDrafterRebels; // offset 0x224, size 0x4, align 4
+    CHandle< C_BaseEntity > m_hCurrentHeroDrafterCombine; // offset 0x228, size 0x4, align 4
+    bool m_bDontUploadStats; // offset 0x22C, size 0x1, align 1
+    char _pad_022D[0x3]; // offset 0x22D
+    int32 m_iMidbossKillCount; // offset 0x230, size 0x4, align 4
+    int32 m_iAmberRejuvCount; // offset 0x234, size 0x4, align 4
+    int32 m_iSapphireRejuvCount; // offset 0x238, size 0x4, align 4
+    GameTime_t m_tAmberRejuvExpireTime; // offset 0x23C, size 0x4, align 255
+    GameTime_t m_tSapphireRejuvExpireTime; // offset 0x240, size 0x4, align 255
+    float32 m_tNextMidBossSpawnTime; // offset 0x244, size 0x4, align 4
+    C_NetworkUtlVectorBase< VectorWS > m_vecNeutralCampTimerOrigins; // offset 0x248, size 0x18, align 8
+    C_NetworkUtlVectorBase< float32 > m_vecNeutralCampNextSpawnTimes; // offset 0x260, size 0x18, align 8
+    C_NetworkUtlVectorBase< bool > m_vecNeutralCampTimerIsMidBoss; // offset 0x278, size 0x18, align 8
+    char _pad_0290[0x9D58]; // offset 0x290
+    bool m_bServerPaused; // offset 0x9FE8, size 0x1, align 1
+    char _pad_9FE9[0x3]; // offset 0x9FE9
+    int32 m_iPauseTeam; // offset 0x9FEC, size 0x4, align 4
+    int32 m_nMatchClockUpdateTick; // offset 0x9FF0, size 0x4, align 4
+    float32 m_flMatchClockAtLastUpdate; // offset 0x9FF4, size 0x4, align 4
+    float64 m_flPauseTime; // offset 0x9FF8, size 0x8, align 8
+    CPlayerSlot m_pausingPlayerId; // offset 0xA000, size 0x4, align 4
+    CPlayerSlot m_unpausingPlayerId; // offset 0xA004, size 0x4, align 4
+    float32 m_fPauseRawTime; // offset 0xA008, size 0x4, align 4
+    float32 m_fPauseCurTime; // offset 0xA00C, size 0x4, align 4
+    float32 m_fUnpauseRawTime; // offset 0xA010, size 0x4, align 4
+    float32 m_fUnpauseCurTime; // offset 0xA014, size 0x4, align 4
+    char _pad_A018[0x50]; // offset 0xA018
+    int32 m_nLastPreGameCount; // offset 0xA068, size 0x4, align 4
+    int32 m_eGGTeam; // offset 0xA06C, size 0x4, align 4
+    GameTime_t m_flGGEndsAtTime; // offset 0xA070, size 0x4, align 255
+    bool m_bGGMarkAsNotScored; // offset 0xA074, size 0x1, align 1
+    char _pad_A075[0x3]; // offset 0xA075
+    MatchID_t m_unMatchID; // offset 0xA078, size 0x8, align 255
+    uint32 m_ExperimentTokenHashCode; // offset 0xA080, size 0x4, align 4
+    int32 m_nPlayerDeathEventID; // offset 0xA084, size 0x4, align 4
+    int32 m_nReplayChangedEvent; // offset 0xA088, size 0x4, align 4
+    int32 m_nGameOverEvent; // offset 0xA08C, size 0x4, align 4
+    char _pad_A090[0x20]; // offset 0xA090
+    GameTime_t m_flHeroDiedTime; // offset 0xA0B0, size 0x4, align 255
+    char _pad_A0B4[0x4]; // offset 0xA0B4
+    CCitadelPlayOfTheGame* m_pPlayOfTheGame; // offset 0xA0B8, size 0x8, align 8
+    char _pad_A0C0[0x8]; // offset 0xA0C0
+    CStreetBrawlController m_tStreetBrawl; // offset 0xA0C8, size 0x28, align 255
+    char _pad_A0F0[0x10]; // offset 0xA0F0
 };

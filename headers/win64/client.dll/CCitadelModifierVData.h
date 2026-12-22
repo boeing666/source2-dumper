@@ -36,7 +36,8 @@ public:
     char _pad_04C1[0x7]; // offset 0x4C1
     CUtlVector< EModifierValue > m_vecAlwaysShowInStatModifierUI; // offset 0x4C8, size 0x18, align 8 | MPropertyDescription
     bool m_bHideInStatModifierUI; // offset 0x4E0, size 0x1, align 1 | MPropertyDescription
-    char _pad_04E1[0x7]; // offset 0x4E1
+    bool m_bShowProhibitedSymbol; // offset 0x4E1, size 0x1, align 1 | MPropertyDescription
+    char _pad_04E2[0x6]; // offset 0x4E2
     CCitadelModifierResponseRules_t m_OnCreateResponse; // offset 0x4E8, size 0x38, align 8 | MPropertyStartGroup
     CitadelCameraOperationsSequence_t m_cameraSequenceCreated; // offset 0x520, size 0xA0, align 8 | MPropertyStartGroup
     bool m_bEndCreatedSequenceOnRemove; // offset 0x5C0, size 0x1, align 1 | MPropertyDescription

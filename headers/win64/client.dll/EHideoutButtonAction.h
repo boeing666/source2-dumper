@@ -11,7 +11,7 @@ enum EHideoutButtonAction : uint32_t  // sizeof 0x4
     k_eExit = 6,
     k_eNews = 7,
     k_eHeroReleaseVote = 8,
-    k_eFireEntityOutput = 9,
+    k_eClientCallback = 9,
     k_eSeasonalEvent = 10,
     k_eRankedHub = 12,
     k_eServerCallback = 13,
@@ -19,4 +19,5 @@ enum EHideoutButtonAction : uint32_t  // sizeof 0x4
     k_eHeroReleaseVoteInGame = 18,
     k_eVoiceLines = 19,
     k_eFireplaceViewing = 20,
+    k_eInspectProp = 30,
 };

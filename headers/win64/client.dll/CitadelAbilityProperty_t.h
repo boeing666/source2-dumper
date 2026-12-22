@@ -1,6 +1,6 @@
 #pragma once
 
-struct CitadelAbilityProperty_t  // sizeof 0xF8, align 0x8 (client) {MGetKV3ClassDefaults}
+struct CitadelAbilityProperty_t  // sizeof 0x100, align 0x8 (client) {MGetKV3ClassDefaults}
 {
     char _pad_0000[0x10]; // offset 0x0
     CUtlString m_strValue; // offset 0x10, size 0x8, align 8 | MPropertyFlattenIntoParentRow MPropertyFlattenStretchFactor MPropertyFlattenIncludeLabel
@@ -28,9 +28,11 @@ struct CitadelAbilityProperty_t  // sizeof 0xF8, align 0x8 (client) {MGetKV3Clas
     bool m_bCanSetTokenOverride; // offset 0x90, size 0x1, align 1 | MPropertySuppressField
     char _pad_0091[0x7]; // offset 0x91
     CUtlString m_strConditionalLocTokenOverride; // offset 0x98, size 0x8, align 8 | MPropertyDescription
-    bool m_bRoundDown; // offset 0xA0, size 0x1, align 1 | MPropertyDescription
-    bool m_bIsAbilityDamageProperty; // offset 0xA1, size 0x1, align 1 | MPropertyDescription
-    char _pad_00A2[0x2]; // offset 0xA2
-    StatsUsageFlags_t m_eStatsUsageFlags; // offset 0xA4, size 0x4, align 4
-    char _pad_00A8[0x50]; // offset 0xA8
+    CUtlString m_strTechPowerFromWeaponDamageLocToken; // offset 0xA0, size 0x8, align 8
+    bool m_bTechPowerFromWeaponDamageConvertValue; // offset 0xA8, size 0x1, align 1
+    bool m_bRoundDown; // offset 0xA9, size 0x1, align 1 | MPropertyDescription
+    bool m_bIsAbilityDamageProperty; // offset 0xAA, size 0x1, align 1 | MPropertyDescription
+    char _pad_00AB[0x1]; // offset 0xAB
+    StatsUsageFlags_t m_eStatsUsageFlags; // offset 0xAC, size 0x4, align 4
+    char _pad_00B0[0x50]; // offset 0xB0
 };

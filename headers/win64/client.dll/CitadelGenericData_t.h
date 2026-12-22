@@ -1,6 +1,6 @@
 #pragma once
 
-struct CitadelGenericData_t  // sizeof 0x1650, align 0x8 (client) {MVDataRoot MVDataSingleton MGetKV3ClassDefaults}
+struct CitadelGenericData_t  // sizeof 0x16C8, align 0x8 (client) {MVDataRoot MVDataSingleton MGetKV3ClassDefaults}
 {
     CUtlOrderedMap< EDamageFlashType, DamageFlashSettings_t > m_mapDamageFlash; // offset 0x0, size 0x28, align 8
     CUtlOrderedMap< EDamageFlashType, DamageFlashSettings_t > m_mapDamageFlashLowViolence; // offset 0x28, size 0x28, align 8
@@ -33,30 +33,40 @@ struct CitadelGenericData_t  // sizeof 0x1650, align 0x8 (client) {MVDataRoot MV
     NewPlayerMetrics_t[4] m_NewPlayerMetrics; // offset 0x6C8, size 0xC0, align 8 | MPropertyStartGroup
     int32[6] m_nItemPricePerTier; // offset 0x788, size 0x18, align 4
     int32[6] m_nItemCorruptionPricePerTier; // offset 0x7A0, size 0x18, align 4 | MPropertyDescription
-    CUtlVector< CorruptedPenaltyDef_t > m_vecCorruptedPenaltyDefs; // offset 0x7B8, size 0x18, align 8 | MPropertyStartGroup MPropertyDescription
-    float32 m_flNeutralCampRespawnTimerShowDistance; // offset 0x7D0, size 0x4, align 4 | MPropertyStartGroup MPropertyStartGroup MPropertyDescription
-    float32 m_flMidBossRespawnTimerShowDistance; // offset 0x7D4, size 0x4, align 4 | MPropertyDescription
-    float32 m_flNeutralCampRespawnTimerHeight; // offset 0x7D8, size 0x4, align 4 | MPropertyDescription
-    float32 m_flPickupGainedEffectStaggerInterval; // offset 0x7DC, size 0x4, align 4 | MPropertyStartGroup MPropertyStartGroup MPropertyDescription
-    float32 m_flPermanentPickupTextDuration; // offset 0x7E0, size 0x4, align 4 | MPropertyDescription
-    float32[6] m_flTrooperKillGoldShareFrac; // offset 0x7E4, size 0x18, align 4 | MPropertyStartGroup
-    float32[6] m_flHeroKillGoldShareFrac; // offset 0x7FC, size 0x18, align 4
-    DOFDesc_t m_DefaultDOF; // offset 0x814, size 0x10, align 4
-    char _pad_0824[0x4]; // offset 0x824
-    RejuvinatorParams_t m_RejuvParams; // offset 0x828, size 0x70, align 8
-    IdolParams_t m_IdolParams; // offset 0x898, size 0x578, align 8
-    KothParams_t m_KothParams; // offset 0xE10, size 0x2F0, align 8
-    TeleporterParams_t m_TeleporterParams; // offset 0x1100, size 0x1F0, align 8
-    ObjectivesParams_t m_ObjectiveParams; // offset 0x12F0, size 0x3C, align 4
-    char _pad_132C[0x4]; // offset 0x132C
-    BreakablePowerupLootParams_t m_BreakablePowerupLootParams; // offset 0x1330, size 0x30, align 8
-    CUtlVector< BreakableSpawnTimeDesc_t > m_BreakableSpawnTimeDesc; // offset 0x1360, size 0x18, align 8
-    CUtlOrderedMap< EStatsType, CUtlString > m_mapStatTypeImages; // offset 0x1378, size 0x28, align 8
-    CRemapFloat m_AimSpringStrength; // offset 0x13A0, size 0x10, align 255 | MPropertyDescription
-    CRemapFloat m_TargetingSpringStrength; // offset 0x13B0, size 0x10, align 255 | MPropertyDescription
-    CUtlOrderedMap< EAbilityResourceType, HeroAbilityResourceDef_t > m_mapResourceTypes; // offset 0x13C0, size 0x28, align 8
-    CUtlVector< ShopGroups_t > m_vecWeaponGroups; // offset 0x13E8, size 0x18, align 8 | MPropertyStartGroup
-    CUtlVector< ShopGroups_t > m_vecArmorGroups; // offset 0x1400, size 0x18, align 8
-    CUtlVector< ShopGroups_t > m_vecSpiritGroups; // offset 0x1418, size 0x18, align 8
-    GameModeStreetBrawl_t m_StreetBrawl; // offset 0x1430, size 0x220, align 8 | MPropertyFlattenIntoParentRow MPropertyStartGroup
+    int32 m_nActiveItemSlotCount; // offset 0x7B8, size 0x4, align 4
+    char _pad_07BC[0x4]; // offset 0x7BC
+    CUtlVector< CorruptedPenaltyDef_t > m_vecCorruptedPenaltyDefs; // offset 0x7C0, size 0x18, align 8 | MPropertyStartGroup MPropertyDescription
+    float32[6] m_flChristmasBrokerStockMinutesPerTier; // offset 0x7D8, size 0x18, align 4 | MPropertyStartGroup MPropertyDescription
+    int32[6] m_nChristmasBrokerItemPricePerTier; // offset 0x7F0, size 0x18, align 4 | MPropertyDescription
+    int32 m_nChristmasBrokerItemSlotCount; // offset 0x808, size 0x4, align 4
+    int32 m_nChristmasBrokerActiveItemSlotCount; // offset 0x80C, size 0x4, align 4
+    CUtlVector< ChristmasBrokerSetOffer_t > m_vecChristmasBrokerSetOffers; // offset 0x810, size 0x18, align 8
+    EModTier_t m_eChristmasBrokerPickAnnouncementMinTier; // offset 0x828, size 0x1, align 1
+    char _pad_0829[0x3]; // offset 0x829
+    float32 m_flChristmasBrokerShoppingProtectionTime; // offset 0x82C, size 0x4, align 4
+    float32 m_flChristmasBrokerShoppingProtectionDelay; // offset 0x830, size 0x4, align 4
+    float32 m_flNeutralCampRespawnTimerShowDistance; // offset 0x834, size 0x4, align 4 | MPropertyStartGroup MPropertyStartGroup MPropertyDescription
+    float32 m_flMidBossRespawnTimerShowDistance; // offset 0x838, size 0x4, align 4 | MPropertyDescription
+    float32 m_flNeutralCampRespawnTimerHeight; // offset 0x83C, size 0x4, align 4 | MPropertyDescription
+    float32 m_flPickupGainedEffectStaggerInterval; // offset 0x840, size 0x4, align 4 | MPropertyStartGroup MPropertyStartGroup MPropertyDescription
+    float32 m_flPermanentPickupTextDuration; // offset 0x844, size 0x4, align 4 | MPropertyDescription
+    float32[6] m_flTrooperKillGoldShareFrac; // offset 0x848, size 0x18, align 4 | MPropertyStartGroup
+    float32[6] m_flHeroKillGoldShareFrac; // offset 0x860, size 0x18, align 4
+    DOFDesc_t m_DefaultDOF; // offset 0x878, size 0x10, align 4
+    RejuvinatorParams_t m_RejuvParams; // offset 0x888, size 0x70, align 8
+    IdolParams_t m_IdolParams; // offset 0x8F8, size 0x578, align 8
+    KothParams_t m_KothParams; // offset 0xE70, size 0x2F0, align 8
+    TeleporterParams_t m_TeleporterParams; // offset 0x1160, size 0x1F0, align 8
+    ObjectivesParams_t m_ObjectiveParams; // offset 0x1350, size 0x3C, align 4
+    char _pad_138C[0x4]; // offset 0x138C
+    BreakablePowerupLootParams_t m_BreakablePowerupLootParams; // offset 0x1390, size 0x30, align 8
+    CUtlVector< BreakableSpawnTimeDesc_t > m_BreakableSpawnTimeDesc; // offset 0x13C0, size 0x18, align 8
+    CUtlOrderedMap< EStatsType, CUtlString > m_mapStatTypeImages; // offset 0x13D8, size 0x28, align 8
+    CRemapFloat m_AimSpringStrength; // offset 0x1400, size 0x10, align 255 | MPropertyDescription
+    CRemapFloat m_TargetingSpringStrength; // offset 0x1410, size 0x10, align 255 | MPropertyDescription
+    CUtlOrderedMap< EAbilityResourceType, HeroAbilityResourceDef_t > m_mapResourceTypes; // offset 0x1420, size 0x28, align 8
+    CUtlVector< ShopGroups_t > m_vecWeaponGroups; // offset 0x1448, size 0x18, align 8 | MPropertyStartGroup
+    CUtlVector< ShopGroups_t > m_vecArmorGroups; // offset 0x1460, size 0x18, align 8
+    CUtlVector< ShopGroups_t > m_vecSpiritGroups; // offset 0x1478, size 0x18, align 8
+    GameModeStreetBrawl_t m_StreetBrawl; // offset 0x1490, size 0x238, align 8 | MPropertyFlattenIntoParentRow MPropertyStartGroup
 };

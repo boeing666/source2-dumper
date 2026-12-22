@@ -625,6 +625,8 @@ citadel_chat_fade_time_extension | developmentonly,clientdll,defensive |
 citadel_chat_typing_indicator_fade_time | developmentonly,clientdll,defensive | 
 citadel_check_walk_on_skyclip | gamedll,clientdll,replicated,cheat | 
 citadel_christmas_broker_enabled | gamedll,clientdll,replicated,cheat | Is the Christmas broker enabled?
+citadel_christmas_broker_show_unfinished_items | clientdll | Show unfinished items in the Christmas Broker shop view
+citadel_christmas_broker_unlimited_offers | gamedll,clientdll,replicated,cheat | Give players a new broker offer every visit (normally one per stock tier)
 citadel_cinematic_intro_duration_npc | gamedll,cheat | How long is the cinematic intro applied to npcs (shrine/patron)
 citadel_cinematic_intro_duration_player | gamedll,cheat | How long is the cinematic intro applied to the player
 citadel_cinematic_intro_enabled | gamedll,cheat | -1 = force disabled, 0 = default, 1 = force enabled
@@ -976,6 +978,7 @@ citadel_hide_tutorial_after_normal_games | developmentonly,clientdll |
 citadel_hideout_ball_combat | developmentonly,gamedll | WIP Allow ball to transfer melee attacks.
 citadel_hideout_ball_debug | gamedll,cheat | Show custom collision, ball kick impulses etc.
 citadel_hideout_ball_juggle_minigame | developmentonly,gamedll | Juggle minigame: counts, popups, telegraph spin, shatter and VO.
+citadel_hideout_button_force_enabled | developmentonly,clientdll | 
 citadel_hideout_button_interact_distance | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_hideout_camera_level_enter | developmentonly,gamedll,clientdll,replicated | The  dolly step we enter when rolling the mouse wheel.
 citadel_hideout_camera_level_max | developmentonly,gamedll,clientdll,replicated | Number of individual dolly steps the mouse wheel zoom has while in the hideout.
@@ -1043,6 +1046,8 @@ citadel_in_world_item_panel_window_scale | developmentonly,clientdll,defensive |
 citadel_inactive_time_grace_period | developmentonly,gamedll,defensive | How long a player needs to be inactive (i.e. not taking any meaningful actions) before we start putting that time towards their stored inactive time.
 citadel_initial_wall_jump_stamina_cost | developmentonly,gamedll,clientdll,replicated,defensive | How much stamina is required, and costs, to perform your first wall jump.
 citadel_instant_ping_cancel_time | developmentonly,clientdll | Holding the instant ping key longer than this cancels the ping.
+citadel_interact_hold_time | clientdll,release | How long interact has to be held on a hideout button to do its alternate action
+citadel_interact_tap_time | clientdll,release | On a hideout button with an alternate action, releasing interact within this long does the main action. Releasing later does nothing.
 citadel_item_draft_enabled | gamedll,clientdll,replicated,release | Use item drafting?  1=only street brawl 2=always
 citadel_item_draft_force_all_rares | developmentonly,gamedll,defensive | 
 citadel_item_draft_force_draw | developmentonly,gamedll,defensive | Comma-separated list of localized item names to force draft.  Ignores tier requirements.  ex, spirit lifesteal, extra charge
@@ -1211,8 +1216,8 @@ citadel_new_ping_world_volume_radius | developmentonly,clientdll | If we don't g
 citadel_new_ping_zipline_range | developmentonly,clientdll | 2D range for the world-space zipline ping ray.
 citadel_new_player_flow_visible | clientdll,release | Are we still showing the new player instructions
 citadel_new_player_progress | clientdll,release | Tracks the local settings for the new player progress so they can be synchronized with the GC for client authoratative progress
-citadel_new_years_fireworks_epoch_override | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_new_years_fireworks_force_start | developmentonly,gamedll,clientdll,replicated,defensive | 
+citadel_new_years_fireworks_start_time | developmentonly,gamedll,clientdll,replicated,defensive | 
 citadel_news_entries_list_request_count | developmentonly,clientdll | 
 citadel_news_entries_seen | clientdll,release | 
 citadel_news_entry_override_latest | developmentonly,clientdll | 
@@ -1567,6 +1572,7 @@ citadel_shoot_lean_test_distance | developmentonly,gamedll,clientdll,replicated,
 citadel_shooting_test_target_attachment | developmentonly,gamedll,defensive | 
 citadel_shooting_test_tracker_window | developmentonly,gamedll,defensive | 
 citadel_shop_always_show_names | clientdll | 
+citadel_shop_christmas_broker_items_only | clientdll | Only show Christmas Broker items in the hero testing shop
 citadel_shop_default_tab | clientdll,release | 
 citadel_shop_filters_and_mode | clientdll | 
 citadel_shop_hide_empty_tiers | clientdll,release | Hide empty tiers when searching/filtering

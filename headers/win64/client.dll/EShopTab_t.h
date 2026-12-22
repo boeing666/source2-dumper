@@ -9,5 +9,6 @@ enum EShopTab_t : uint8_t  // sizeof 0x1
     EShopTab_Weapon = 4,
     EShopTab_Spirit = 5,
     EShopTab_Vitality = 6,
-    EShopTab_END = 7,
+    EShopTab_ChristmasBroker = 7,
+    EShopTab_END = 8,
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-class CitadelAbilityVData : public CEntitySubclassVDataBase /*0x0*/  // sizeof 0x1080, align 0x8 [vtable] (server) {MGetKV3ClassDefaults MVDataOverlayType}
+class CitadelAbilityVData : public CEntitySubclassVDataBase /*0x0*/  // sizeof 0x1098, align 0x8 [vtable] (server) {MGetKV3ClassDefaults MVDataOverlayType}
 {
 public:
     char _pad_0000[0x28]; // offset 0x0
@@ -45,85 +45,86 @@ public:
     CBitVecEnum< EModifierState > m_bitsChannelEnabledStateMask; // offset 0x114, size 0x30, align 4 | MPropertyDescription
     CBitVecEnum< EModifierState > m_bitsPostCastEnabledStateMask; // offset 0x144, size 0x30, align 4 | MPropertyDescription
     ECitadelTargetAbilityEffects m_TargetAbilityEffectsToApply; // offset 0x174, size 0x4, align 4 | MPropertyDescription
-    float32 m_flBossDamageScale; // offset 0x178, size 0x4, align 4 | MPropertyDescription
-    bool m_bShowTargetingPreviewWhileChanneling; // offset 0x17C, size 0x1, align 1
-    bool m_bShowTargetingPreviewWhileCasting; // offset 0x17D, size 0x1, align 1
-    bool m_bAffectedByRushMovementTimeScale; // offset 0x17E, size 0x1, align 1
-    char _pad_017F[0x1]; // offset 0x17F
-    CUtlOrderedMap< CGlobalSymbol, CCitadelWeaponInfo > m_mapWeaponInfos; // offset 0x180, size 0x28, align 8 | MPropertyStartGroup MPropertyFriendlyName MPropertyDescription
-    CUtlOrderedMap< CGlobalSymbol, CEmbeddedSubclassGeneric< 0 > > m_mapProjectileInfos; // offset 0x1A8, size 0x28, align 8 | MPropertyFriendlyName MPropertyDescription
-    DeploymentInfo_t m_deploymentInfo; // offset 0x1D0, size 0x200, align 8 | MPropertyFriendlyName
-    CUtlDict< CitadelAbilityProperty_t > m_mapAbilityProperties; // offset 0x3D0, size 0x28, align 8 | MPropertyStartGroup
-    CUtlOrderedMap< CSubclassName< 5 >, AbilityDependencyDescription_t > m_mapDependentAbilities; // offset 0x3F8, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
-    CUtlVector< AbilityUpgrade_t > m_vecAbilityUpgrades; // offset 0x420, size 0x18, align 8
-    bool m_bSuppressOutOfCombatOnCast; // offset 0x438, size 0x1, align 1 | MPropertyStartGroup MPropertyDescription
-    bool m_bSuppressOutOfCombatWhileChanneling; // offset 0x439, size 0x1, align 1 | MPropertyDescription
-    char _pad_043A[0x6]; // offset 0x43A
-    CGlobalSymbol m_strAG2SourceName; // offset 0x440, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
-    CGlobalSymbol m_strAG2CastingAction; // offset 0x448, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
-    CGlobalSymbol m_strAG2ChannelingAction; // offset 0x450, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
-    CGlobalSymbol m_strAG2CastCompletedAction; // offset 0x458, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
-    CGlobalSymbol m_strAG2CastFailedAction; // offset 0x460, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
-    AbilityTooltipDetails_t m_AbilityTooltipDetails; // offset 0x468, size 0x30, align 8 | MPropertyStartGroup MPropertySuppressExpr
-    CUtlString m_strCSSClass; // offset 0x498, size 0x8, align 8
-    CPanoramaImageName m_strAbilityImage; // offset 0x4A0, size 0x10, align 8
-    CitadelAbilityHUDPanel_t m_HUDPanel; // offset 0x4B0, size 0x38, align 8
-    bool m_bShowInPassiveItemsArea; // offset 0x4E8, size 0x1, align 1
-    bool m_bTooltipShowEnemyMovementAbilities; // offset 0x4E9, size 0x1, align 1
-    bool m_bTooltipShowEnemyFlyingAbilities; // offset 0x4EA, size 0x1, align 1
-    bool m_bTooltipShowAsMovementAbility; // offset 0x4EB, size 0x1, align 1
-    bool m_bForceHideHUDPanel; // offset 0x4EC, size 0x1, align 1
-    bool m_bForceShowHUDPanel; // offset 0x4ED, size 0x1, align 1
-    bool m_bUsesFlightControls; // offset 0x4EE, size 0x1, align 1
-    char _pad_04EF[0x1]; // offset 0x4EF
-    CUtlString m_strFlyUpLocString; // offset 0x4F0, size 0x8, align 8
-    CUtlString m_strFlyDownLocString; // offset 0x4F8, size 0x8, align 8
-    CUtlString m_strSubCastUICSSClass; // offset 0x500, size 0x8, align 8 | MPropertyDescription
-    CUtlString m_sCustomStackLabel; // offset 0x508, size 0x8, align 8 | MPropertyFriendlyName
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeCPanoramaStyle > > m_HudSharedStyle; // offset 0x510, size 0xE0, align 8 | MPropertyDescription
-    CUtlString m_sCustomTooltipID; // offset 0x5F0, size 0x8, align 8 | MPropertyFriendlyName
-    bool m_bCustomTooltipInteractive; // offset 0x5F8, size 0x1, align 1 | MPropertyFriendlyName
-    char _pad_05F9[0x7]; // offset 0x5F9
-    AdditionalAbilities_t m_additionalAbilities; // offset 0x600, size 0x20, align 8 | MPropertyFriendlyName
-    CUtlString m_strSecondaryStatName; // offset 0x620, size 0x8, align 8
-    CUtlString m_strCastButtonLocToken; // offset 0x628, size 0x8, align 8 | MPropertyDescription
-    CUtlString m_strAltCastButtonLocToken; // offset 0x630, size 0x8, align 8 | MPropertyDescription
-    CitadelCameraOperationsSequence_t m_cameraSequenceCastStart; // offset 0x638, size 0xA0, align 8 | MPropertyStartGroup MPropertyDescription
-    bool m_bEndCastStartSequenceOnCastComplete; // offset 0x6D8, size 0x1, align 1 | MPropertyDescription
-    char _pad_06D9[0x7]; // offset 0x6D9
-    CitadelCameraOperationsSequence_t m_cameraSequenceCastComplete; // offset 0x6E0, size 0xA0, align 8 | MPropertyDescription
-    CitadelCameraOperationsSequence_t m_cameraSequenceChannelStart; // offset 0x780, size 0xA0, align 8 | MPropertyDescription
-    bool m_bEndChannelStartSequenceOnChannelComplete; // offset 0x820, size 0x1, align 1 | MPropertyDescription
-    char _pad_0821[0x7]; // offset 0x821
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_previewParticle; // offset 0x828, size 0xE0, align 8 | MPropertyStartGroup MPropertyDescription
-    CUtlString m_strPreviewParticleEffectConfig; // offset 0x908, size 0x8, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_PreviewPathParticle; // offset 0x910, size 0xE0, align 8 | MPropertyDescription
-    bool m_bUseSatShapesOnPreview; // offset 0x9F0, size 0x1, align 1 | MPropertyDescription
-    char _pad_09F1[0x7]; // offset 0x9F1
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_AOEPreviewParticleOverride; // offset 0x9F8, size 0xE0, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_ConePreviewParticleOverride; // offset 0xAD8, size 0xE0, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_LinePreviewParticleOverride; // offset 0xBB8, size 0xE0, align 8 | MPropertyDescription
-    CUtlOrderedMap< AbilityCastEvent_t, CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > > m_mapCastEventParticles; // offset 0xC98, size 0x28, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_skillshotHitParticle; // offset 0xCC0, size 0xE0, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_skillshotMissParticle; // offset 0xDA0, size 0xE0, align 8 | MPropertyDescription
-    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_TargetingPreviewParticle; // offset 0xE80, size 0xE0, align 8 | MPropertyDescription
-    CSoundEventName m_strSelectedSound; // offset 0xF60, size 0x10, align 8 | MPropertyStartGroup
-    CSoundEventName m_strUnselectedSound; // offset 0xF70, size 0x10, align 8
-    CSoundEventName m_strSelectedLoopSound; // offset 0xF80, size 0x10, align 8
-    CSoundEventName m_strCastSound; // offset 0xF90, size 0x10, align 8
-    CSoundEventName m_strChannelSound; // offset 0xFA0, size 0x10, align 8
-    CSoundEventName m_strChannelLoopSound; // offset 0xFB0, size 0x10, align 8
-    CSoundEventName m_strCastDelaySound; // offset 0xFC0, size 0x10, align 8
-    CSoundEventName m_strCastDelayLoopSound; // offset 0xFD0, size 0x10, align 8
-    CSoundEventName m_strHitConfirmationSound; // offset 0xFE0, size 0x10, align 8 | MPropertyDescription
-    CSoundEventName m_strDamageTakenSound; // offset 0xFF0, size 0x10, align 8 | MPropertyDescription
-    CSoundEventName m_strAbilityOffCooldownSound; // offset 0x1000, size 0x10, align 8
-    CSoundEventName m_strAbilityChargeReadySound; // offset 0x1010, size 0x10, align 8
-    bool m_bPlayMeepMop; // offset 0x1020, size 0x1, align 1
-    char _pad_1021[0x7]; // offset 0x1021
-    CEmbeddedSubclass< CBaseModifier > m_AutoChannelModifier; // offset 0x1028, size 0x10, align 8 | MPropertyStartGroup
-    CEmbeddedSubclass< CBaseModifier > m_AutoCastDelayModifier; // offset 0x1038, size 0x10, align 8
-    CUtlVector< CEmbeddedSubclass< CBaseModifier > > m_AutoIntrinsicModifiers; // offset 0x1048, size 0x18, align 8
-    AbilityCosmeticInfo_t m_cosmeticInfo; // offset 0x1060, size 0x8, align 8 | MPropertySuppressExpr
-    CUtlVector< ItemSectionInfo_t > m_vecTooltipSectionInfo; // offset 0x1068, size 0x18, align 8 | MPropertySuppressExpr MPropertyFriendlyName
+    CUtlVector< CSubclassName< 5 > > m_vecAbilitiesExcludedFromImbue; // offset 0x178, size 0x18, align 8
+    float32 m_flBossDamageScale; // offset 0x190, size 0x4, align 4 | MPropertyDescription
+    bool m_bShowTargetingPreviewWhileChanneling; // offset 0x194, size 0x1, align 1
+    bool m_bShowTargetingPreviewWhileCasting; // offset 0x195, size 0x1, align 1
+    bool m_bAffectedByRushMovementTimeScale; // offset 0x196, size 0x1, align 1
+    char _pad_0197[0x1]; // offset 0x197
+    CUtlOrderedMap< CGlobalSymbol, CCitadelWeaponInfo > m_mapWeaponInfos; // offset 0x198, size 0x28, align 8 | MPropertyStartGroup MPropertyFriendlyName MPropertyDescription
+    CUtlOrderedMap< CGlobalSymbol, CEmbeddedSubclassGeneric< 0 > > m_mapProjectileInfos; // offset 0x1C0, size 0x28, align 8 | MPropertyFriendlyName MPropertyDescription
+    DeploymentInfo_t m_deploymentInfo; // offset 0x1E8, size 0x200, align 8 | MPropertyFriendlyName
+    CUtlDict< CitadelAbilityProperty_t > m_mapAbilityProperties; // offset 0x3E8, size 0x28, align 8 | MPropertyStartGroup
+    CUtlOrderedMap< CSubclassName< 5 >, AbilityDependencyDescription_t > m_mapDependentAbilities; // offset 0x410, size 0x28, align 8 | MPropertyMapKeyLeafChoiceProviderFn
+    CUtlVector< AbilityUpgrade_t > m_vecAbilityUpgrades; // offset 0x438, size 0x18, align 8
+    bool m_bSuppressOutOfCombatOnCast; // offset 0x450, size 0x1, align 1 | MPropertyStartGroup MPropertyDescription
+    bool m_bSuppressOutOfCombatWhileChanneling; // offset 0x451, size 0x1, align 1 | MPropertyDescription
+    char _pad_0452[0x6]; // offset 0x452
+    CGlobalSymbol m_strAG2SourceName; // offset 0x458, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
+    CGlobalSymbol m_strAG2CastingAction; // offset 0x460, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
+    CGlobalSymbol m_strAG2ChannelingAction; // offset 0x468, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
+    CGlobalSymbol m_strAG2CastCompletedAction; // offset 0x470, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
+    CGlobalSymbol m_strAG2CastFailedAction; // offset 0x478, size 0x8, align 8 | MPropertyFriendlyName MPropertyDescription
+    AbilityTooltipDetails_t m_AbilityTooltipDetails; // offset 0x480, size 0x30, align 8 | MPropertyStartGroup MPropertySuppressExpr
+    CUtlString m_strCSSClass; // offset 0x4B0, size 0x8, align 8
+    CPanoramaImageName m_strAbilityImage; // offset 0x4B8, size 0x10, align 8
+    CitadelAbilityHUDPanel_t m_HUDPanel; // offset 0x4C8, size 0x38, align 8
+    bool m_bShowInPassiveItemsArea; // offset 0x500, size 0x1, align 1
+    bool m_bTooltipShowEnemyMovementAbilities; // offset 0x501, size 0x1, align 1
+    bool m_bTooltipShowEnemyFlyingAbilities; // offset 0x502, size 0x1, align 1
+    bool m_bTooltipShowAsMovementAbility; // offset 0x503, size 0x1, align 1
+    bool m_bForceHideHUDPanel; // offset 0x504, size 0x1, align 1
+    bool m_bForceShowHUDPanel; // offset 0x505, size 0x1, align 1
+    bool m_bUsesFlightControls; // offset 0x506, size 0x1, align 1
+    char _pad_0507[0x1]; // offset 0x507
+    CUtlString m_strFlyUpLocString; // offset 0x508, size 0x8, align 8
+    CUtlString m_strFlyDownLocString; // offset 0x510, size 0x8, align 8
+    CUtlString m_strSubCastUICSSClass; // offset 0x518, size 0x8, align 8 | MPropertyDescription
+    CUtlString m_sCustomStackLabel; // offset 0x520, size 0x8, align 8 | MPropertyFriendlyName
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeCPanoramaStyle > > m_HudSharedStyle; // offset 0x528, size 0xE0, align 8 | MPropertyDescription
+    CUtlString m_sCustomTooltipID; // offset 0x608, size 0x8, align 8 | MPropertyFriendlyName
+    bool m_bCustomTooltipInteractive; // offset 0x610, size 0x1, align 1 | MPropertyFriendlyName
+    char _pad_0611[0x7]; // offset 0x611
+    AdditionalAbilities_t m_additionalAbilities; // offset 0x618, size 0x20, align 8 | MPropertyFriendlyName
+    CUtlString m_strSecondaryStatName; // offset 0x638, size 0x8, align 8
+    CUtlString m_strCastButtonLocToken; // offset 0x640, size 0x8, align 8 | MPropertyDescription
+    CUtlString m_strAltCastButtonLocToken; // offset 0x648, size 0x8, align 8 | MPropertyDescription
+    CitadelCameraOperationsSequence_t m_cameraSequenceCastStart; // offset 0x650, size 0xA0, align 8 | MPropertyStartGroup MPropertyDescription
+    bool m_bEndCastStartSequenceOnCastComplete; // offset 0x6F0, size 0x1, align 1 | MPropertyDescription
+    char _pad_06F1[0x7]; // offset 0x6F1
+    CitadelCameraOperationsSequence_t m_cameraSequenceCastComplete; // offset 0x6F8, size 0xA0, align 8 | MPropertyDescription
+    CitadelCameraOperationsSequence_t m_cameraSequenceChannelStart; // offset 0x798, size 0xA0, align 8 | MPropertyDescription
+    bool m_bEndChannelStartSequenceOnChannelComplete; // offset 0x838, size 0x1, align 1 | MPropertyDescription
+    char _pad_0839[0x7]; // offset 0x839
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_previewParticle; // offset 0x840, size 0xE0, align 8 | MPropertyStartGroup MPropertyDescription
+    CUtlString m_strPreviewParticleEffectConfig; // offset 0x920, size 0x8, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_PreviewPathParticle; // offset 0x928, size 0xE0, align 8 | MPropertyDescription
+    bool m_bUseSatShapesOnPreview; // offset 0xA08, size 0x1, align 1 | MPropertyDescription
+    char _pad_0A09[0x7]; // offset 0xA09
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_AOEPreviewParticleOverride; // offset 0xA10, size 0xE0, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_ConePreviewParticleOverride; // offset 0xAF0, size 0xE0, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_LinePreviewParticleOverride; // offset 0xBD0, size 0xE0, align 8 | MPropertyDescription
+    CUtlOrderedMap< AbilityCastEvent_t, CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > > m_mapCastEventParticles; // offset 0xCB0, size 0x28, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_skillshotHitParticle; // offset 0xCD8, size 0xE0, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_skillshotMissParticle; // offset 0xDB8, size 0xE0, align 8 | MPropertyDescription
+    CResourceNameTyped< CWeakHandle< InfoForResourceTypeIParticleSystemDefinition > > m_TargetingPreviewParticle; // offset 0xE98, size 0xE0, align 8 | MPropertyDescription
+    CSoundEventName m_strSelectedSound; // offset 0xF78, size 0x10, align 8 | MPropertyStartGroup
+    CSoundEventName m_strUnselectedSound; // offset 0xF88, size 0x10, align 8
+    CSoundEventName m_strSelectedLoopSound; // offset 0xF98, size 0x10, align 8
+    CSoundEventName m_strCastSound; // offset 0xFA8, size 0x10, align 8
+    CSoundEventName m_strChannelSound; // offset 0xFB8, size 0x10, align 8
+    CSoundEventName m_strChannelLoopSound; // offset 0xFC8, size 0x10, align 8
+    CSoundEventName m_strCastDelaySound; // offset 0xFD8, size 0x10, align 8
+    CSoundEventName m_strCastDelayLoopSound; // offset 0xFE8, size 0x10, align 8
+    CSoundEventName m_strHitConfirmationSound; // offset 0xFF8, size 0x10, align 8 | MPropertyDescription
+    CSoundEventName m_strDamageTakenSound; // offset 0x1008, size 0x10, align 8 | MPropertyDescription
+    CSoundEventName m_strAbilityOffCooldownSound; // offset 0x1018, size 0x10, align 8
+    CSoundEventName m_strAbilityChargeReadySound; // offset 0x1028, size 0x10, align 8
+    bool m_bPlayMeepMop; // offset 0x1038, size 0x1, align 1
+    char _pad_1039[0x7]; // offset 0x1039
+    CEmbeddedSubclass< CBaseModifier > m_AutoChannelModifier; // offset 0x1040, size 0x10, align 8 | MPropertyStartGroup
+    CEmbeddedSubclass< CBaseModifier > m_AutoCastDelayModifier; // offset 0x1050, size 0x10, align 8
+    CUtlVector< CEmbeddedSubclass< CBaseModifier > > m_AutoIntrinsicModifiers; // offset 0x1060, size 0x18, align 8
+    AbilityCosmeticInfo_t m_cosmeticInfo; // offset 0x1078, size 0x8, align 8 | MPropertySuppressExpr
+    CUtlVector< ItemSectionInfo_t > m_vecTooltipSectionInfo; // offset 0x1080, size 0x18, align 8 | MPropertySuppressExpr MPropertyFriendlyName
 };
