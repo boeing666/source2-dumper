@@ -1,6 +1,6 @@
 #pragma once
 
-struct CitadelGenericData_t  // sizeof 0x16C8, align 0x8 (client) {MVDataRoot MVDataSingleton MGetKV3ClassDefaults}
+struct CitadelGenericData_t  // sizeof 0x16D0, align 0x8 (client) {MVDataRoot MVDataSingleton MGetKV3ClassDefaults}
 {
     CUtlOrderedMap< EDamageFlashType, DamageFlashSettings_t > m_mapDamageFlash; // offset 0x0, size 0x28, align 8
     CUtlOrderedMap< EDamageFlashType, DamageFlashSettings_t > m_mapDamageFlashLowViolence; // offset 0x28, size 0x28, align 8
@@ -68,5 +68,5 @@ struct CitadelGenericData_t  // sizeof 0x16C8, align 0x8 (client) {MVDataRoot MV
     CUtlVector< ShopGroups_t > m_vecWeaponGroups; // offset 0x1448, size 0x18, align 8 | MPropertyStartGroup
     CUtlVector< ShopGroups_t > m_vecArmorGroups; // offset 0x1460, size 0x18, align 8
     CUtlVector< ShopGroups_t > m_vecSpiritGroups; // offset 0x1478, size 0x18, align 8
-    GameModeStreetBrawl_t m_StreetBrawl; // offset 0x1490, size 0x238, align 8 | MPropertyFlattenIntoParentRow MPropertyStartGroup
+    GameModeStreetBrawl_t m_StreetBrawl; // offset 0x1490, size 0x240, align 8 | MPropertyFlattenIntoParentRow MPropertyStartGroup
 };

@@ -1,6 +1,6 @@
 #pragma once
 
-struct GameModeStreetBrawl_t  // sizeof 0x238, align 0x8 (client) {MGetKV3ClassDefaults}
+struct GameModeStreetBrawl_t  // sizeof 0x240, align 0x8 (client) {MGetKV3ClassDefaults}
 {
     CUtlVector< float32 > m_vecRespawnTimes; // offset 0x0, size 0x18, align 8
     CUtlVector< float32 > m_flOvertimeRespawnTimeIncrease; // offset 0x18, size 0x18, align 8
@@ -44,6 +44,8 @@ struct GameModeStreetBrawl_t  // sizeof 0x238, align 0x8 (client) {MGetKV3ClassD
     int32 m_iUltimateUnlockRound; // offset 0x210, size 0x4, align 4
     int32 m_iCorruptItemRound; // offset 0x214, size 0x4, align 4 | MPropertyDescription
     CUtlVector< EModTier_t > m_vecChristmasBrokerTierPerRound; // offset 0x218, size 0x18, align 8
-    float32 m_flTier1MaxResistTime; // offset 0x230, size 0x4, align 4
-    float32 m_flTier2MaxResistTime; // offset 0x234, size 0x4, align 4
+    float32 m_flChristmasBrokerExtraBuyTime; // offset 0x230, size 0x4, align 4
+    float32 m_flTier1MaxResistTime; // offset 0x234, size 0x4, align 4
+    float32 m_flTier2MaxResistTime; // offset 0x238, size 0x4, align 4
+    char _pad_023C[0x4]; // offset 0x23C
 };
