@@ -5,5 +5,6 @@ class CCitadel_Modifier_Unstick : public CCitadel_Modifier_Stunned /*0x0*/  // s
 public:
     char _pad_0000[0x158]; // offset 0x0
     VectorWS m_vStartPos; // offset 0x158, size 0xC, align 4
-    char _pad_0164[0x4]; // offset 0x164
+    bool m_bSuccess; // offset 0x164, size 0x1, align 1
+    char _pad_0165[0x3]; // offset 0x165
 };
