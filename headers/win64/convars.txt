@@ -990,6 +990,7 @@ citadel_hideout_in_world_ranked_fake_eligible_heroes | developmentonly,clientdll
 citadel_hideout_in_world_ranked_fake_last_match | developmentonly,clientdll | 
 citadel_hideout_intro_dismiss_escape_only | developmentonly,clientdll | 
 citadel_hideout_intro_version_seen | clientdll,release | 
+citadel_hideout_look_at_debug | developmentonly,gamedll | Draw where modifier_citadel_hideout_look_at props are looking.
 citadel_hideout_map_enabled | developmentonly,gamedll,clientdll,replicated | Cheat to make that map pretend its the hideout
 citadel_hideout_npc_debug | developmentonly,gamedll | 
 citadel_hideout_owner_ranked_season_reward_override | developmentonly,gamedll | 

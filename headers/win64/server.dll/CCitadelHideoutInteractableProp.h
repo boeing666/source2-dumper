@@ -1,6 +1,6 @@
 #pragma once
 
-class CCitadelHideoutInteractableProp : public CDynamicProp /*0x0*/, public IHideoutInteractable /*0xDA0*/  // sizeof 0xED0, align 0x10 [vtable] (server)
+class CCitadelHideoutInteractableProp : public CDynamicProp /*0x0*/, public IHideoutInteractable /*0xDA0*/  // sizeof 0xEE0, align 0x10 [vtable] (server)
 {
 public:
     char _pad_0000[0xDC0]; // offset 0x0
@@ -18,7 +18,11 @@ public:
     CUtlString m_strInteractParticle; // offset 0xE58, size 0x8, align 8
     CUtlString m_strInspectTitle; // offset 0xE60, size 0x8, align 8
     CUtlString m_strInspectDescription; // offset 0xE68, size 0x8, align 8
-    CUtlString m_strWorldPanelEntity; // offset 0xE70, size 0x8, align 8
-    CUtlString m_strOpacityCurveString; // offset 0xE78, size 0x8, align 8
-    char _pad_0E80[0x50]; // offset 0xE80
+    EHideoutButtonMusic m_eInteractMusic; // offset 0xE70, size 0x4, align 4
+    char _pad_0E74[0x4]; // offset 0xE74
+    CUtlString m_strWorldPanelEntity; // offset 0xE78, size 0x8, align 8
+    CUtlString m_strOpacityCurveString; // offset 0xE80, size 0x8, align 8
+    CUtlString m_strPositionStackName; // offset 0xE88, size 0x8, align 8
+    CUtlString m_strPositionFieldName; // offset 0xE90, size 0x8, align 8
+    char _pad_0E98[0x48]; // offset 0xE98
 };
