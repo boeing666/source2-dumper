@@ -624,6 +624,7 @@ citadel_chat_fade_time | developmentonly,clientdll,defensive |
 citadel_chat_fade_time_extension | developmentonly,clientdll,defensive | 
 citadel_chat_typing_indicator_fade_time | developmentonly,clientdll,defensive | 
 citadel_check_walk_on_skyclip | gamedll,clientdll,replicated,cheat | 
+citadel_christmas_broker_closed_announcement_seen | clientdll,per_user | Tracks if a player has seen the announcement that the Christmas Broker has been shut down
 citadel_christmas_broker_enabled | gamedll,clientdll,replicated,cheat | Is the Christmas broker enabled?
 citadel_christmas_broker_show_unfinished_items | clientdll | Show unfinished items in the Christmas Broker shop view
 citadel_christmas_broker_unlimited_offers | gamedll,clientdll,replicated,cheat | Give players a new broker offer every visit (normally one per stock tier)
